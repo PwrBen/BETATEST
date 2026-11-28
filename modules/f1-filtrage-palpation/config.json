@@ -1,0 +1,61 @@
+{
+  "id": "f1-filtrage-palpation",
+  "fonction": "f1",
+  "fonctionLabel": "Fonction 1 · Sécurisation d'un rassemblement sportif (A1.1)",
+  "titre": "Accueil, filtrage et palpation — Rassemblement sportif",
+  "duree": "4 heures",
+  "niveau": "Première BPMS · APS Confirmé",
+  "competencesCibles": [
+    "c_a11_c1",
+    "c_a11_c2",
+    "c_a12_c1",
+    "c_a12_c2",
+    "c_a12_c3",
+    "c_a12_c4",
+    "c_a41_c1",
+    "c_a41_c4",
+    "c_a41_c6",
+    "c_a42_c2"
+  ],
+  "etapes": [
+    {
+      "id": "briefing",
+      "type": "briefing",
+      "titre": "Briefing & Cadre L613-3 CSI"
+    },
+    {
+      "id": "filtrage_accueil",
+      "type": "filtrage_accueil",
+      "titre": "Poste 1 : Accueil & Billets"
+    },
+    {
+      "id": "filtrage_bagages",
+      "type": "filtrage_bagages",
+      "titre": "Poste 2 : Inspection bagages"
+    },
+    {
+      "id": "filtrage_palpation",
+      "type": "filtrage_palpation",
+      "titre": "Poste 3 : Palpation de sécurité"
+    },
+    {
+      "id": "ldvelh",
+      "type": "ldvelh",
+      "titre": "Aventure (LDVELH) : 3 postes → OPJ"
+    },
+    {
+      "id": "evaluation",
+      "type": "evaluation",
+      "titre": "Évaluation finale certificative"
+    },
+    {
+      "id": "fiche_e32",
+      "type": "fiche_activite_e32",
+      "titre": "Fiche d'activité (E32)"
+    }
+  ],
+  "ordre": 5,
+  "parcours": "premiere",
+  "parcoursLabel": "Palier 2 · Première — Consolidation & Situations complexes",
+  "objectifMetier": "APS · Filtrage & Palpation (L613-3)"
+}

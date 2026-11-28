@@ -1,0 +1,445 @@
+{
+  "diplome": "Bac Pro Métiers de la Sécurité",
+  "etablissement": "Lycée François Arago · Arago Sécurité",
+  "bareme": {
+    "0": {
+      "short": "- -",
+      "label": "Débutant",
+      "pts": 4,
+      "seuilMin": 0,
+      "col": [
+        138,
+        48,
+        32
+      ]
+    },
+    "1": {
+      "short": "- +",
+      "label": "Fonctionnel",
+      "pts": 8,
+      "seuilMin": 40,
+      "col": [
+        138,
+        90,
+        32
+      ]
+    },
+    "2": {
+      "short": "+",
+      "label": "Maîtrise",
+      "pts": 15,
+      "seuilMin": 65,
+      "col": [
+        46,
+        110,
+        58
+      ]
+    },
+    "3": {
+      "short": "++",
+      "label": "Expert",
+      "pts": 20,
+      "seuilMin": 85,
+      "col": [
+        26,
+        74,
+        34
+      ]
+    },
+    "na": {
+      "short": "N/E",
+      "label": "Non Évalué",
+      "pts": null,
+      "seuilMin": null,
+      "col": [
+        176,
+        173,
+        168
+      ]
+    }
+  },
+  "fonctions": [
+    {
+      "id": "f1",
+      "shortLabel": "Fonction 1 — Sécurité espaces publics/privés",
+      "label": "Fonction 1 — La Sécurité dans les Espaces Publics ou Privés",
+      "activites": [
+        {
+          "code": "A1.1",
+          "label": "A1.1 · Contribuer à la sécurisation d'une manifestation à caractère sportif, social, festif, culturel",
+          "criteres": [
+            {
+              "name": "c_a11_c1",
+              "code": "A1.1 C1",
+              "tache": "A1.1 C1 · Recueillir et transmettre les informations",
+              "critere": "Le recueil et la transmission des informations sont effectués de manière opportune et précise"
+            },
+            {
+              "name": "c_a11_c2",
+              "code": "A1.1 C2",
+              "tache": "A1.1 C2 · Procéder aux contrôles, filtrage et palpation",
+              "critere": "Les contrôles, filtrages et palpations sont réalisés conformément aux techniques requises. La réglementation en vigueur est respectée"
+            }
+          ]
+        },
+        {
+          "code": "A1.2",
+          "label": "A1.2 · Intervenir lors d'une situation d'infraction",
+          "criteres": [
+            {
+              "name": "c_a12_c1",
+              "code": "A1.2 C1",
+              "tache": "A1.2 C1 · Qualifier et classifier une infraction",
+              "critere": "L'intervention effectuée en sécurité est adaptée au contexte et à la nature de l'infraction"
+            },
+            {
+              "name": "c_a12_c2",
+              "code": "A1.2 C2",
+              "tache": "A1.2 C2 · Identifier le rôle des différents acteurs",
+              "critere": "L'intervention effectuée en sécurité est adaptée au contexte et à la nature de l'infraction"
+            },
+            {
+              "name": "c_a12_c3",
+              "code": "A1.2 C3",
+              "tache": "A1.2 C3 · Mettre en œuvre les procédures requises en fonction de la nature de la situation",
+              "critere": "Les moyens sont mis en œuvre pour permettre d'identifier les acteurs et leur rôle respectif"
+            },
+            {
+              "name": "c_a12_c4",
+              "code": "A1.2 C4",
+              "tache": "A1.2 C4 · Mettre en œuvre les gestes techniques professionnels d'intervention",
+              "critere": "Les gestes sont sûrs et adaptés. Le comportement en intervention est adapté à la situation"
+            }
+          ]
+        },
+        {
+          "code": "A1.3",
+          "label": "A1.3 · Participer au maintien du bon ordre, de la salubrité, de la tranquillité sur la voie publique ou dans un espace privé",
+          "criteres": [
+            {
+              "name": "c_a13_c1",
+              "code": "A1.3 C1",
+              "tache": "A1.3 C1 · Mettre en œuvre les techniques individuelles et/ou collectives d'évacuation",
+              "critere": "Les techniques individuelles et/ou collectives d'évacuation sont respectées"
+            },
+            {
+              "name": "c_a13_c2",
+              "code": "A1.3 C2",
+              "tache": "A1.3 C2 · Identifier les incidents ou atteintes à la tranquillité publique et donner l'alerte",
+              "critere": "L'alerte donnée est opportune, judicieuse et précise"
+            },
+            {
+              "name": "c_a13_c3",
+              "code": "A1.3 C3",
+              "tache": "A1.3 C3 · Prévenir les services ou personnes compétents et habilités",
+              "critere": "Les comportements sont adaptés à la situation"
+            },
+            {
+              "name": "c_a13_c4",
+              "code": "A1.3 C4",
+              "tache": "A1.3 C4 · Identifier et mettre en œuvre les actions adaptées à la sauvegarde et à la protection du site",
+              "critere": "La tranquillité, la sécurité et la salubrité publiques sont assurées"
+            }
+          ]
+        },
+        {
+          "code": "A1.4",
+          "label": "A1.4 · Intervenir en sécurité routière",
+          "criteres": [
+            {
+              "name": "c_a14_c1",
+              "code": "A1.4 C1",
+              "tache": "A1.4 C1 · Identifier les infractions au code de la route",
+              "critere": "Les infractions au code de la route sont correctement identifiées"
+            },
+            {
+              "name": "c_a14_c2",
+              "code": "A1.4 C2",
+              "tache": "A1.4 C2 · Appliquer les techniques permettant de gérer la circulation ou les barrages routiers",
+              "critere": "Le risque lié au non-respect de la sécurité routière est contenu"
+            },
+            {
+              "name": "c_a14_c3",
+              "code": "A1.4 C3",
+              "tache": "A1.4 C3 · Assurer la protection des lieux",
+              "critere": "Le lieu de l'accident est protégé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "shortLabel": "Fonction 2 — Sécurité incendie",
+      "label": "Fonction 2 — La Sécurité Incendie",
+      "activites": [
+        {
+          "code": "A2.1",
+          "label": "A2.1 · Respecter et faire respecter les consignes de sécurité",
+          "criteres": [
+            {
+              "name": "c_a21_c1",
+              "code": "A2.1 C1",
+              "tache": "A2.1 C1 · Se repérer dans les lieux",
+              "critere": "Les particularités du site sont identifiées. Les plans d'interventions sont connus. Les installations techniques sont localisées"
+            },
+            {
+              "name": "c_a21_c2",
+              "code": "A2.1 C2",
+              "tache": "A2.1 C2 · Vérifier l'application des consignes de sécurité",
+              "critere": "Les consignes de sécurité sont respectées"
+            }
+          ]
+        },
+        {
+          "code": "A2.2",
+          "label": "A2.2 · Alerter",
+          "criteres": [
+            {
+              "name": "c_a22_c1",
+              "code": "A2.2 C1",
+              "tache": "A2.2 C1 · Interpréter l'alarme",
+              "critere": "La nature de l'alarme est correctement interprétée"
+            },
+            {
+              "name": "c_a22_c2",
+              "code": "A2.2 C2",
+              "tache": "A2.2 C2 · Effectuer ou faire effectuer la levée de doute",
+              "critere": "La levée de doute est effectuée"
+            },
+            {
+              "name": "c_a22_c3",
+              "code": "A2.2 C3",
+              "tache": "A2.2 C3 · Alerter",
+              "critere": "L'alerte est donnée avec pertinence"
+            },
+            {
+              "name": "c_a22_c4",
+              "code": "A2.2 C4",
+              "tache": "A2.2 C4 · Sécuriser le site",
+              "critere": "Les mesures de sécurité sont prises avec efficacité"
+            },
+            {
+              "name": "c_a22_c5",
+              "code": "A2.2 C5",
+              "tache": "A2.2 C5 · Guider les services de secours (mesures de sécurité)",
+              "critere": "Les mesures de sécurité sont prises avec efficacité"
+            },
+            {
+              "name": "c_a22_c6",
+              "code": "A2.2 C6",
+              "tache": "A2.2 C6 · Guider les services de secours (accueil et orientation)",
+              "critere": "Les services de secours sont accueillis, renseignés et orientés"
+            }
+          ]
+        },
+        {
+          "code": "A2.3",
+          "label": "A2.3 · Éteindre un feu",
+          "criteres": [
+            {
+              "name": "c_a23_c1",
+              "code": "A2.3 C1",
+              "tache": "A2.3 C1 · Intervenir sur un début d'incendie",
+              "critere": "Les moyens à engager sont identifiés conformément aux techniques professionnelles"
+            },
+            {
+              "name": "c_a23_c2",
+              "code": "A2.3 C2",
+              "tache": "A2.3 C2 · Utiliser les moyens d'extinction adaptés du site",
+              "critere": "Les moyens à engager sont identifiés conformément aux techniques professionnelles"
+            },
+            {
+              "name": "c_a23_c3",
+              "code": "A2.3 C3",
+              "tache": "A2.3 C3 · Réaliser des sauvetages",
+              "critere": "Le contexte de l'intervention est pris en compte. L'intégration dans la chaîne de secours est réussie"
+            },
+            {
+              "name": "c_a23_c4",
+              "code": "A2.3 C4",
+              "tache": "A2.3 C4 · Réaliser des mises en sécurité",
+              "critere": "Les règles relatives à sa propre sécurité sont respectées"
+            },
+            {
+              "name": "c_a23_c5",
+              "code": "A2.3 C5",
+              "tache": "A2.3 C5 · Mettre en œuvre les gestes techniques avec les équipements et matériels appropriés",
+              "critere": "Les gestes sont réalisés conformément aux techniques professionnelles. Les règles relatives à la sécurité individuelle et collective sont respectées"
+            },
+            {
+              "name": "c_a23_c6",
+              "code": "A2.3 C6",
+              "tache": "A2.3 C6 · Maintenir la capacité opérationnelle des matériels et équipements",
+              "critere": "Les véhicules, les équipements et les matériels sont remis en état et sont opérationnels"
+            }
+          ]
+        },
+        {
+          "code": "A2.4",
+          "label": "A2.4 · Rédiger des écrits professionnels et rendre compte oralement",
+          "criteres": [
+            {
+              "name": "c_a24_c3",
+              "code": "A2.4 C3",
+              "tache": "A2.4 C3 · Rendre compte oralement à sa hiérarchie",
+              "critere": "Les informations recueillies et transmises sont pertinentes et indispensables"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "shortLabel": "Fonction 3 — Secours à personne",
+      "label": "Fonction 3 — Le Secours à Personne",
+      "activites": [
+        {
+          "code": "A3.1",
+          "label": "A3.1 · Assurer les missions de secours et d'assistance aux victimes, seul ou en équipe",
+          "criteres": [
+            {
+              "name": "c_a31_c1",
+              "code": "A3.1 C1",
+              "tache": "A3.1 C1 · Assurer la sécurité du sauveteur, de la victime et des tiers",
+              "critere": "La victime est prise en charge efficacement dans des délais raisonnables"
+            },
+            {
+              "name": "c_a31_c2",
+              "code": "A3.1 C2",
+              "tache": "A3.1 C2 · Alerter les services de secours compétents",
+              "critere": "La victime est prise en charge efficacement dans des délais raisonnables"
+            },
+            {
+              "name": "c_a31_c3",
+              "code": "A3.1 C3",
+              "tache": "A3.1 C3 · Assister et porter secours aux victimes",
+              "critere": "Les règles d'hygiène sont respectées. Les protocoles d'intervention sont appliqués. Les automatismes opérationnels sont mis en œuvre. Les risques sont clairement identifiés"
+            },
+            {
+              "name": "c_a31_c4",
+              "code": "A3.1 C4",
+              "tache": "A3.1 C4 · Garder la maîtrise de soi",
+              "critere": "Le comportement face à l'événement est maîtrisé"
+            },
+            {
+              "name": "c_a31_c5",
+              "code": "A3.1 C5",
+              "tache": "A3.1 C5 · Renseigner les secours organisés",
+              "critere": "Les services de secours sont accueillis, renseignés et orientés en rendant compte des actions réalisées"
+            }
+          ]
+        },
+        {
+          "code": "A3.2",
+          "label": "A3.2 · Maintenir la capacité opérationnelle des matériels",
+          "criteres": [
+            {
+              "name": "c_a32_c1",
+              "code": "A3.2 C1",
+              "tache": "A3.2 C1 · Assurer la remise en conformité des matériels",
+              "critere": "Les matériels sont remis en état de fonctionnement et réapprovisionnés. Les déchets sont triés et évacués en respectant les règles"
+            },
+            {
+              "name": "c_a32_c2",
+              "code": "A3.2 C2",
+              "tache": "A3.2 C2 · Respecter les protocoles de nettoyage",
+              "critere": "Les protocoles de nettoyage du véhicule de secours sont respectés. Les règles d'asepsie sont respectées"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "shortLabel": "Fonction 4 — Prévention & protection",
+      "label": "Fonction 4 — La Prévention et la Protection des Personnes, des Biens et de l'Environnement",
+      "activites": [
+        {
+          "code": "A4.1",
+          "label": "A4.1 · Assurer la surveillance des lieux et des accès dans des sites (ERP, IGH, ITGH, industriels, autres)",
+          "criteres": [
+            {
+              "name": "c_a41_c1",
+              "code": "A4.1 C1",
+              "tache": "A4.1 C1 · Assurer la surveillance des lieux et des accès",
+              "critere": "Les réglementations spécifiques sont respectées. Les conditions d'accès sont respectées. Les informations sont correctement interprétées. L'utilisation des SSI et/ou détection d'intrusion est maîtrisée"
+            },
+            {
+              "name": "c_a41_c2",
+              "code": "A4.1 C2",
+              "tache": "A4.1 C2 · Analyser les images issues de la vidéo protection et prendre les mesures adaptées",
+              "critere": "Les outils de vidéo protection sont utilisés à bon escient et dans les règles de déontologie"
+            },
+            {
+              "name": "c_a41_c3",
+              "code": "A4.1 C3",
+              "tache": "A4.1 C3 · Manager une équipe",
+              "critere": "La transmission des connaissances est correctement effectuée. La gestion de l'équipe est assurée. Le poste de sécurité est opérationnel"
+            },
+            {
+              "name": "c_a41_c4",
+              "code": "A4.1 C4",
+              "tache": "A4.1 C4 · Transmettre des connaissances professionnelles à son équipe",
+              "critere": "Les règles de transmission radio sont connues et maîtrisées"
+            },
+            {
+              "name": "c_a41_c5",
+              "code": "A4.1 C5",
+              "tache": "A4.1 C5 · Organiser le fonctionnement d'un poste de sécurité",
+              "critere": "Les rondes de surveillance sont accomplies avec rigueur. La levée de doute est effectuée"
+            },
+            {
+              "name": "c_a41_c6",
+              "code": "A4.1 C6",
+              "tache": "A4.1 C6 · Rendre compte",
+              "critere": "Les situations génératrices de risque font l'objet d'une communication auprès de la hiérarchie. Les informations sont correctement restituées"
+            }
+          ]
+        },
+        {
+          "code": "A4.2",
+          "label": "A4.2 · Protéger l'intégrité physique des personnes",
+          "criteres": [
+            {
+              "name": "c_a42_c1",
+              "code": "A4.2 C1",
+              "tache": "A4.2 C1 · Prendre les mesures pour protéger son intégrité physique et celle des autres",
+              "critere": "Les mesures prises sont adaptées. Les actes délictueux sont identifiés. Le champ d'intervention est circonscrit. L'intervention est opportune et efficace"
+            },
+            {
+              "name": "c_a42_c2",
+              "code": "A4.2 C2",
+              "tache": "A4.2 C2 · Gérer son comportement en situation de tension",
+              "critere": "Le comportement est adapté aux situations rencontrées"
+            }
+          ]
+        },
+        {
+          "code": "A4.3",
+          "label": "A4.3 · Constater et identifier les atteintes aux biens / à l'environnement, les situations à risque",
+          "criteres": [
+            {
+              "name": "c_a43_c1",
+              "code": "A4.3 C1",
+              "tache": "A4.3 C1 · Alerter les services compétents",
+              "critere": "Les autorités compétentes sont informées de manière précise"
+            },
+            {
+              "name": "c_a43_c2",
+              "code": "A4.3 C2",
+              "tache": "A4.3 C2 · Appliquer les protocoles adaptés à la situation",
+              "critere": "Les plans de préventions sont connus. Les actions conduites sont conformes aux différents protocoles"
+            },
+            {
+              "name": "c_a43_c3",
+              "code": "A4.3 C3",
+              "tache": "A4.3 C3 · Mettre en œuvre les mesures conservatoires",
+              "critere": "Les traces et les indices sont préservés"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

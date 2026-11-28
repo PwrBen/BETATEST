@@ -1,0 +1,230 @@
+[
+  {
+    "terme": "3D (Dégradation, Détérioration, Destruction)",
+    "definition": "Délits contre les biens (Art. 322-1 CP) pouvant justifier une légitime défense des biens (Art. 122-5 al. 2 CP) sans jamais autoriser d'homicide volontaire."
+  },
+  {
+    "terme": "APJA",
+    "definition": "Agent de Police Judiciaire Adjoint (Art. 21 CPP / L2224-1 CPP 2029), notamment les policiers municipaux assermentés travaillant sous l'autorité du Maire (Art. L511-1 CSI)."
+  },
+  {
+    "terme": "Appréhension (vs Interpellation)",
+    "definition": "L'interpellation est purement verbale (sommation, méthode DESC). L'appréhension consiste à saisir et retenir l'auteur supposé d'un crime ou délit flagrant puni d'emprisonnement avec une contrainte nécessaire et proportionnée jusqu'à remise à l'OPJ (Art. 73 CPP / L1511-1 CPP 2029)."
+  },
+  {
+    "terme": "APS & Carte CNAPS",
+    "definition": "Agent de Prévention et de Sécurité titulaire d'une carte professionnelle dématérialisée délivrée par le CNAPS (valable 5 ans, renouvellement 6 mois avant, casier vierge et fichier TAJ compatible)."
+  },
+  {
+    "terme": "Arme (Art. 132-75 CP)",
+    "definition": "4 cas juridiques : arme par nature (couteau, pistolet), arme par destination (barre de fer, pied-de-biche, pavé, lampe torche détournée), arme par imitation (réplique créant confusion) et animal utilisé pour menacer/blesser."
+  },
+  {
+    "terme": "Contrôle / Relevé / Recueil d'identité",
+    "definition": "Contrôle d'identité (Art. 78-2 / L3222-1 CPP) : réservé OPJ/APJ. Relevé d'identité (Art. 78-6 / L3222-3 CPP) : Police Municipale sur contravention. Recueil d'identité / Vérification d'accès : seul acte autorisé à l'APS (sans contrainte ni confiscation de pièce)."
+  },
+  {
+    "terme": "DESAC",
+    "definition": "Méthode de relevé signalétique : Description physique (du bas vers le haut à la radio), État/tenue vestimentaire, Signes comportementaux, Actions chronologiques, Contexte."
+  },
+  {
+    "terme": "DESC (Méthode)",
+    "definition": "Outil de communication verbale et de gestion de conflit : Décrire les faits (sans jugement), Exprimer les conséquences, Spécifier une solution, Conclure (cadre légal ou issue)."
+  },
+  {
+    "terme": "État de nécessité (Art. 122-7 CP)",
+    "definition": "Cause d'irresponsabilité pénale permettant d'accomplir un acte nécessaire et proportionné face à un danger actuel ou imminent hors agression (« choisir le moindre mal »)."
+  },
+  {
+    "terme": "Flagrance (Art. 53 / L3312-1 CPP)",
+    "definition": "Crime ou délit qui se commet actuellement, vient de se commettre, ou en temps très voisin (clameur publique, possession d'objets, traces ou indices)."
+  },
+  {
+    "terme": "Gel des lieux (Art. 54 / L3322-1 à L3322-3 CPP & 434-4 CP)",
+    "definition": "Isolement immédiat d'une scène d'infraction sans rien toucher ni déplacer pour préserver les traces et indices avant l'arrivée des OPJ et éviter le délit d'entrave."
+  },
+  {
+    "terme": "Légitime défense (Art. 122-5 & 122-6 CP)",
+    "definition": "Al. 1 (Personnes) : atteinte injustifiée, immédiate, riposte nécessaire et proportionnée. Al. 2 (Biens) : interrompre un crime/délit contre un bien sans jamais tuer. Art. 122-6 : présomption simple (intrusion nocturne en lieu habité ou vol avec violence)."
+  },
+  {
+    "terme": "Menottage / Entrave (Art. 803 / L1121-3 & L1111-2 CPP)",
+    "definition": "Uniquement si l'individu appréhendé est dangereux pour autrui/lui-même ou susceptible de fuir. Surveillance continue obligatoire et protection contre toute photo/vidéo par des tiers."
+  },
+  {
+    "terme": "OPJ",
+    "definition": "Officier de Police Judiciaire (Police nationale / Gendarmerie). Seul habilité au contrôle d'identité contraint, à la fouille corporelle intégrale (Art. 63-7 CPP) et à la garde à vue (Art. 62-2 / L3523-1 CPP)."
+  },
+  {
+    "terme": "PCS (vs CSU)",
+    "definition": "Poste de Commandement et de Sécurité (secteur privé : vidéosurveillance, alarmes, radio, main courante). À distinguer du CSU (Centre de Supervision Urbain de la Police Municipale : vidéoprotection)."
+  },
+  {
+    "terme": "Points critiques (Triade)",
+    "definition": "Point dangereux (risque intrinsèque : produits chimiques, TGBT), Point sensible (convoité pour sa valeur/données : coffre, serveurs), Point vulnérable (sa destruction paralyse le site : arrivée électrique/eau)."
+  },
+  {
+    "terme": "PPMS",
+    "definition": "Plan Particulier de Mise en Sûreté propre à chaque établissement scolaire face aux risques majeurs (intrusion, colis suspect, risque naturel/technologique)."
+  },
+  {
+    "terme": "Procédure radio (3 règles d'or)",
+    "definition": "1) Jamais de nom patronymique (indicatifs uniquement) ; 2) L'émetteur initial clôt l'échange (TERMINÉ) ; 3) Ne jamais interrompre (sauf urgence absolue). Structure : Destinataire de Émetteur · Je suis / Je vois / Je fais-Je demande · Parlez / Terminé."
+  },
+  {
+    "terme": "QQOQCP",
+    "definition": "Structure professionnelle du compte rendu factuel (bref, factuel, signé) : Introduction (Qui, Quoi, Quand, Où) → Développement (Pourquoi, Comment) → Conclusion (Actions menées)."
+  },
+  {
+    "terme": "SST (Chronologie secours)",
+    "definition": "Sauveteur Secouriste du Travail : 1) Bilan circonstanciel / Protection + EPI → 2) Bilan d'urgence vitale → 3) Gestes de secours → 4) Alerte 15/112 → 5) Accueil/guidage des secours → 6) Surveillance continue."
+  },
+  {
+    "terme": "Tentative punissable (Art. 121-5 CP)",
+    "definition": "Commencement d'exécution + absence de désistement volontaire (ex. fuite provoquée par l'apparition manifeste de l'agent). Punie comme l'infraction consommée."
+  },
+  {
+    "terme": "Vidéoprotection vs Vidéosurveillance (Fiche 32)",
+    "definition": "Vidéoprotection (Art. L251-1 à L255-1 CSI) : voie publique et lieux ouverts au public (magasin, centre commercial, lycée). Vidéosurveillance (RGPD & Code du travail) : lieux privés non ouverts au public (entrepôt industriel, bureaux, zones internes)."
+  },
+  {
+    "terme": "VIDOCQ (Méthode) & 3P",
+    "definition": "Observer le site en « pensant comme l'adversaire » sur 4 piliers (Environnement, Accès, Humain, Technique) pour appliquer les 3P : Prévision, Prévention, Protection."
+  },
+  {
+    "terme": "Assermentation & Force probante",
+    "definition": "Prestation de serment devant le tribunal (obligatoire pour les policiers municipaux et gardes champêtres) conférant force probante aux procès-verbaux jusqu'à preuve contraire."
+  },
+  {
+    "terme": "Fiche descriptive d'état du véhicule",
+    "definition": "Document établi par l'agent avant tout chargement en fourrière (rayures, chocs, vitres, accessoires + photos) afin d'éviter tout litige en responsabilité civile (Art. 1240 CC)."
+  },
+  {
+    "terme": "Relevé de valves (Marquage craie)",
+    "definition": "Technique de constatation consistant à noter la position horaire (cadran 1h–12h) des valves des 4 roues et à tracer un repère à la craie pneu/chaussée afin de prouver qu'un véhicule n'a pas bougé pendant plus de 7 jours (Art. R417-12 Code de la route)."
+  },
+  {
+    "terme": "Stationnement abusif (« véhicule ventouse »)",
+    "definition": "Stationnement ininterrompu d'un véhicule en un même point de la voie publique pendant plus de 7 jours (ou durée inférieure fixée par arrêté municipal — Art. R417-12 Code de la route)."
+  },
+  {
+    "terme": "4 A (Chronologie incendie)",
+    "definition": "Analyser l'alarme et lever le doute → Alerter les sapeurs-pompiers (18/112) et déclencher l'évacuation → Agir (évacuer, assister, début de feu, sécuriser) → Accueillir et guider les secours (obéir au COS)."
+  },
+  {
+    "terme": "Backdraft (Explosion de fumées)",
+    "definition": "Explosion brutale provoquée par un apport soudain d'oxygène lorsqu'on ouvre la porte d'un local fermé contenant un feu couvant. Règle : tester la porte du dos de la main ; ne jamais ouvrir une porte chaude."
+  },
+  {
+    "terme": "Classes de feux (A, B, C, D, F, L)",
+    "definition": "A : solides/braises ; B : liquides/solides liquéfiables ; C : gaz ; D : métaux ; F : huiles/graisses de cuisson ; L : batteries Lithium-Ion. Il n'existe pas de classe « électrique » (couper le courant d'abord)."
+  },
+  {
+    "terme": "COS (Commandant des Opérations de Secours)",
+    "definition": "Officier des sapeurs-pompiers qui prend la direction de l'intervention à l'arrivée des secours. L'agent SSIAP lui remet plans/clés/bilan et devient son relais."
+  },
+  {
+    "terme": "Flash-over (Embrasement généralisé éclair)",
+    "definition": "Passage brutal d'un feu en croissance à l'inflammation totale de toute la pièce. L'attaque à l'extincteur n'est possible qu'au stade d'éclosion."
+  },
+  {
+    "terme": "RIA (Robinet d'Incendie Armé)",
+    "definition": "Tuyau semi-rigide alimenté en eau en permanence, manœuvrable par une seule personne : dérouler entièrement sans spires, ouvrir la vanne, régler jet droit/diffusé. Jamais sur électricité sous tension."
+  },
+  {
+    "terme": "SSIAP 1 / 2 / 3",
+    "definition": "Service de Sécurité Incendie et d'Assistance aux Personnes (Arrêté 2 mai 2005) : SSIAP 1 agent, SSIAP 2 chef d'équipe, SSIAP 3 chef de service. Recyclage tous les 3 ans."
+  },
+  {
+    "terme": "Triangle & Tétraèdre du feu",
+    "definition": "Combustible + Comburant (O₂) + Énergie d'activation (+ Réaction en chaîne). Éteindre un feu = supprimer au moins un côté : Refroidir (eau), Étouffer (CO₂/mousse/couverture), Séparer (vanne gaz), Inhiber (poudre)."
+  },
+  {
+    "terme": "Acquittement (ECS)",
+    "definition": "Action au tableau de signalisation confirmant la prise en compte de l'alarme (arrêt du buzzer local). N'éteint pas le feu et ne réarme jamais le SSI : impose toujours une levée de doute."
+  },
+  {
+    "terme": "CMSI (Centralisateur de Mise en Sécurité Incendie)",
+    "definition": "Cœur du SMSI qui commande automatiquement ou manuellement les DAS (portes coupe-feu, désenfumage, clapets, déverrouillage issues, arrêt ventilation, rappel ascenseurs) et l'UGA."
+  },
+  {
+    "terme": "DAS (Dispositifs Actionnés de Sécurité)",
+    "definition": "Équipements qui passent de la position d'attente (veille) à la position de sécurité en cas d'alarme : portes coupe-feu, volets/exutoires de désenfumage, clapets coupe-feu, déverrouillage des issues contrôlées, arrêt CTA, rappel ascenseurs."
+  },
+  {
+    "terme": "DM (Déclencheur Manuel)",
+    "definition": "Boîtier rouge à membrane déformable placé près des issues permettant à toute personne de signaler un sinistre. Doit être réarmé physiquement avec sa clé dédiée avant de pouvoir réarmer l'ECS."
+  },
+  {
+    "terme": "ECS (Équipement de Contrôle et de Signalisation)",
+    "definition": "Tableau du SDI au PCS recevant les signaux des détecteurs automatiques et des DM (états : Veille, Alarme feu, Dérangement, Hors service)."
+  },
+  {
+    "terme": "Position d'attente vs Position de sécurité (DAS)",
+    "definition": "Position d'attente : état normal de veille du bâtiment (portes CF maintenues par ventouses, volets fermés, ventilation en marche, accès actifs). Position de sécurité : état déclenché lors d'une alarme feu (compartimentage, désenfumage, évacuation)."
+  },
+  {
+    "terme": "UGA (Unité de Gestion d'Alarme)",
+    "definition": "Module du CMSI qui gère la temporisation d'alarme restreinte et commande les diffuseurs sonores et flashs lumineux d'évacuation générale."
+  },
+  {
+    "terme": "Bilan circonstanciel (Protection 360°)",
+    "definition": "Analyse immédiate visuelle, auditive et olfactive des lieux avant d'approcher une victime : 1) Supprimer le danger sans risque, 2) Isoler/baliser la zone, 3) Soustraire la victime (dégagement d'urgence en dernier recours)."
+  },
+  {
+    "terme": "Couverture de survie (Sens d'utilisation)",
+    "definition": "Face DORÉE vers l'extérieur (argentée contre le corps) pour protéger du froid, du vent et de la pluie (99 % des cas). Face ARGENTÉE vers l'extérieur pour réfléchir le soleil en cas de coup de chaleur."
+  },
+  {
+    "terme": "Dégagement d'urgence",
+    "definition": "Déplacement exceptionnel d'une victime dans l'axe tête-cou-tronc (traction par les chevilles sur sol plat/lisse, ou par les poignets/aisselles sur sol encombré/marches), autorisé uniquement si 4 conditions sont réunies : danger RÉEL, IMMÉDIAT/VITAL, NON CONTRÔLABLE et victime INCAPABLE de s'y soustraire."
+  },
+  {
+    "terme": "FR-Alert & SAIP",
+    "definition": "Dispositifs officiels d'alerte aux populations : notification cellulaire FR-Alert sur smartphone et sirènes SAIP (3 cycles de 1 min 41 s = confinement en bâtiment en dur, fin = son continu 30 s)."
+  },
+  {
+    "terme": "Gasps (Piège de l'arrêt cardiaque)",
+    "definition": "Mouvements respiratoires réflexes lents, bruyants et saccadés au début d'un arrêt cardiaque. Un gasp N'EST PAS une respiration normale : il impose la RCP immédiate (30/2) et le DAE."
+  },
+  {
+    "terme": "LVA (Libération des Voies Aériennes)",
+    "definition": "Desserrer col/cravate/ceinture, une main sur le front et 2–3 doigts sous la pointe OSSEUSE du menton (jamais les parties molles), basculer doucement la tête en arrière et ouvrir la bouche pour apprécier la respiration sur 10 secondes max."
+  },
+  {
+    "terme": "P-E-A-S (Chronologie Secours)",
+    "definition": "Protéger (soi, victime, tiers) → Examiner (saignement/étouffement, conscience, LVA + respiration 10 s) → Alerter (15/18/112/114, ne jamais raccrocher le premier) → Secourir & Surveiller en continu."
+  },
+  {
+    "terme": "Trousse de secours (Interdits)",
+    "definition": "Strictement interdits dans une trousse de secours de site : tout médicament (paracétamol, aspirine, pommade), coton hydrophile, alcool à 90° et éosine colorée."
+  },
+  {
+    "terme": "DAE (Défibrillateur Automatisé Externe)",
+    "definition": "Appareil vocal 100 % sécurisé analysant le rythme cardiaque et délivrant un choc si nécessaire. Électrodes sur peau nue (clavicule droite + aisselle gauche chez l'adulte). Ne jamais toucher la victime pendant l'analyse et le choc, reprendre immédiatement la RCP après le choc, laisser le DAE allumé/branché jusqu'à relève."
+  },
+  {
+    "terme": "PLS (Position Latérale de Sécurité)",
+    "definition": "Position stable sur le côté destinée à une victime inconsciente qui respire (événement non traumatique) afin d'empêcher la chute de la langue et l'étouffement par les liquides/vomissements. Jambe du dessus à 90° et bouche ouverte vers le sol ; femme enceinte de préférence côté gauche."
+  },
+  {
+    "terme": "RCP (Réanimation Cardio-Pulmonaire)",
+    "definition": "Alternance de compressions thoraciques (centre de la poitrine, moitié inférieure du sternum) et d'insufflations : 30/2 chez l'adulte (2 mains, 5–6 cm, 100–120/min) ; 15/2 chez l'enfant (1 ou 2 mains, 5 cm) et le nourrisson (2 pouces, 4 cm) après 5 insufflations initiales. Si bouche-à-bouche impossible : compressions continues sans interruption."
+  },
+  {
+    "terme": "VITE (Mémo AVC)",
+    "definition": "Repérage d'un Accident Vasculaire Cérébral : Visage paralysé (bouche asymétrique), Inertie d'un membre (bras/jambe), Trouble de la parole, En urgence (appeler le 15/112 et noter l'heure exacte du début des signes)."
+  },
+  {
+    "terme": "Chef d'équipe / Chef de poste (SSIAP 2)",
+    "definition": "Responsable opérationnel qui planifie, répartit, briefe, contrôle, forme, motive et protège son équipe. En situation de crise, il reste au PCS pour piloter, déléguer, contrôler et passer le commandement au COS."
+  },
+  {
+    "terme": "Méthode pédagogique en 4 temps (SSIAP 2)",
+    "definition": "Séquence courte de formation interne (15–20 min) : 1) Expliquer l'objectif → 2) Démontrer le geste/procédure → 3) Faire pratiquer → 4) Évaluer et corriger (RETEX)."
+  },
+  {
+    "terme": "RETEX (Retour d'Expérience)",
+    "definition": "Débriefing collectif et constructif organisé après un incident ou un exercice d'évacuation afin d'analyser ce qui a fonctionné, corriger les écarts et renforcer la préparation de l'équipe."
+  }
+]

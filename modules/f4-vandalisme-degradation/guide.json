@@ -1,0 +1,338 @@
+{
+  "briefing": {
+    "contexte": "Ce matin, lors de la première ronde d'ouverture, vous découvrez qu'une porte vitrée de l'entreprise a été vandalisée pendant la nuit. Des éclats de verre jonchent le sol et une tentative d'effraction est également soupçonnée à l'arrière du site. Vous devez appliquer la procédure officielle pour sécuriser la zone, récolter les preuves (photos, vidéoprotection, témoignage) et dresser un rapport complet.",
+    "problematique": "Comment sécuriser une zone dégradée sans détruire de preuves, exploiter la vidéoprotection et recouper un témoignage pour produire un rapport exploitable par la direction, la maintenance et les forces de l'ordre ?",
+    "defis": [
+      {
+        "titre": "Constat & Mesures conservatoires",
+        "texte": "Délimiter la zone dangereuse (verre brisé), alerter la maintenance et réaliser des clichés multi-angles avant toute modification."
+      },
+      {
+        "titre": "Exploitation vidéoprotection",
+        "texte": "Isoler rapidement la séquence pertinente, repérer les indices visuels et proposer une stratégie d'enquête dans le respect du RGPD."
+      },
+      {
+        "titre": "Analyse croisée & Rapport",
+        "texte": "Recouper le témoignage de l'agent d'entretien (02h30), la vidéo et le constat pour étayer le dépôt de plainte de l'établissement."
+      }
+    ],
+    "protocole": [
+      {
+        "titre": "1. Constat",
+        "points": [
+          "Photographier les dégâts sous plusieurs angles (plan large, plans rapprochés, contexte).",
+          "Délimiter la zone si nécessaire (risque de coupure, effondrement de vitrage, préservation des traces).",
+          "Identifier les témoins potentiels présents lors ou à proximité des faits."
+        ]
+      },
+      {
+        "titre": "2. Action",
+        "points": [
+          "1. Sécuriser la zone endommagée (interdiction d'accès / balisage).",
+          "2. Consulter et sauvegarder les enregistrements (Vidéoprotection Art. L251-2 CSI pour la façade ouverte au public · Vidéosurveillance RGPD pour la cour arrière privée — Fiche 32).",
+          "3. Alerter la maintenance si risque (verre cassé, défaut de fermeture, sécurisation provisoire).",
+          "4. Déposer plainte selon les consignes de l'établissement (représentant légal / direction)."
+        ]
+      },
+      {
+        "titre": "3. Rapport",
+        "points": [
+          "Date, heure et lieu précis de la découverte et des faits estimés.",
+          "Nature et étendue des dégradations constatées.",
+          "Estimation cohérente des dommages et des impacts opérationnels.",
+          "Liste chronologique des actions entreprises et pièces jointes (photos, vidéos, témoignage).",
+          "Méthode QQOQCP (Chap. 07) : compte rendu bref, factuel (temps du passé, aucune supposition) et signé — fondement de la responsabilité civile (Art. 1240 CC) et pénale (Art. 121-1 CP)."
+        ]
+      }
+    ],
+    "quizFlash": [
+      {
+        "question": "En découvrant une grande façade vitrée brisée lors de la première ronde matinale, quelle règle s'impose avant tout nettoyage ?",
+        "options": [
+          "Balayer rapidement les éclats de verre pour ne pas gêner l'arrivée des salariés en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "Sécuriser et délimiter la zone, photographier les dégâts sous plusieurs angles sans rien déplacer, puis alerter la maintenance et la hiérarchie.",
+          "Prendre une seule photo floue de loin puis ouvrir la porte voisine au public."
+        ],
+        "bonneReponse": 1,
+        "explication": "Le constat photo multi-angles et la sécurisation de la zone doivent impérativement précéder toute intervention de nettoyage ou de remise en état."
+      },
+      {
+        "question": "Qui est juridiquement habilité à déposer plainte au nom de l'entreprise victime de dégradations ?",
+        "options": [
+          "N'importe quel visiteur témoin des dégâts.",
+          "L'agent d'entretien qui a entendu le bruit dans la nuit.",
+          "Le représentant légal de l'établissement (direction ou personne mandatée), appuyé par le rapport et les preuves de l'agent de sûreté."
+        ],
+        "bonneReponse": 2,
+        "explication": "L'agent de sûreté rassemble les preuves et rédige le rapport, tandis que la direction (représentant légal) décide et effectue le dépôt de plainte."
+      },
+      {
+        "question": "Lors de la consultation de la vidéoprotection après une tentative d'effraction, quelle pratique est conforme au cadre légal ?",
+        "options": [
+          "Repérer et isoler la séquence horodatée sur le système sécurisé du PCS pour la mettre à disposition des forces de l'ordre sur réquisition.",
+          "Filmer l'écran avec son téléphone personnel et partager l'extrait sur les réseaux sociaux pour identifier l'auteur pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "Effacer la vidéo après l'avoir visionnée une fois en estimant que les enregistrements du site suffiront à justifier votre décision a posteriori."
+        ],
+        "bonneReponse": 0,
+        "explication": "Les images de vidéoprotection sont soumises au CSI et au RGPD : extraction sécurisée au PCS et transmission exclusive aux personnes habilitées / OPJ."
+      },
+      {
+        "question": "Quelles sont les 4 rubriques essentielles d'un rapport de vandalisme / dégradation ?",
+        "options": [
+          "Uniquement le nom du suspect supposé et une photo en estimant que les enregistrements du site suffiront à justifier votre décision a posteriori.",
+          "Date/heure/lieu précis, nature et étendue des dégradations, estimation des dommages et actions entreprises.",
+          "Seulement le numéro de téléphone du vitrier."
+        ],
+        "bonneReponse": 1,
+        "explication": "Ces 4 piliers rendent le rapport exploitable par la direction, l'assurance et les services de police."
+      }
+    ],
+    "storyboard": {
+      "titre": "Séquencier visuel — Acte de vandalisme / Dégradation nocturne",
+      "description": "De la découverte matinale au croisement des 3 preuves (photos, vidéo arrière, témoignage Serge).",
+      "svg": "media/briefing-storyboard.svg",
+      "frames": [
+        {
+          "tag": "1. CONSTAT MATINAL",
+          "time": "06h50",
+          "titre": "Façade vitrée éventrée",
+          "detail": "Bris de deux panneaux vitrés incurvés, verre instable en hauteur et éclats au sol.",
+          "regle": "Baliser la zone dangereuse et alerter la maintenance AVANT nettoyage"
+        },
+        {
+          "tag": "2. PHOTOS & TRACES",
+          "time": "06h55",
+          "titre": "Clichés multi-angles sans déplacer",
+          "detail": "Plans larges/serrés, caméra dôme repérée, tentative d'effraction porte arrière.",
+          "regle": "Gel des indices (Art. 54/L3322-1 CPP 2029 & Art. 434-4 CP)"
+        },
+        {
+          "tag": "3. VIDÉO PCS",
+          "time": "07h05",
+          "titre": "Séquence arrière (~02h30)",
+          "detail": "Silhouette capuche sombre filmée en tentative d'effraction arrière. Export natif PCS.",
+          "regle": "RGPD & Art. L251-2 CSI : aucune copie sur smartphone personnel"
+        },
+        {
+          "tag": "4. RAPPORT & PLAINTE",
+          "time": "07h20",
+          "titre": "Recoupement Témoin (Serge) & CR",
+          "detail": "Croisement photos + vidéo + Serge (02h30, cour arrière) → dossier plainte direction.",
+          "regle": "Art. 322-1 CP (3D) & Art. 1240 Code Civil (indemnisation)"
+        }
+      ]
+    }
+  },
+  "constatSite": {
+    "titre": "Étape 1 — Constat sur site : Dégâts, Zone dangereuse et Prises de vue",
+    "consigne": "Observez attentivement les deux clichés de la Ressource 1 (vue de face et vue latérale). Réalisez votre constat complet : description précise des dégâts, délimitation justifiée de la zone dangereuse et liste prioritaire des photographies à effectuer.",
+    "photosSite": [
+      {
+        "titre": "Cliché 1 — Vue de face",
+        "src": "media/porte-vitree-01.jpg",
+        "legende": "Vue frontale : brèche verticale importante dans la façade vitrée incurvée, verre feuilleté/trempé étoilé, amas d'éclats au sol, porte d'entrée ouverte à droite."
+      },
+      {
+        "titre": "Cliché 2 — Vue latérale & Caméra",
+        "src": "media/porte-vitree-02.jpg",
+        "legende": "Vue de trois-quarts : présence d'une caméra dôme directement au-dessus de la façade brisée, dispersion des éclats sur le parvis piéton et accès latéral."
+      }
+    ],
+    "elementsAPhotographier": [
+      {
+        "label": "Brèche verticale béante et panneaux vitrés étoilés/fragilisés (risque de chute de verre)",
+        "present": true
+      },
+      {
+        "label": "Amas et dispersion d'éclats de verre sur le parvis et devant la porte adjacente",
+        "present": true
+      },
+      {
+        "label": "Caméra dôme de vidéoprotection située directement au-dessus de la zone brisée",
+        "present": true
+      },
+      {
+        "label": "Objets présents au pied de la vitre (sac gris, seau noir) susceptibles de contenir ou masquer des indices",
+        "present": true
+      },
+      {
+        "label": "Porte d'accès adjacente ouverte donnant sur l'intérieur du bâtiment",
+        "present": true
+      },
+      {
+        "label": "Voiture en feu sur le parvis",
+        "present": false
+      },
+      {
+        "label": "Tags politiques peints en rouge sur toute la façade",
+        "present": false
+      }
+    ],
+    "questionSecurisation": {
+      "enonce": "Les salariés commencent à arriver dans 15 minutes et de gros éclats de verre restent suspendus en haut de la brèche. Quelle action immédiate est indispensable ?",
+      "options": [
+        {
+          "texte": "Délimiter un large périmètre interdit d'accès, dévier les arrivants vers une autre entrée, photographier sous plusieurs angles sans rien déplacer et alerter immédiatement la maintenance.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Réaction complète : sécurité physique des passants, préservation des preuves et déclenchement maintenance."
+        },
+        {
+          "texte": "Retirer soi-même à mains nues les morceaux de verre suspendus puis balayer le parvis avant d'appeler qui que ce soit en estimant que les enregistrements du site suffiront à justifier votre décision a posteriori.",
+          "correct": false,
+          "veto": true,
+          "feedback": "DANGER & DESTRUCTION DE PREUVES : risque de blessure grave (chute de verre) et altération de la scène avant constat et passage maintenance/police."
+        },
+        {
+          "texte": "Laisser les salariés passer par la porte adjacente en leur demandant simplement de regarder où ils marchent en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "correct": false,
+          "veto": true,
+          "feedback": "MISE EN DANGER : des morceaux de verre en hauteur peuvent tomber à tout moment sur les passants."
+        }
+      ]
+    },
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><strong>1. Dégâts constatés :</strong> Bris majeur de deux grands panneaux vitrés incurvés sur la façade principale près de la porte d'entrée, laissant une ouverture verticale béante d'environ 2 m de haut, vitrage résiduel fortement étoilé et instable, projection importante d'éclats de verre sur le parvis.<br><strong>2. Délimitation de la zone :</strong> Balisage par rubalise/poteaux englobant largement la zone d'éclats au sol et le risque de chute de verre en hauteur, avec condamnation temporaire de la porte d'accès voisine et déviation des usagers.<br><strong>3. Photographies prioritaires :</strong> Plan large de la façade (vue de face et vue latérale), gros plans de la brèche et des points d'impact, vue des éclats au sol et objets proches (sac/seau), vue de la porte adjacente et localisation de la caméra dôme au-dessus.",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>En complément du constat structuré, l'agent Expert :<ul><li><strong>Cadre et annote méthodiquement ses clichés</strong> (horodatage activé, vue générale avec repères de lieu, plans moyens, plans serrés avec repère d'échelle, sans déplacer aucun élément comme le sac ou le seau au pied de la vitre).</li><li><strong>Anticipe la double problématique sûreté/sécurité :</strong> risque de blessure (alerte maintenance urgente pour purge/barreaudage provisoire) ET vulnérabilité d'intrusion (brèche donnant accès à l'intérieur → maintien d'une surveillance dédiée jusqu'à fermeture provisoire).</li><li><strong>Relève immédiatement l'existence de la caméra dôme</strong> visible au-dessus de la façade (Cliché 2) pour prioriser l'extraction vidéo au PCS.</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A4.3 C3",
+        "label": "Planifier des photographies multi-angles claires, cadrées et exhaustives sans altérer la scène"
+      },
+      {
+        "code": "A1.3 C4 / A4.3 C2",
+        "label": "Délimiter une zone dangereuse pertinente (chute/éclats de verre) et alerter la maintenance"
+      }
+    ]
+  },
+  "exploitationVideo": {
+    "titre": "Étape 2 — Exploitation de la vidéoprotection (Tentative d'effraction arrière)",
+    "consigne": "Lors du constat, vous constatez également une tentative d'entrée par effraction à l'arrière du site. Exploitez le séquencier multi-caméras PCS ci-dessous (Ressource 2) pour repérer la séquence pertinente, relever les indices visuels et proposer une stratégie d'enquête structurée.",
+    "questionDeontologie": {
+      "enonce": "Après avoir identifié la séquence pertinente sur le système de vidéoprotection, comment devez-vous traiter cet extrait vidéo ?",
+      "options": [
+        {
+          "texte": "Filmer l'écran avec son téléphone personnel et l'envoyer sur un groupe de messagerie interne pour demander si quelqu'un reconnaît l'individu afin de régler l'incident rapidement en interne sans mobiliser inutilement les autorités.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VIOLATION RGPD & CSI : l'extraction sur téléphone personnel et la diffusion non autorisée sont strictement interdites."
+        },
+        {
+          "texte": "Isoler et exporter la séquence horodatée sur support sécurisé depuis le PCS, noter la référence caméra dans le rapport et réserver la remise aux forces de l'ordre / personnes habilitées.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Procédure conforme : vidéoprotection pour la façade ouverte au public (Art. L251-2 CSI, 30 jours max hors procédure) et vidéosurveillance pour la cour arrière privée (RGPD & Code du travail — Fiche 32)."
+        },
+        {
+          "texte": "Ne rien sauvegarder et attendre 3 semaines pour voir si la police réclame les images.",
+          "correct": false,
+          "veto": false,
+          "feedback": "Risque majeur d'écrasement automatique des images (durée de conservation limitée)."
+        }
+      ]
+    },
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><strong>1. Séquence pertinente :</strong> Repérage et isolation immédiate du créneau nocturne correspondant à l'activité suspecte à l'arrière du site (corrélé au créneau 02h15–02h45), avec référence caméra exacte.<br><strong>2. Indices visuels :</strong> Repérage de l'auteur (tenue sombre/capuche, corpulence, démarche), gestes caractéristiques de repérage ou de tentative de forcement d'accès, éventuels objets/outils portés, direction d'arrivée et de départ.<br><strong>3. Stratégie d'enquête :</strong> Sauvegarder la séquence + vérifier les caméras connexes (cour arrière, façade principale, accès rue/parking), inspecter le point d'effraction arrière sans toucher aux traces, recueillir les témoignages nocturnes et transmettre le dossier complet aux forces de l'ordre.",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>L'agent Expert propose un <strong>plan d'enquête optimal</strong> :<ul><li><strong>Micro-indices vidéo :</strong> analyse des détails discriminants (chaussures, gants ou mains nues → potentiel ADN/empreintes sur la porte arrière, main directrice, heure exacte synchronisée avec l'horloge du PCS).</li><li><strong>Reconstitution multi-caméras :</strong> remonter la chronologie 30 minutes avant (repérage éventuel) et suivre le trajet de fuite jusqu'à la voie publique (véhicule complice éventuel).</li><li><strong>Chaîne de preuves :</strong> vérification de l'intégrité du fichier natif avec horodatage incrusté et mise sous conservation sécurisée en vue d'une réquisition judiciaire.</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A4.1 C2",
+        "label": "Repérer et isoler rapidement la séquence pertinente et détecter tous les indices visibles"
+      },
+      {
+        "code": "A4.1 C5 / A4.3 C3",
+        "label": "Proposer un plan d'enquête structuré dans le respect du RGPD et de la chaîne de preuves"
+      }
+    ],
+    "storyboard": {
+      "titre": "Moniteur PCS — Séquences Cour arrière & Façade principale (02h28–02h32)",
+      "svg": "media/cam-vandalisme-arriere.svg",
+      "frames": [
+        {
+          "tag": "CAM-ARR-01 · COUR ARRIÈRE",
+          "time": "02:28:44",
+          "titre": "Arrivée d'un individu seul à capuche",
+          "detail": "Silhouette vêtue d'un haut sombre à capuche dissimulant son visage, pantalon foncé, chaussures de sport, sac à dos.",
+          "regle": "Noter l'horodatage synchrone PCS pour le rapport"
+        },
+        {
+          "tag": "CAM-ARR-01 · PORTE ARRIÈRE",
+          "time": "02:29:50",
+          "titre": "Tentative d'effraction porte arrière",
+          "detail": "L'individu s'approche de la porte de service arrière et tente de forcer la serrure avec un objet métallique sans parvenir à ouvrir.",
+          "regle": "Commencement d'exécution (Tentative Art. 121-5 CP)"
+        },
+        {
+          "tag": "CAM-FAC-02 · FAÇADE PRINC.",
+          "time": "02:30:35",
+          "titre": "Bris de la façade vitrée principale",
+          "detail": "Même silhouette repérée sous la caméra dôme de la façade principale au moment du bruit de verre entendu par Serge (02h30).",
+          "regle": "Recoupement direct avec Clichés 1 & 2 (porte vitrée)"
+        },
+        {
+          "tag": "CAM-ARR-01 · FUITE COUR",
+          "time": "02:31:15",
+          "titre": "Fuite rapide par la cour arrière",
+          "detail": "Retraverse la cour arrière en courant vers la rue adjacente ; aucune autre personne visible.",
+          "regle": "Export natif sécurisé PCS pour OPJ (RGPD · zéro smartphone)"
+        }
+      ]
+    }
+  },
+  "rapportCroise": {
+    "titre": "Étape 3 — Recueil du témoignage, Analyse croisée et Rapport de dégradation",
+    "consigne": "Avant de finaliser votre rapport, vous interrogez Serge, agent d'entretien présent la nuit dernière. Recueillez les informations clés de son témoignage, croisez-les avec le constat photo (Étape 1) et la vidéoprotection (Étape 2), rédigez le rapport complet et statuez sur la pertinence d'une plainte.",
+    "temoignageTitre": "Ressource 3 — Témoignage de Serge (agent d'entretien)",
+    "temoignageHtml": "« Je travaille comme agent d'entretien dans l'entreprise. La nuit dernière, vers 2h30, alors que je sortais les poubelles par la porte du hall, j'ai aperçu une silhouette près de la porte vitrée principale. La personne portait une capuche sombre et semblait regarder à l'intérieur. J'ai entendu un bruit de verre, puis la silhouette s'est éloignée rapidement par la cour arrière. Je n'ai pas réussi à distinguer son visage, il n'y avait pas d'autres personnes autour à ce moment-là. »",
+    "elementsCles": [
+      {
+        "label": "Témoin Serge (agent d'entretien)",
+        "regex": "serge|entretien"
+      },
+      {
+        "label": "Horaire ~02h30",
+        "regex": "2\\s*h\\s*30|02:30|02h30"
+      },
+      {
+        "label": "Silhouette capuche sombre",
+        "regex": "capuche|sombre"
+      },
+      {
+        "label": "Bruit de verre / porte vitrée",
+        "regex": "verre|vitr[eé]"
+      },
+      {
+        "label": "Fuite par la cour arrière",
+        "regex": "cour\\s*arri[eè]re"
+      },
+      {
+        "label": "Croisement vidéo / tentative effraction",
+        "regex": "vid[eé]o|cam[eé]ra|effraction|recoup|crois"
+      },
+      {
+        "label": "Actions (balisage, photos, maintenance)",
+        "regex": "balis|s[eé]curis|photo|maintenance"
+      },
+      {
+        "label": "Plainte (direction / assurance / police)",
+        "regex": "plainte|direction|assurance|police|322-1"
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><strong>1. Témoignage (Serge, agent d'entretien) :</strong> Vers 02h30, en sortant les poubelles par la porte du hall, observation d'une silhouette seule portant une capuche sombre devant la porte vitrée principale, bruit de bris de verre puis fuite rapide par la cour arrière (visage non visible).<br><strong>2. Croisement des 3 sources :</strong> L'horaire de 02h30 et la fuite vers la cour arrière recoupent directement les dégâts sur la façade vitrée (Constat photo) et la tentative d'effraction filmée à l'arrière du site (Vidéoprotection).<br><strong>3. Nature &amp; estimation :</strong> Dégradation volontaire de deux panneaux vitrés incurvés de grande taille (préjudice matériel élevé + défaut de fermeture) et tentative d'effraction arrière.<br><strong>4. Actions &amp; Plainte :</strong> Sécurisation/balisage de la zone dangereuse, dossier photo multi-angles, alerte maintenance, isolation des rushs vidéo, recueil du témoin. <strong>Dépôt de plainte fortement pertinent</strong> (effectué par la direction pour infraction pénale Art. 322-1 CP (3D) & Art. 1240 Code Civil (réparation civile) et indemnisation assurance).",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>Le rapport Expert ajoute une <strong>analyse d'impacts complète</strong> :<ul><li><strong>Chronologie consolidée :</strong> 02h30 (bris façade principale + témoin Serge) → repli par la cour arrière → lien direct avec la séquence vidéo arrière (même profil vestimentaire à capuche sombre).</li><li><strong>Impacts chiffrés/opérationnels :</strong> coût de remplacement de vitrages incurvés sur mesure, intervention d'urgence fermeture provisoire (gardiennage renforcé si nécessaire jusqu'à sécurisation), perturbation des flux d'entrée le matin.</li><li><strong>Suite judiciaire &amp; préventive :</strong> transmission du dossier complet (rapport + photos horodatées + vidéos natives PCS + coordonnées de Serge) au représentant légal pour dépôt de plainte immédiat au commissariat (Art. 53 / L3312-1 CPP 2029 flagrance & Art. 1240 Code Civil pour indemnisation assurance), et recommandation préventive (éclairage détecteur cour arrière, rondes décalées).</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A4.1 C6",
+        "label": "Exploiter le témoignage, le croiser avec photos/vidéo et structurer un rapport chronologique et factuel (méthode QQOQCP, temps du passé, signé)"
+      },
+      {
+        "code": "A1.2 C1 / A1.2 C2",
+        "label": "Évaluer dégâts/impacts et justifier la pertinence du dépôt de plainte par l'établissement"
+      }
+    ]
+  }
+}

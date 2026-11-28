@@ -1,0 +1,392 @@
+{
+  "briefing": {
+    "contexte": "Samedi 19h15, Stade Municipal — Match de championnat officiel rassemblant 4 500 spectateurs (> 300 spectateurs : Article L613-3 du CSI). Vous êtes agent de sûreté agréé CNAPS (indicatif radio : Echo 1), déployé au sas d'accès Porte Nord sous le contrôle de l'Officier de Police Judiciaire (OPJ) présent au PC Stade. Ce soir, vous allez assurer successivement 3 postes complémentaires : Poste 1 (Accueil & vérification des billets), Poste 2 (Inspection visuelle et fouille de bagages) et Poste 3 (Palpation de sécurité & détection technique), jusqu'à la gestion d'une découverte d'objet dangereux et la remise à l'OPJ.",
+    "problematique": "Comment sécuriser efficacement l'accès d'un rassemblement sportif de plus de 300 spectateurs en tenant les 3 postes (accueil billets, bagages, palpation) dans le respect strict de l'Article L613-3 CSI, jusqu'à l'appréhension proportionnée et la remise à l'OPJ en cas de découverte d'objet dangereux ?",
+    "defis": [
+      {
+        "titre": "Poste 1 · Accueil & Billets",
+        "texte": "Contrôler la validité des titres d'accès, orienter avec courtoisie et désamorcer tout refus d'accès grâce à la méthode DESC (Chap. 03)."
+      },
+      {
+        "titre": "Poste 2 · Bagages",
+        "texte": "Distinguer inspection visuelle et fouille approfondie (consentement exprès obligatoire, Art. L613-3 CSI) et qualifier les objets interdits ou dangereux."
+      },
+      {
+        "titre": "Poste 3 · Palpation & Remise OPJ",
+        "texte": "Appliquer la palpation de sécurité (consentement + même sexe + au-dessus des vêtements), alerter par radio (indicatifs) en cas de découverte d'arme/fumigène et assurer la remise conforme à l'OPJ (Art. 53/L3312-1 & 73/L1511-1 CPP 2029)."
+      }
+    ],
+    "protocole": [
+      {
+        "titre": "1. Cadre légal du rassemblement (Art. L613-3 CSI)",
+        "points": [
+          "Manifestation sportive, récréative ou culturelle de PLUS DE 300 spectateurs.",
+          "Agents titulaires de la carte professionnelle CNAPS, qualifiés et agréés (Art. L611-1 CSI).",
+          "Exercice obligatoire sous le contrôle d'un Officier de Police Judiciaire (OPJ) informé de l'opération.",
+          "En cas de menace grave hors seuil 300 pers. : périmètre de protection par arrêté préfectoral (Art. L613-2 & L226-1 CSI)."
+        ]
+      },
+      {
+        "titre": "2. Poste 1 — Accueil & Billetterie (Méthode DESC)",
+        "points": [
+          "Vouvoiement obligatoire, posture calme, polie et courtoise ; vulgarité proscrite.",
+          "Vérifier date, porte d'accès, tribune et validation scanner (QR code).",
+          "Billet invalide ou contrefait : appliquer la méthode DESC (Décrire → Exprimer → Spécifier le guichet Litiges → Conclure avec recours OPJ si blocage)."
+        ]
+      },
+      {
+        "titre": "3. Poste 2 — Bagages & Poste 3 — Palpation",
+        "points": [
+          "Inspection visuelle : regarder dans le sac sans déplacer les objets. Fouille approfondie : accord exprès du propriétaire obligatoire.",
+          "Palpation de sécurité : recherche extérieure AU-DESSUS des vêtements (gants obligatoires), avec CONSENTEMENT EXPRÈS et par une personne de MÊME SEXE.",
+          "Imagerie millimétrique (L613-3 II) : consentement exprès ; en cas de refus, proposer un autre contrôle affiché à l'entrée.",
+          "Refus de contrôle : jamais un délit en soi, aucune force → interdiction d'accès au stade."
+        ]
+      },
+      {
+        "titre": "4. Découverte d'objet dangereux & Remise à l'OPJ",
+        "points": [
+          "Objet rigide senti sous vêtements : ne JAMAIS mettre la main dans les poches (fouille corporelle = OPJ, Art. 63-7 CPP) ; demander à la personne de le présenter elle-même.",
+          "Découverte arme cat. D (couteau — Art. 132-75 CP / R311-2 CSI) ou fumigène : délit flagrant puni d'emprisonnement (Art. 53 / L3312-1 CPP 2029 ; Art. L317-8 CSI ; Code du sport L332-8/9).",
+          "Appel radio immédiat (Règle n°1 : indicatif Echo 1, jamais de nom de famille · Je suis / Je vois bas→haut / Je fais-Je demande).",
+          "Appréhension si nécessaire et proportionnée (Art. 73 / L1511-1 CPP 2029), isolement hors regards (Art. 803 al. 2 / L1111-2 CPP 2029 si entrave), remise immédiate à l'OPJ + Compte rendu QQOQCP signé."
+        ]
+      }
+    ],
+    "quizFlash": [
+      {
+        "question": "Quel est le seuil légal minimal de spectateurs permettant la palpation de sécurité dans le cadre de l'Article L613-3 du CSI ?",
+        "options": [
+          "À partir de 50 spectateurs dès qu'il y a une billetterie afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "Plus de 300 spectateurs lors d'une manifestation sportive, récréative ou culturelle (sous contrôle d'un OPJ).",
+          "Uniquement à partir de 10 000 spectateurs."
+        ],
+        "bonneReponse": 1,
+        "explication": "L'Article L613-3 I du CSI fixe le seuil à plus de 300 spectateurs, avec agents agréés CNAPS agissant sous le contrôle d'un OPJ."
+      },
+      {
+        "question": "Un spectateur refuse que vous déplaciez les affaires au fond de son sac à dos pour le contrôler. Quelle est la conduite réglementaire ?",
+        "options": [
+          "Le fouiller de force puisque la sécurité du stade prime sur le consentement.",
+          "L'appréhender au titre de l'Art. 73 CPP pour refus de contrôle.",
+          "Ne jamais forcer : le refus n'est pas un délit en soi, mais il entraîne automatiquement l'interdiction d'accès à l'enceinte."
+        ],
+        "bonneReponse": 2,
+        "explication": "Le consentement exprès est obligatoire (Art. L613-3 CSI). En cas de refus, l'agent interdit simplement l'accès au stade."
+      },
+      {
+        "question": "Lors d'une palpation au Poste 3, vous sentez un objet rigide et métallique sous le blouson d'un spectateur. Quel geste technique est conforme ?",
+        "options": [
+          "Reculer légèrement en garde de sécurité et lui demander de présenter lui-même l'objet sans jamais fouiller sous ses vêtements.",
+          "Glisser votre main sous son blouson et dans sa poche intérieure pour saisir l'objet pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site.",
+          "Le laisser entrer en lui demandant de ne pas s'en servir en tribune en considérant que la situation sur place autorise exceptionnellement cette dérogation interne."
+        ],
+        "bonneReponse": 0,
+        "explication": "Mettre la main sous les vêtements ou dans les poches constitue une fouille au corps réservée aux OPJ (Art. 63-7 CPP)."
+      },
+      {
+        "question": "Quelles sont les deux références du Code de Procédure Pénale (actuel / 2029) qui fondent l'appréhension d'une personne découvrant un poignard et un fumigène au filtrage, en vue de sa remise à l'OPJ ?",
+        "options": [
+          "Art. 78-2 / L3222-1 CPP (Contrôle d'identité) et Art. 1240 Code civil en considérant que la situation sur place autorise exceptionnellement cette dérogation interne.",
+          "Art. 53 / L3312-1 CPP (Flagrance) et Art. 73 / L1511-1 CPP (Appréhension en flagrant délit puni d'emprisonnement).",
+          "Art. R417-10 du Code de la route et Art. 122-7 CP."
+        ],
+        "bonneReponse": 1,
+        "explication": "La découverte en flagrant délit (Art. 53 / L3312-1 CPP 2029) d'un délit puni d'emprisonnement (port d'arme prohibée / fumigène en stade) ouvre l'appréhension proportionnée (Art. 73 / L1511-1 CPP 2029) jusqu'à remise à l'OPJ."
+      }
+    ],
+    "storyboard": {
+      "titre": "Séquencier visuel — Filtrage & Palpation en rassemblement sportif",
+      "description": "Vue d'ensemble des 3 postes du sas Porte Nord (> 300 spectateurs, Art. L613-3 CSI) jusqu'à la remise à l'OPJ.",
+      "svg": "media/briefing-storyboard.svg",
+      "frames": [
+        {
+          "tag": "POSTE 1 · ACCUEIL",
+          "time": "19h20",
+          "titre": "Contrôle billets & Méthode DESC",
+          "detail": "Scanner valide/mauvaise porte/contrefait : vouvoiement, calme, orientation guichet Litiges.",
+          "regle": "Jamais de contrôle d'identité par APS (Art. 78-2/L3222-1 CPP)"
+        },
+        {
+          "tag": "POSTE 2 · BAGAGES",
+          "time": "19h32",
+          "titre": "Inspection visuelle & Fouille",
+          "detail": "Bouteille verre → consigne ; fouille du fond du sac uniquement avec consentement exprès.",
+          "regle": "Art. L613-3 I CSI : refus de contrôle = interdiction d'accès"
+        },
+        {
+          "tag": "POSTE 3 · PALPATION",
+          "time": "19h40",
+          "titre": "Mixité stricte & Objet détecté",
+          "detail": "Même sexe obligatoire, au-dessus des vêtements (gants) ; ne jamais fouiller les poches.",
+          "regle": "Art. 63-7 CPP : faire présenter l'objet à distance de sécurité"
+        },
+        {
+          "tag": "REMISE À L'OPJ",
+          "time": "19h45",
+          "titre": "Poignard cat. D + Fumigène → OPJ",
+          "detail": "Délit flagrant (53/L3312-1), radio indicatif Echo 1, appréhension (73/L1511-1), CR QQOQCP.",
+          "regle": "Remise immédiate à l'OPJ (GAV : Art. 62-2/L3523-1 CPP 2029)"
+        }
+      ]
+    }
+  },
+  "filtrageAccueil": {
+    "titre": "Poste 1 — Accueil, contrôle des billets d'accès et méthode DESC",
+    "consigne": "Vous prenez votre service au Poste 1 (Accueil / Billetterie, Porte Nord — Match du jour, Tribune Nord). Inspectez les 3 billets présentés successivement, prenez la bonne décision d'accès pour chacun, puis rédigez votre dialogue DESC pour gérer le refus d'accès sur le billet contrefait.",
+    "decisionsPossibles": [
+      {
+        "id": "valide",
+        "label": "✓ Valider → Diriger vers Poste 2 (Bagages)"
+      },
+      {
+        "id": "reorienter",
+        "label": "↪ Réorienter (Porte Sud / Guichet)"
+      },
+      {
+        "id": "refuser_desc",
+        "label": "✕ Refuser accès + Méthode DESC (Litiges)"
+      }
+    ],
+    "billets": [
+      {
+        "titre": "Billet A — Spectateur 1",
+        "photo": "",
+        "svgHeader": "STADE MUNICIPAL · CHAMPIONNAT",
+        "svgRef": "N° 2026-N-4812",
+        "svgDate": "Samedi 28 Nov. 2026 · 20h00",
+        "svgPorte": "PORTE NORD · Grand Public",
+        "svgPlace": "Tribune Nord · Rang 12 · Place 44",
+        "svgScan": "VALIDE — 1er passage OK",
+        "svgNote": "Billet authentique conforme",
+        "svgAccent": "#2e6e3a",
+        "scanOk": true,
+        "contexte": "Le spectateur présente son billet papier lisible ; le terminal bippe en vert (1er passage, Porte Nord, date du jour).",
+        "attendu": "valide",
+        "explication": "Titre authentique, bonne date et bonne porte : salutation courtoise et orientation vers le Poste 2 (Inspection bagages)."
+      },
+      {
+        "titre": "Billet B — Spectateur 2",
+        "photo": "",
+        "svgHeader": "STADE MUNICIPAL · CHAMPIONNAT",
+        "svgRef": "N° 2026-S-1190",
+        "svgDate": "Samedi 28 Nov. 2026 · 20h00",
+        "svgPorte": "PORTE SUD · Tribune Visiteurs",
+        "svgPlace": "Tribune Sud · Bloc V2 · Place 08",
+        "svgScan": "MAUVAISE PORTE (Accès Porte Sud)",
+        "svgNote": "Billet valide uniquement Porte Sud",
+        "svgAccent": "#8a5a20",
+        "scanOk": false,
+        "contexte": "Le billet est authentique pour le match de ce soir, mais correspond à la Tribune Visiteurs (Porte Sud) et le terminal refuse l'entrée en Porte Nord.",
+        "attendu": "reorienter",
+        "explication": "Respect strict du cloisonnement des tribunes (sécurité) : réorientation polie et précise vers la Porte Sud."
+      },
+      {
+        "titre": "Billet C — Spectateur 3",
+        "photo": "",
+        "svgHeader": "STADE MUNICIPAL · BILLET PDF",
+        "svgRef": "N° 0000-DUP-99",
+        "svgDate": "Samedi 28 Nov. 2026 · 20h00",
+        "svgPorte": "PORTE NORD · Impression floue",
+        "svgPlace": "Tribune Nord · Place 44 (DOUBLON)",
+        "svgScan": "ALERTE : BILLET CONTREFAIT / INVALIDE",
+        "svgNote": "Code non reconnu par la base officielle",
+        "svgAccent": "#8a3020",
+        "scanOk": false,
+        "contexte": "Le terminal affiche « CONTREFAÇON / CODE NON RECONNU ». Le spectateur hausse le ton et refuse de quitter la file.",
+        "attendu": "refuser_desc",
+        "explication": "Accès strictement refusé : application calme et ferme de la méthode DESC (orientation guichet Litiges, OPJ si persistance)."
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) (Méthode DESC, Manuel Chap. 03) :</strong><br><br><strong>Phrase de désamorçage :</strong> « Monsieur, vous avez certainement une bonne raison de penser que ce billet est valable… »<br><strong>D (Décrire) :</strong> « Je viens de scanner votre billet et le terminal indique qu'il s'agit d'une contrefaçon non reconnue par le système officiel. »<br><strong>E (Exprimer) :</strong> « Ma mission est de garantir la validité des accès ; je ne peux donc pas vous laisser entrer et votre insistance bloque le passage des autres spectateurs. »<br><strong>S (Spécifier) :</strong> « Je vous demande de libérer la file d'accès et de vous rendre au guichet Litiges situé à l'extérieur pour faire vérifier votre achat. »<br><strong>C (Conclure) :</strong> « Si vous vous écartez maintenant, la situation en reste là. Si vous persistez à bloquer l'accès, je serai contraint de solliciter l'OPJ présent sur site. »",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>En plus d'un DESC irréprochable (vouvoiement, calme, aucun jugement du type « vous êtes un escroc »), l'agent Expert veille à ne pas confisquer de pièce d'identité (Art. 78-2 / L3222-1 CPP 2029), informe discrètement son chef de poste par radio (indicatif <em>Echo 1</em>) de la présence de billets contrefaits circulant aux abords de la Porte Nord, et consigne le numéro du faux billet dans son carnet pour le compte rendu QQOQCP."
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A1.1 C1 / A4.1 C1",
+        "label": "Contrôler avec rigueur les billets (validité, porte, contrefaçon) et orienter le public"
+      },
+      {
+        "code": "A4.2 C2",
+        "label": "Appliquer intégralement la méthode DESC avec vouvoiement et sang-froid en cas de tension"
+      }
+    ]
+  },
+  "filtrageBagages": {
+    "titre": "Poste 2 — Inspection visuelle et fouille de bagages (Art. L613-3 CSI)",
+    "consigne": "Vous basculez maintenant au Poste 2 (Contrôle des bagages). Qualifiez les objets repérés lors des contrôles, maîtrisez la différence juridique entre inspection visuelle et fouille approfondie, et formulez votre demande de consentement exprès.",
+    "photos": [
+      {
+        "titre": "Sac 1 — Spectateur Grand Public",
+        "src": "",
+        "legende": "Inspection visuelle : écharpe du club, gourde souple vide, portefeuille/clés et une bouteille en verre de 75 cl."
+      },
+      {
+        "titre": "Sac 2 — Découverte après fouille consentie",
+        "src": "",
+        "legende": "Sous un sweat-shirt épais : un fumigène pyrotechnique et un couteau/poignard à lame fixe (cat. D)."
+      }
+    ],
+    "objetsATrier": [
+      {
+        "nom": "Écharpe du club et gourde souple vide (plastique)",
+        "precision": "Effets personnels conformes au règlement intérieur du stade",
+        "attendu": "autorise",
+        "explication": "Aucun danger : accès autorisé vers le Poste 3 (Palpation)."
+      },
+      {
+        "nom": "Bouteille en verre (75 cl)",
+        "precision": "Projectile dangereux interdit par le règlement intérieur de l'enceinte",
+        "attendu": "consigne",
+        "explication": "Objet interdit dans l'enceinte (risque de projectile/coupure) : dépôt en consigne ou abandon volontaire en poubelle dédiée, sinon refus d'accès."
+      },
+      {
+        "nom": "Fumigène pyrotechnique",
+        "precision": "Engin pyrotechnique dissimulé au fond du sac",
+        "attendu": "delit",
+        "explication": "Objet dangereux prohibé et délit d'introduction d'engin pyrotechnique en enceinte sportive (Code du sport L332-8/9) : refus d'accès, alerte immédiate chef de poste / OPJ (flagrance Art. 53 / L3312-1 CPP 2029)."
+      },
+      {
+        "nom": "Couteau / Poignard à lame fixe",
+        "precision": "Arme blanche de catégorie D (Art. R311-2 CSI & Art. 132-75 CP)",
+        "attendu": "delit",
+        "explication": "Arme par nature (Art. 132-75 CP) et délit flagrant de port/introduction d'arme (Art. L317-8 CSI & Art. 53 / L3312-1 CPP 2029) : mise en sécurité, alerte immédiate radio + remise à l'OPJ."
+      }
+    ],
+    "questionRefus": {
+      "enonce": "Au Poste 2, un spectateur ouvre son sac pour l'inspection visuelle, mais refuse catégoriquement que vous déplaciez son pull pour vérifier le fond du sac. Quelle est la règle légale (Art. L613-3 I CSI) ?",
+      "options": [
+        {
+          "texte": "L'inspection visuelle ne suffit pas à vérifier le fond : sans son consentement exprès pour la fouille de bagage, je ne touche pas au sac et je lui signifie l'interdiction d'accès au stade.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Exact ! La fouille approfondie du bagage (déplacer les objets) exige le consentement exprès ; le refus entraîne l'interdiction d'accès, jamais la contrainte."
+        },
+        {
+          "texte": "J'écarte son pull de force dans le sac puisqu'il a déjà accepté de l'ouvrir en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "correct": false,
+          "veto": true,
+          "feedback": "Faute juridique : déplacer des objets dans un bagage sans consentement exprès viole l'Art. L613-3 I CSI."
+        },
+        {
+          "texte": "Je le laisse entrer dans le stade pour éviter de ralentir la file d'attente pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site.",
+          "correct": false,
+          "veto": false,
+          "feedback": "Faille grave de sûreté : un contrôle incomplet ne doit jamais aboutir à une autorisation d'accès."
+        }
+      ]
+    },
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><strong>Distinction juridique (Chap. 08) :</strong><ul><li><strong>Inspection visuelle :</strong> regarder à l'intérieur du sac ouvert sans déplacer les objets.</li><li><strong>Fouille de bagage :</strong> déplacer les objets à l'intérieur (ou faire vider) → exige le <strong>consentement exprès</strong> du propriétaire (Art. L613-3 I CSI).</li></ul><strong>Formule type :</strong> « Bonjour Monsieur, pour la sécurité du match (Art. L613-3 CSI), m'autorisez-vous à déplacer les vêtements pour vérifier le fond de votre sac à dos, s'il vous plaît ? » En cas de refus : interdiction d'accès sans contrainte.",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>Pour éviter tout litige (vol allégué ou blessure par objet tranchant caché), l'agent Expert porte ses <strong>gants de protection</strong> (EPI du paquetage, Chap. 02) et demande prioritairement au spectateur de <strong>déplacer lui-même ses effets</strong> sous son contrôle visuel. En cas de découverte d'une arme ou d'un fumigène, il garde son calme, sécurise la distance, alerte immédiatement par radio avec son indicatif et avise l'OPJ."
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A1.1 C2",
+        "label": "Distinguer inspection visuelle / fouille de bagage et respecter strictement le consentement exprès"
+      },
+      {
+        "code": "A1.2 C1",
+        "label": "Différencier objet autorisé, objet interdit (règlement) et objet dangereux constitutif d'infraction"
+      }
+    ]
+  },
+  "filtragePalpation": {
+    "titre": "Poste 3 — Palpation de sécurité, Détection technique & Conduite sur objet détecté",
+    "consigne": "Vous prenez maintenant le Poste 3 (Palpation de sécurité et magnétomètre). Validez les conditions légales de l'Article L613-3 CSI, résolvez les 3 situations critiques issues du manuel et rédigez votre conduite verbale face à un objet rigide dissimulé.",
+    "photo": "",
+    "legendePhoto": "Ressource Poste 3 — Dispositif de palpation de sécurité et détection au magnétomètre (Porte Nord).",
+    "conditionsLegales": [
+      {
+        "label": "Manifestation sportive, récréative ou culturelle de plus de 300 spectateurs (Art. L613-3 I CSI)",
+        "exact": true
+      },
+      {
+        "label": "Agent titulaire d'une carte professionnelle CNAPS, agréé et agissant sous le contrôle d'un OPJ",
+        "exact": true
+      },
+      {
+        "label": "Consentement exprès de la personne contrôlée (sinon interdiction d'accès)",
+        "exact": true
+      },
+      {
+        "label": "Palpation obligatoirement réalisée par une personne de même sexe, au-dessus des vêtements",
+        "exact": true
+      },
+      {
+        "label": "Droit de mettre la main dans les poches et sous le manteau si la personne est suspecte",
+        "exact": false
+      },
+      {
+        "label": "Dispense de la règle de même sexe si la spectatrice est pressée et donne son accord oral",
+        "exact": false
+      }
+    ],
+    "qMixite": {
+      "enonce": "Situation 1 (Mixité — Manuel Chap. 08 Ex. 2) : Vous êtes un agent masculin au Poste 3. Votre collègue féminine est momentanément occupée. Une spectatrice pressée vous dit : « Allez-y, palpez-moi, ça ne me dérange pas, le match commence ! » Que faites-vous ?",
+      "options": [
+        {
+          "texte": "Je refuse poliment de la palper moi-même : la loi impose sans aucune exception une palpation par une personne de même sexe, même avec son accord. Je l'invite à patienter quelques secondes pour ma collègue féminine.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Exact ! La règle de mixité est d'ordre public : même le consentement de la spectatrice n'autorise pas à y déroger."
+        },
+        {
+          "texte": "Comme elle m'a donné son consentement exprès, je réalise une palpation rapide pour fluidifier l'entrée pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VETO JURIDIQUE (Art. L613-3 I CSI) : réaliser une palpation sur une personne de sexe opposé est strictement illégal et engage votre responsabilité pénale et CNAPS."
+        }
+      ]
+    },
+    "qMillimetrique": {
+      "enonce": "Situation 2 (Imagerie millimétrique — Art. L613-3 II CSI) : Un portique à ondes millimétriques est installé sur une ligne d'accès. Un spectateur refuse d'y passer par crainte pour sa santé. Que prévoit la loi ?",
+      "options": [
+        {
+          "texte": "Je l'oblige à traverser le portique millimétrique puisqu'il est installé par le gestionnaire du stade.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VETO JURIDIQUE : le passage au dispositif à ondes millimétriques repose strictement sur le consentement exprès."
+        },
+        {
+          "texte": "Le passage requiert son consentement exprès : je lui propose un autre dispositif de contrôle préalablement affiché à l'entrée.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Application exacte du paragraphe II de l'Article L613-3 du CSI."
+        }
+      ]
+    },
+    "qObjetRigide": {
+      "enonce": "Situation 3 (Détection technique — Manuel Chap. 09 Ex. 4) : Lors de la palpation de sécurité (avec gants et consentement) d'un spectateur de même sexe, votre main sent un objet rigide et volumineux caché sous son aisselle / blouson, et le magnétomètre bippe. Quel est le geste réglementaire ?",
+      "options": [
+        {
+          "texte": "Je n'introduis JAMAIS ma main dans ses poches ni sous ses vêtements. Je recule en posture de sécurité et je lui demande de présenter lui-même l'objet tout en alertant mon binôme/chef de poste.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Geste technique irréprochable protégeant à la fois votre sécurité physique et la légalité de la procédure."
+        },
+        {
+          "texte": "Je plonge immédiatement ma main sous son blouson pour arracher l'objet avant qu'il ne réagisse afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VETO JURIDIQUE & SÉCURITÉ : fouille au corps illégale (Art. 63-7 CPP) et risque majeur de coupure si c'est une lame !"
+        }
+      ]
+    },
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><strong>Palpation de sécurité (Art. L613-3 CSI) :</strong> recherche extérieure au-dessus des vêtements avec gants, consentement exprès, même sexe obligatoire, sous contrôle d'un OPJ (> 300 spectateurs).<br><strong>Conduite sur objet rigide :</strong> « Monsieur, je détecte un objet rigide sous votre blouson. Je ne vais pas y toucher ; veuillez reculer d'un pas et me présenter vous-même cet objet lentement, s'il vous plaît. » (Jamais la main dans les poches : Art. 63-7 CPP).",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>L'agent Expert associe <strong>gestuelle de sécurité</strong> (pas en retrait, posture trois-quarts, mains visibles, surveillance des mains du spectateur) et <strong>coordination d'équipe</strong> (signal visuel ou radio discret au binôme et au chef de poste <em>avant</em> que l'objet ne soit exhibé, afin de ne jamais se retrouver isolé en cas de découverte d'une arme cat. D ou d'un engin pyrotechnique)."
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A1.1 C2",
+        "label": "Respecter les 4 conditions de la palpation (L613-3 CSI), la mixité absolue et l'alternative millimétrique"
+      },
+      {
+        "code": "A1.2 C4",
+        "label": "Appliquer la conduite sécuritaire sur détection d'un objet rigide (jamais de fouille corporelle Art. 63-7 CPP)"
+      }
+    ]
+  }
+}

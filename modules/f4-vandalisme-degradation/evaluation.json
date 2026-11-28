@@ -1,0 +1,217 @@
+{
+  "titre": "Évaluation finale — Cas pratique inédit : Dégradation nocturne & Effraction sur site tertiaire",
+  "scenario": "Lundi matin, 06h45, lors de votre première ronde d'ouverture d'un immeuble tertiaire, vous constatez que la vitrine du hall d'accueil a été fissurée par un pavé (éclats de verre au sol, pavé encore posé à 1 mètre) et que des traces de pied-de-biche marquent la porte de service arrière. Une caméra extérieure couvre la cour arrière. Un livreur matinal présent sur le parking voisin vous signale avoir vu vers 04h15 deux individus en survêtement foncé repartir à vélo depuis la cour arrière. Répondez aux 8 questions certificatives puis rédigez la synthèse de votre rapport.",
+  "redactionConsigne": "Rédigez le paragraphe de synthèse de votre rapport d'incident destiné à la direction et aux forces de l'ordre (date/heure de découverte et horaire estimé 04h15, nature des dégradations façade + porte arrière, croisement témoin/caméra, mesures conservatoires prises et recommandation de dépôt de plainte).",
+  "redactionConfig": {
+    "titre": "Acte C (suite) — Synthèse du rapport de dégradation (croisement des sources)",
+    "label": "Votre synthèse factuelle, chronologique et croisée *",
+    "placeholder": "Lundi à 06h45 lors de la ronde d'ouverture, constatation d'un bris de vitrine par pavé...",
+    "resultTitre": "Votre rapport de synthèse d'évaluation",
+    "competences": [
+      "c_a41_c6",
+      "c_a12_c1"
+    ],
+    "regexRules": [
+      "06\\s*h\\s*45|06:45|04\\s*h\\s*15|04:15",
+      "vitrine|pav[eé]|verre|porte\\s*(de\\s*service|arri[eè]re)|effraction",
+      "balis|s[eé]curis|photo|vid[eé]o|cam[eé]ra|maintenance|plainte|livreur|t[eé]moin"
+    ]
+  },
+  "questions": [
+    {
+      "acte": "Acte A — Qualification juridique des faits",
+      "enonce": "Au vu de la vitrine brisée au pavé et des traces de pied-de-biche sur la porte de service arrière (avec deux individus signalés), comment qualifiez-vous les faits ?",
+      "competences": [
+        "c_a12_c1",
+        "c_a43_c2"
+      ],
+      "options": [
+        {
+          "texte": "Un simple accident domestique sans portée pénale.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Erreur manifeste : un pavé lancé dans une vitrine et des traces de pied-de-biche caractérisent des actes volontaires."
+        },
+        {
+          "texte": "Un vol à l'étalage en flagrant délit.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Hors sujet : aucun vol à l'étalage en flagrance n'est constaté."
+        },
+        {
+          "texte": "Des dégradations volontaires de bien privé) doublées d'une tentative d'effraction en réunion.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Qualification juridique exacte et complète."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Préservation des preuves matérielles",
+      "enonce": "Un pavé repose à 1 mètre de la vitrine fissurée et des marques d'outil sont visibles sur la porte arrière. Que faites-vous avant l'arrivée des forces de l'ordre ?",
+      "competences": [
+        "c_a43_c3"
+      ],
+      "options": [
+        {
+          "texte": "Je ne touche ni au pavé ni aux marques d'effraction, je balise la zone et je réalise des photographies nettes sous plusieurs angles.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Mesures conservatoires exemplaires."
+        },
+        {
+          "texte": "Je ramasse le pavé à mains nues et je le range dans mon bureau pour ne pas qu'on le vole en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029) — Altération d'une pièce à conviction",
+          "feedback": "VETO JURIDIQUE : manipuler le pavé à mains nues détruit les traces ADN/empreintes et contamine une pièce à conviction."
+        },
+        {
+          "texte": "Je fais immédiatement nettoyer les éclats de verre et repeindre la porte arrière par le prestataire avant d'appeler la direction pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029) — Destruction de traces et indices",
+          "feedback": "VETO JURIDIQUE : remettre en état avant constat détruit toute preuve judiciaire et assurantielle."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Protection du site & Alerte maintenance",
+      "enonce": "La vitrine fissurée menace de s'effondrer sur le chemin d'accès des salariés qui arrivent à 07h30. Quelle mesure de sécurité mettez-vous en œuvre ?",
+      "competences": [
+        "c_a13_c4",
+        "c_a43_c2"
+      ],
+      "options": [
+        {
+          "texte": "J'installe un périmètre balisé interdisant l'accès sous la vitrine, je dévie les salariés vers une entrée sécurisée et j'alerte immédiatement la maintenance pour sécurisation provisoire.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Gestion rigoureuse de la sécurité des personnes et de la continuité d'exploitation."
+        },
+        {
+          "texte": "Je colle une simple feuille A4 « Attention verre cassé » sur la vitre fissurée pour éviter une escalade devant les usagers et clore la vacation sans retard de relève, en estimant que cette gestion interne évite de mobiliser les secours et la direction du site.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Dangereux et insuffisant : il faut empêcher physiquement le passage dans la zone de chute."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Exploitation vidéoprotection",
+      "enonce": "Le livreur indique avoir vu deux individus quitter la cour arrière vers 04h15. Comment optimisez-vous votre recherche sur les caméras du PCS ?",
+      "competences": [
+        "c_a41_c2",
+        "c_a41_c5"
+      ],
+      "options": [
+        {
+          "texte": "Je poste une capture d'écran des deux individus sur la porte d'entrée pour demander aux salariés s'ils les connaissent.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "RGPD & Confidentialité vidéoprotection (CSI)",
+          "feedback": "VETO JURIDIQUE : diffusion publique illégale d'images de vidéoprotection."
+        },
+        {
+          "texte": "Je visionne au hasard les images de la veille à midi sans tenir compte de l'horaire donné par le témoin.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Perte de temps et défaut d'exploitation du témoignage."
+        },
+        {
+          "texte": "Je cible immédiatement la plage 03h45–04h30 sur la caméra de la cour arrière ET la caméra façade, j'isole les séquences pertinentes, je note les indices visuels et je sauvegarde les rushs natifs.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Méthodologie Expert : ciblage horaire croisé, analyse multi-caméras et sauvegarde native."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Recueil et croisement du témoignage",
+      "enonce": "Comment exploitez-vous le témoignage du livreur matinal pour renforcer le dossier ?",
+      "competences": [
+        "c_a41_c6",
+        "c_a43_c3"
+      ],
+      "options": [
+        {
+          "texte": "Je recueille ses coordonnées complètes, sa position exacte à 04h15 et ses observations factuelles sans l'influencer.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Recueil et recoupement irréprochables."
+        },
+        {
+          "texte": "Je ne note pas ses coordonnées puisqu'il n'est pas salarié de l'entreprise en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Erreur : un témoin extérieur est tout aussi précieux pour les OPJ."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Qualité du dossier photographique",
+      "enonce": "Quels types de photographies garantissent un constat exploitable par la police et l'assurance ?",
+      "competences": [
+        "c_a43_c3"
+      ],
+      "options": [
+        {
+          "texte": "Une seule photo prise de loin depuis le parking.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Insuffisant pour apprécier l'étendue des dégâts et les traces d'outil."
+        },
+        {
+          "texte": "Une série nette et horodatée combinant plans larges, plans moyens et plans rapprochés.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Dossier photographique complet et probant."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Rôle des acteurs & Dépôt de plainte",
+      "enonce": "Concernant le dépôt de plainte suite à ces dégradations et à la tentative d'effraction, quelle répartition des rôles est juridiquement exacte ?",
+      "competences": [
+        "c_a12_c2",
+        "c_a43_c1"
+      ],
+      "options": [
+        {
+          "texte": "L'agent de sûreté constitue le dossier et alerte la direction / les forces de l'ordre ; le représentant légal de l'établissement dépose plainte.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Distinction exacte des rôles et prérogatives de chaque acteur."
+        },
+        {
+          "texte": "L'agent de sûreté décide seul de classer l'affaire sans prévenir la direction ni la police pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Faute professionnelle grave : l'agent a une obligation de compte rendu à la hiérarchie."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Estimation & Suites opérationnelles",
+      "enonce": "Outre la description des dégâts, quel point d'analyse distingue un rapport de niveau Expert ?",
+      "competences": [
+        "c_a41_c6",
+        "c_a13_c4"
+      ],
+      "options": [
+        {
+          "texte": "L'ajout de suppositions personnelles sur l'identité des auteurs sans preuve.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "À proscrire : un rapport reste strictement factuel et objectif."
+        },
+        {
+          "texte": "L'analyse des impacts opérationnels et l'inventaire précis des pièces jointes.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Vision globale et professionnelle attendue au niveau Expert."
+        }
+      ]
+    }
+  ]
+}

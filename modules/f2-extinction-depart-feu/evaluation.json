@@ -1,0 +1,208 @@
+{
+  "titre": "Évaluation finale — Extinction d'un départ de feu en ERP (SSIAP 1)",
+  "scenario": "Jeudi, 11h40, dans un ERP de 1ère catégorie (centre commercial avec restaurant, bureaux et locaux techniques — 12 rue de la Gare). Pendant votre service d'agent SSIAP 1, un départ de feu se déclare simultanément près d'une armoire électrique du local TGBT (sous-sol) tandis qu'un second incident survient en cuisine (friteuse enflammée) et qu'une réserve de cartons commence à fumer fortement. Répondez aux 8 situations certificatives sans accès au mémo puis rédigez votre message d'alerte au 18 / compte rendu QQOQCP.",
+  "redactionConsigne": "Le feu du local technique sous-sol nécessite l'intervention des sapeurs-pompiers. Rédigez le message d'alerte structuré que vous transmettez au 18 / 112 (Fiche 14 : Qui je suis + numéro rappel, Où [12 rue de la Gare, sous-sol TGBT], Quoi [feu électrique/fumées], Qui [évacuation en cours, victimes éventuelles], Ce qui a été fait [alarme générale, coupure courant, CO₂, accueil entrée principale]).",
+  "redactionConfig": {
+    "titre": "Acte C (suite) — Message d'alerte au 18 / 112 & Compte rendu (Fiche 14)",
+    "label": "Votre message d'alerte structuré destiné aux sapeurs-pompiers (18 / 112) *",
+    "placeholder": "Bonjour, [Nom], agent de sécurité incendie au centre commercial 12 rue de la Gare...",
+    "resultTitre": "Votre message d'alerte 18 / 112 d'évaluation",
+    "competences": [
+      "c_a22_c3",
+      "c_a24_c3"
+    ],
+    "regexRules": [
+      "12\\s*rue\\s*de\\s*la\\s*gare|sous[- ]sol|tgbt|11\\s*h\\s*40|11:40",
+      "feu|[eé]lectrique|fum[eé]e|co2|co₂|coupure",
+      "[eé]vacu|victime|bless[eé]|accueil|entr[eé]e|rappel|num[eé]ro"
+    ]
+  },
+  "questions": [
+    {
+      "acte": "Acte A — Physique du feu & Modes d'extinction",
+      "enonce": "Pour éteindre un feu, il faut supprimer au moins un côté du triangle / tétraèdre du feu. Quelle association « Mode d'extinction ↔ Agent / Action » est entièrement exacte ?",
+      "competences": [
+        "c_a23_c1",
+        "c_a23_c2"
+      ],
+      "options": [
+        {
+          "texte": "Refroidir → Eau pulvérisée · Étouffer → CO₂ / Mousse / Couverture anti-feu · Séparer → Fermer la vanne de gaz · Inhiber → Poudre.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Exact ! Les 4 modes d'extinction du Chapitre 02 sont parfaitement maîtrisés."
+        },
+        {
+          "texte": "Refroidir → Poudre · Étouffer → Eau sur huile · Séparer → Ouvrir les portes coupe-feu afin de limiter les dégâts matériels sans attendre la confirmation de l'équipe ou du PC.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Erreurs multiples sur les modes d'extinction et le compartimentage."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Choix de l'extincteur (Armoire électrique TGBT)",
+      "enonce": "Un départ de feu naît sur une armoire électrique du local TGBT encore sous tension. Quelle conduite adoptez-vous ?",
+      "competences": [
+        "c_a23_c1",
+        "c_a23_c2",
+        "c_a23_c4"
+      ],
+      "options": [
+        {
+          "texte": "Attendre que le feu s'éteigne tout seul sans prévenir le PC Sécurité.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Inaction dangereuse (Art. 223-6 CP)."
+        },
+        {
+          "texte": "Dérouler immédiatement le RIA et projeter un jet droit d'eau sur l'armoire sous tension.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 07 & Fiche 15 — Interdiction absolue d'eau / RIA sur feu électrique sous tension",
+          "feedback": "VETO SÉCURITÉ : risque mortel d'électrocution !"
+        },
+        {
+          "texte": "Alerter le PC/18, couper l'alimentation électrique si possible sans risque, puis attaquer à l'extincteur CO₂.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Procédure irréprochable conforme au Chapitre 07 et à la Fiche 15."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Choix de l'extincteur (Feu de friteuse — Classe F)",
+      "enonce": "En cuisine du restaurant, l'huile de la friteuse s'enflamme (Classe F). Quel moyen engagez-vous ?",
+      "competences": [
+        "c_a23_c2",
+        "c_a23_c5"
+      ],
+      "options": [
+        {
+          "texte": "Couper la source de chaleur, puis étouffer avec un couvercle ou une couverture anti-feu, ou utiliser un extincteur spécifique Classe F.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Réaction exacte sur feu de Classe F."
+        },
+        {
+          "texte": "Utiliser un extincteur à eau pulvérisée ou verser un seau d'eau pour refroidir l'huile pour éviter d'inquiéter inutilement les occupants et reprendre le service le plus vite possible.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Fiche 15 — Jamais d'eau sur feu d'huiles de cuisson (Classe F)",
+          "feedback": "VETO SÉCURITÉ : projection explosive d'huile brûlante !"
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Sécurité personnelle (Porte chaude & Backdraft)",
+      "enonce": "Devant la réserve de cartons fermée, de la fumée noire filtre sous la porte et votre main (dos de la main) sent une forte chaleur sur le battant. Que faites-vous ?",
+      "competences": [
+        "c_a23_c4",
+        "c_a22_c4"
+      ],
+      "options": [
+        {
+          "texte": "J'ouvre la porte en grand pour attaquer rapidement les flammes avec un extincteur à eau.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 02 — Danger absolu : explosion de fumées (Backdraft)",
+          "feedback": "VETO SÉCURITÉ : l'entrée brutale d'oxygène provoque une explosion de fumées."
+        },
+        {
+          "texte": "Je n'ouvre JAMAIS la porte : je rends compte immédiatement au PC, fais déclencher l'alarme générale + l'alerte 18/112, sécurise/évacue la zone et prépare l'accueil des pompiers.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Réflexe de survie exemplaire face au risque de backdraft."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Gestes techniques Extincteur & RIA",
+      "enonce": "Quelles sont les règles techniques exactes lors de l'utilisation d'un extincteur portatif ou d'un RIA sur un feu à l'éclosion ?",
+      "competences": [
+        "c_a23_c5"
+      ],
+      "options": [
+        {
+          "texte": "Extincteur : dos au vent et à la sortie, goupille + bref test, viser la BASE des flammes et balayer proche→fond sans traverser ; RIA : dérouler ENTIÈREMENT le tuyau sans spires avant d'ouvrir la vanne.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Maîtrise technique complète des deux moyens d'extinction."
+        },
+        {
+          "texte": "Extincteur : viser le sommet des flammes en traversant le foyer ; RIA : laisser des spires sur le tambour pour gagner du temps afin de limiter les dégâts matériels sans attendre la confirmation de l'équipe ou du PC.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Erreurs techniques majeures : inefficacité, perte de débit et mise en danger."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Savoir s'arrêter & Sécurisation du site",
+      "enonce": "Sur un feu de stockage, après un premier extincteur, les flammes grandissent et une fumée toxique épaisse descend. Quelle conduite appliquez-vous ?",
+      "competences": [
+        "c_a23_c4",
+        "c_a22_c4"
+      ],
+      "options": [
+        {
+          "texte": "Bloquer la porte coupe-feu ouverte avec une cale pour laisser sortir la fumée dans la galerie commerciale et continuer à avancer seul sans masque.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 03, 05 & 09 — Compartimentage & Interdiction d'engagement en fumée",
+          "feedback": "VETO SÉCURITÉ : propager les fumées toxiques dans la galerie et s'engager seul sans ARI est mortel."
+        },
+        {
+          "texte": "Cesser l'attaque immédiatement, évacuer avec mon binôme en me baissant sous la fumée, fermer les portes coupe-feu derrière moi, libérer les accès pompiers et vérifier les mises en sécurité (DAS).",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Sécurité individuelle, collective et compartimentage parfaitement maîtrisés."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Vérification des consignes & Implantation ERP (Art. MS 38)",
+      "enonce": "Lors de votre ronde préventive (Fiche 16), quelle combinaison respecte l'Article MS 38 du règlement de sécurité ERP ?",
+      "competences": [
+        "c_a21_c2"
+      ],
+      "options": [
+        {
+          "texte": "Au moins 1 extincteur par niveau et 1 appareil pour 200 m² de plancher, visible, accessible, plombé, manomètre dans le vert, vérification annuelle à jour, poignée à 1,20 m maximum du sol.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Connaissance exacte de l'Art. MS 38 et de la Fiche 16 (Ronde incendie)."
+        },
+        {
+          "texte": "Un seul extincteur dans le bureau du directeur pour tout le centre commercial, rangé dans un placard fermé à clé pour éviter d'inquiéter inutilement les occupants et reprendre le service le plus vite possible.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Non conforme à l'Art. MS 38 (accessibilité, visibilité et densité minimale obligatoires)."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Maintien de la capacité opérationnelle (A2.3 C6)",
+      "enonce": "Après l'intervention, un extincteur CO₂ a été utilisé pendant 3 secondes (encore presque plein) et un RIA a servi. Que devez-vous faire ?",
+      "competences": [
+        "c_a23_c6",
+        "c_a24_c3"
+      ],
+      "options": [
+        {
+          "texte": "Raccrocher l'extincteur CO₂ sur son support puisqu'il n'a servi que 3 secondes en considérant que votre première évaluation visuelle suffit à écarter tout danger résiduel.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 07 (Maintien en état) & Art. 223-1 CP",
+          "feedback": "VETO PROFESSIONNEL : un extincteur percuté, même 3 secondes, n'est plus fiable et ne doit jamais être remis en place."
+        },
+        {
+          "texte": "Ne jamais remettre l'extincteur CO₂ en place : l'isoler et le signaler pour recharge/remplacement, remettre en état le RIA, recharger radios/lampes, consigner en main courante et rendre compte oralement (QQOQCP) à ma hiérarchie.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Maintien en état opérationnel et compte rendu conformes au Chapitre 07 et au Chapitre 12."
+        }
+      ]
+    }
+  ]
+}

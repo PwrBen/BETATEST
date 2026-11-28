@@ -1,0 +1,54 @@
+{
+  "id": "f4-management-equipe-pcs",
+  "fonction": "f4",
+  "fonctionLabel": "Fonction 4 · Management d'équipe & Pilotage du PCS (SSIAP 2 · Sûreté · Secours)",
+  "titre": "Management d'une équipe & Pilotage du PCS",
+  "duree": "4 heures",
+  "niveau": "Terminale BPMS · SSIAP 2 / Concours Encadrement",
+  "competencesCibles": [
+    "c_a41_c3",
+    "c_a41_c4",
+    "c_a41_c5",
+    "c_a41_c6",
+    "c_a41_c2",
+    "c_a24_c3",
+    "c_a12_c2",
+    "c_a31_c5"
+  ],
+  "etapes": [
+    {
+      "id": "briefing",
+      "type": "briefing",
+      "titre": "Rôle du Chef d'équipe (3 domaines)"
+    },
+    {
+      "id": "mgmt_prise_poste",
+      "type": "mgmt_prise_poste",
+      "titre": "Prise de poste, Droit & DESC"
+    },
+    {
+      "id": "mgmt_formation_crise",
+      "type": "mgmt_formation_crise",
+      "titre": "Former (4 temps) & Piloter crise"
+    },
+    {
+      "id": "ldvelh",
+      "type": "ldvelh",
+      "titre": "Aventure (LDVELH) : Quart de crise"
+    },
+    {
+      "id": "evaluation",
+      "type": "evaluation",
+      "titre": "Évaluation finale certificative"
+    },
+    {
+      "id": "fiche_e32",
+      "type": "fiche_activite_e32",
+      "titre": "Fiche d'activité (E32)"
+    }
+  ],
+  "ordre": 13,
+  "parcours": "terminale",
+  "parcoursLabel": "Palier 3 · Terminale — Maîtrise & Prépa Concours",
+  "objectifMetier": "Prépa SSIAP 2 / Pompier / PSE2 · PCS"
+}

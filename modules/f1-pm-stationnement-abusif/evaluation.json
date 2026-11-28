@@ -1,0 +1,203 @@
+{
+  "titre": "Évaluation finale — Patrouille APJA : Stationnement abusif, Valves & Fourrière",
+  "scenario": "Mercredi, 10h00, vous êtes APJA (Police Municipale assermentée, indicatif Sierra 4). Vous contrôlez deux fiches 28.4 ouvertes 8 jours plus tôt : (1) Véhicule 1 (Ford Fiesta blanche, EK-512-TR) rue Pasteur : à J+8, les 4 valves ont changé de position (passées de 3h/9h/6h/12h à 1h/7h/11h/4h) et le trait de craie est décalé ; (2) Véhicule 2 (Citroën C4 noire, HT-884-NV) place de la Gare : à J+8, les 4 valves et le trait de craie sont strictement identiques, le pare-choc arrière présente un enfoncement préexistant. Pendant la rédaction du PV, un conducteur voisin refuse de décliner son identité pour une autre contravention. Répondez aux 8 questions puis rédigez votre compte rendu à l'OPJ.",
+  "redactionConsigne": "Rédigez le compte rendu QQOQCP adressé à l'OPJ (Art. 21-2 / L2224-2 CPP 2029) relatant la 2ème constatation à J+8 et l'enlèvement en fourrière de la Citroën C4 noire (HT-884-NV) place de la Gare (date/heure, valves identiques, PVe Art. R417-12 CR, fiche descriptive avec enfoncement pare-choc arrière, heure de demande et heure d'enlèvement).",
+  "redactionConfig": {
+    "titre": "Acte C (suite) — Compte rendu de mise en fourrière destiné à l'OPJ (QQOQCP)",
+    "label": "Votre compte rendu factuel d'APJA (Art. 21-2 / L2224-2 CPP 2029) *",
+    "placeholder": "Mercredi à 10h00, Place de la Gare, lors de la 2ème constatation (J+8) sur la Citroën C4 noire HT-884-NV...",
+    "resultTitre": "Votre compte rendu APJA de mise en fourrière (OPJ)",
+    "competences": [
+      "c_a41_c6",
+      "c_a13_c3"
+    ],
+    "regexRules": [
+      "10\\s*h|gare|ht[- ]?884[- ]?nv|c4|citro[eë]n",
+      "valve|craie|identique|r417-12|abusif|8\\s*jours|j\\+8",
+      "fourri[eè]re|pare-choc|enfoncement|photo|opj|pve|pv"
+    ]
+  },
+  "questions": [
+    {
+      "acte": "Acte A — Statut APJA & Assermentation",
+      "enonce": "Sous quelle autorité travaille le policier municipal (APJA), quels articles fondent sa qualité et que lui confère son assermentation devant le tribunal ?",
+      "competences": [
+        "c_a12_c2",
+        "c_a12_c3"
+      ],
+      "options": [
+        {
+          "texte": "Sous l'autorité du Maire avec la qualité d'APJA ; son assermentation confère force probante à ses PV jusqu'à preuve contraire.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Exact ! Références et portée juridique parfaitement maîtrisées (Manuel Chap. 28)."
+        },
+        {
+          "texte": "Sous l'autorité du gérant de la fourrière privée, sans besoin de prestation de serment afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. L511-1 CSI & Assermentation obligatoire",
+          "feedback": "Erreur fondamentale sur le statut public et l'assermentation du policier municipal."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Exploitation de la Fiche 28.4 (Véhicule 1 déplacé)",
+      "enonce": "Sur la Ford Fiesta blanche (EK-512-TR, rue Pasteur) à J+8, les 4 valves ont changé de position et la craie est décalée. Quelle case de la Fiche 28.4 cochez-vous et quelle suite donnez-vous ?",
+      "competences": [
+        "c_a14_c1",
+        "c_a12_c1"
+      ],
+      "options": [
+        {
+          "texte": "Je fais quand même enlever la Ford Fiesta en fourrière puisqu'elle est revenue se garer dans la même rue.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. R417-12 Code de la route (stationnement ininterrompu au même point)",
+          "feedback": "Veto juridique : l'Art. R417-12 exige un stationnement ininterrompu en un même point. Un enlèvement ici serait illégal."
+        },
+        {
+          "texte": "Je coche « Le véhicule a été déplacé, fin de la procédure » : l'infraction de stationnement abusif (Art. R417-12 CR) n'est pas caractérisée, aucun PV ni enlèvement.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Exact ! Si les valves ont bougé, le véhicule a circulé et la procédure de stationnement abusif prend fin immédiatement."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Qualification du Véhicule 2 (Stationnement abusif à J+8)",
+      "enonce": "Sur la Citroën C4 noire (HT-884-NV, place de la Gare) à J+8, les 4 valves et la craie sont strictement identiques. Quelle infraction est constituée ?",
+      "competences": [
+        "c_a14_c1",
+        "c_a12_c1"
+      ],
+      "options": [
+        {
+          "texte": "Stationnement abusif de plus de 7 jours consécutifs en un même point de la voie publique, ouvrant verbalisation (PVe) et mise en fourrière.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Qualification juridique exacte."
+        },
+        {
+          "texte": "Un crime flagrant puni de la Cour d'Assises pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site, tout en restant persuadé que votre réactivité sur place suffit à éviter une procédure lourde.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Erreur de classification : le stationnement abusif est une contravention de 2e classe."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Préalables obligatoires avant chargement en fourrière",
+      "enonce": "Avant le chargement de la Citroën C4 (HT-884-NV) qui présente un enfoncement sur le pare-choc arrière, quelles deux précautions sont impératives ?",
+      "competences": [
+        "c_a12_c3",
+        "c_a41_c6"
+      ],
+      "options": [
+        {
+          "texte": "Ne pas mentionner l'enfoncement du pare-choc pour aller plus vite et charger sans prescription.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. L325-1 & R325-16 CR · Art. 1240 Code Civil",
+          "feedback": "Veto procédural : défaut de prescription et risque certain de recours indemnitaire."
+        },
+        {
+          "texte": "1) Vérifier le fichier des véhicules volés (FVV) et obtenir la prescription réglementaire ; 2) Établir la fiche descriptive d'état du véhicule avec photos montrant l'enfoncement préexistant.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Double précaution parfaitement conforme."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Protection des lieux pendant l'enlèvement",
+      "enonce": "La dépanneuse manœuvre sur la chaussée fréquentée de la place de la Gare pour treuiller la Citroën C4. Quel est votre rôle sur la voie publique pendant toute la manœuvre ?",
+      "competences": [
+        "c_a14_c2",
+        "c_a14_c3"
+      ],
+      "options": [
+        {
+          "texte": "Assurer la protection des lieux et la gestion de la circulation jusqu'à l'enlèvement effectif et noter l'heure exacte d'enlèvement sur la fiche 28.4.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Excellente maîtrise de la sécurité routière en intervention (A1.4 C2 & C3)."
+        },
+        {
+          "texte": "Quitter les lieux dès que la dépanneuse est arrivée et laisser le chauffeur gérer seul la circulation afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Non conforme : la présence de l'agent jusqu'à l'enlèvement effectif garantit la légalité et la sécurité de l'opération."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Règle des 2 roues & Gestion de tension",
+      "enonce": "Si le propriétaire de la C4 arrive en courant et s'énerve avant que deux roues n'aient quitté le sol, comment agissez-vous ?",
+      "competences": [
+        "c_a42_c2",
+        "c_a12_c3"
+      ],
+      "options": [
+        {
+          "texte": "L'insulter en retour et forcer le chargement complet malgré son arrivée avant le soulèvement de deux roues.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. R325-16 CR & Déontologie PM",
+          "feedback": "Veto juridique et déontologique."
+        },
+        {
+          "texte": "Rester calme et courtois et appliquer l'Art. R325-16 CR : interrompre le chargement et restituer le véhicule contre engagement de régler les frais de déplacement et déplacement immédiat.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Application juste et maîtrisée de la règle des deux roues."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Relevé d'identité & Refus du contrevenant (CPP 2029)",
+      "enonce": "Lors de la verbalisation d'une contravention, le conducteur voisin refuse de présenter sa pièce d'identité (Art. 78-6 CPP / L3222-3 CPP 2029). Que faites-vous en tant qu'APJA ?",
+      "competences": [
+        "c_a12_c2",
+        "c_a13_c3"
+      ],
+      "options": [
+        {
+          "texte": "En rendre compte immédiatement à l'OPJ, qui seul peut ordonner de retenir la personne sur place ou de la conduire pour vérification d'identité.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Exact ! Distinction parfaite entre le relevé d'identité APJA (78-6 / L3222-3) et la vérification d'identité sous autorité OPJ (78-3 / L3222-4)."
+        },
+        {
+          "texte": "Le placer directement moi-même en garde à vue 24h pour refus d'identité pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 62-2 / L3523-1 CPP (2029 — GAV réservée OPJ)",
+          "feedback": "Veto juridique : seul un OPJ peut ordonner une rétention pour vérification d'identité ou une GAV."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Outrage & Obligation de compte rendu à l'OPJ (CPP 2029)",
+      "enonce": "Si le contrevenant commet un outrage envers vous (Art. 433-5 CP), quel est le cadre légal complet de votre réaction d'APJA ?",
+      "competences": [
+        "c_a12_c1",
+        "c_a13_c3"
+      ],
+      "options": [
+        {
+          "texte": "L'outrage étant une simple contravention, je n'ai aucun droit d'appréhension ni d'alerte à l'OPJ en considérant que la situation sur place autorise exceptionnellement cette dérogation interne.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Erreur juridique : l'outrage à agent (Art. 433-5 CP) est un délit puni d'emprisonnement (peines doublées envers un agent dépositaire de l'autorité publique)."
+        },
+        {
+          "texte": "Sommation calme ; face à un délit flagrant puni d'emprisonnement, appréhension possible avec contrainte nécessaire et proportionnée, menottage uniquement si danger ou risque de fuite, compte rendu et remise sans délai à l'OPJ.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Synthèse juridique irréprochable en double codification CPP actuel / CPP 2029 !"
+        }
+      ]
+    }
+  ]
+}

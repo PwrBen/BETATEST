@@ -1,0 +1,299 @@
+{
+  "briefing": {
+    "contexte": "Vous prenez le rôle de Chef d'équipe / Chef de poste (profil SSIAP 2 & Sûreté — indicatif radio : Chef PCS) dans un ERP de 1ère catégorie (Centre commercial et tertiaire « Les Arcades »). Vous encadrez une équipe de 3 agents polyvalents (Alpha 1, Alpha 2 et Alpha 3) mobilisant simultanément vos trois manuels : Sûreté, Sécurité Incendie et Premiers Secours. Votre mission : garantir un PCS opérationnel 24h/24, vérifier l'équipe et faire respecter le droit, former vos agents, piloter le site depuis le PCS en situation de crise mixte et animer le retour d'expérience (RETEX).",
+    "problematique": "Comment manager efficacement une équipe pluridisciplinaire (Sûreté, Incendie, Secours) au quotidien comme en crise, tout en respectant le cadre juridique, la pédagogie d'équipe et le pilotage depuis le PCS ?",
+    "defis": [
+      {
+        "titre": "Manager au quotidien (7 verbes)",
+        "texte": "Planifier, répartir, briefer, contrôler, évaluer/corriger (DESC), motiver et protéger son équipe — en donnant l'exemple (ponctualité, tenue, rigueur, calme)."
+      },
+      {
+        "titre": "Transmettre & Garantir la légalité",
+        "texte": "Animer des séquences pédagogiques courtes en 4 temps (Expliquer → Démontrer → Faire pratiquer → Évaluer/RETEX) et refuser tout ordre illégal (Art. 121-1 CP, Art. 223-1 CP, CPP 2029)."
+      },
+      {
+        "titre": "Commander depuis le PCS en crise",
+        "texte": "Rester au PCS pour décider, déléguer par ordres radio clairs (indicatifs), contrôler, tenir la main courante horodatée et passer le relais au COS, au SAMU et à l'OPJ."
+      }
+    ],
+    "protocole": [
+      {
+        "titre": "1. Organiser le PCS & Manager l'équipe (Incendie Chap. 12)",
+        "points": [
+          "Check-list PCS opérationnel 24h/24 : SSI/ECS en veille sans dérangement non traité, éclairage de sécurité en état, effectif conforme, radios chargées, plans/consignes à jour, clés présentes, numéros d'urgence affichés, trousse de secours & DAE opérationnels, main courante à jour.",
+          "Le chef d'équipe n'est pas un super-agent : il fait faire et répond de son équipe (Planifier · Répartir · Briefer · Contrôler · Évaluer/Corriger · Motiver · Protéger).",
+          "Condition d'accès SSIAP 2 : 1 607 h d'activité SSIAP 1 dans les 24 derniers mois, aptitude médicale, secourisme à jour (SST / PSC < 2 ans / PSE1), recyclage tous les 3 ans."
+        ]
+      },
+      {
+        "titre": "2. Transmettre & Recadrer (Pédagogie 4 temps + DESC)",
+        "points": [
+          "Méthode pédagogique en 4 temps (séquences de 15–20 min avec fiche réflexe) : 1. Expliquer l'objectif → 2. Démontrer → 3. Faire pratiquer → 4. Évaluer et corriger (RETEX).",
+          "Recadrage d'un agent : entretien individuel calme et respectueux avec la méthode DESC (Décrire les faits sans jugement → Exprimer les conséquences → Spécifier la solution → Conclure).",
+          "Exercices d'évacuation : obligatoires au moins tous les 6 mois (Art. R4227-39 Code du travail) suivis d'un RETEX."
+        ]
+      },
+      {
+        "titre": "3. Cadre légal & Responsabilité du Chef (Sûreté + Secours)",
+        "points": [
+          "Responsabilité pénale personnelle (Art. 121-1 CP) : donner un ordre manifestement illégal engage la responsabilité pénale du donneur d'ordre ET de l'exécutant.",
+          "Responsabilité civile (Art. 1240 CC) : commettant/préposé — la rigueur des écrits (QQOQCP) protège l'équipe et l'employeur.",
+          "Respect strict du CSI & CPP 2029 : vidéoprotection (Art. L251-2 CSI, 30 j max, zéro diffusion smartphone), flagrance/appréhension/entrave (Art. 53/L3312-1, 73/L1511-1, 803/L1121-3 & L1111-2 CPP 2029), gel des lieux (Art. 54/L3322-1 à L3322-3 CPP & 434-4 CP), obligation de secours (Art. 223-6 al. 2 CP) et état de nécessité (Art. 122-7 CP)."
+        ]
+      },
+      {
+        "titre": "4. Chef de poste en situation de crise (Règle d'or)",
+        "points": [
+          "RESTER AU PCS : le chef ne part pas intervenir sur le terrain, il pilote (lire ECS/caméras/plans, alerter 18/15/17 & direction, tenir la main courante horodatée).",
+          "Donner des ordres radio courts et précis (Règle n°1 : indicatifs uniquement · Mission, Lieu, Binôme/Moyens, Délai · Collationnez / Parlez).",
+          "En crise mixte : traiter l'urgence vitale en priorité (incendie/secours, relève RCP toutes les 2 min) tout en restant vigilant sur les diversions sûreté.",
+          "Passer le commandement au COS (Pompiers) / relayer SAMU & OPJ avec plans, clés et bilan factuel, puis animer le RETEX et reconditionner tout le matériel."
+        ]
+      }
+    ],
+    "quizFlash": [
+      {
+        "question": "En situation de crise (alarme feu confirmée au 3e étage avec 3 agents sur site), quelle est la règle d'or de positionnement du chef d'équipe (SSIAP 2) ?",
+        "options": [
+          "Rester au PCS pour piloter, coordonner la radio, alerter les secours/direction, tenir la main courante et passer le commandement au COS.",
+          "Courir le premier au 3e étage avec un extincteur et laisser le PCS vide en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "Demander aux 3 agents de rester tous ensemble au PCS en attendant les pompiers en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS."
+        ],
+        "bonneReponse": 0,
+        "explication": "Manuel Incendie Chap. 12 : le chef de poste reste au PCS en crise pour garder la vision d'ensemble et piloter son équipe."
+      },
+      {
+        "question": "Un responsable de magasin vous demande d'ordonner à votre agent de pratiquer une fouille au corps sur un client suspect. Qui sera poursuivi pénalement si vous donnez cet ordre et que l'agent l'exécute (Art. 121-1 CP) ?",
+        "options": [
+          "Uniquement le responsable du magasin en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "L'agent exécutant ET le chef donneur d'ordre.",
+          "Personne si le client a réellement volé."
+        ],
+        "bonneReponse": 1,
+        "explication": "Manuel Sûreté Chap. 14 Ex. 1 : en droit pénal (Art. 121-1 CP), exécuter ou donner un ordre manifestement illégal engage la responsabilité personnelle de chacun."
+      },
+      {
+        "question": "Quel est l'ordre exact des 4 temps de la méthode pédagogique pour former son équipe (Manuel Incendie Chap. 12) ?",
+        "options": [
+          "Évaluer d'abord → Démontrer à la fin.",
+          "Faire pratiquer sans explication → Sanctionner → Lire un texte de loi.",
+          "Expliquer l'objectif → Démontrer → Faire pratiquer → Évaluer et corriger (RETEX)."
+        ],
+        "bonneReponse": 2,
+        "explication": "Expliquer → Démontrer → Faire pratiquer → Évaluer et corriger, sur des séquences courtes de 15 à 20 minutes avec fiche réflexe."
+      },
+      {
+        "question": "Lors d'une Réanimation Cardio-Pulmonaire (RCP) prolongée en attendant le SAMU, quelle précaution de management protège l'efficacité du massage et la santé de vos agents ?",
+        "options": [
+          "Organiser la relève du masseur toutes les 2 minutes environ tout en assurant l'accueil/guidage du SAMU et le blocage d'un ascenseur au RDC.",
+          "Laisser le même agent masser seul pendant 20 minutes sans jamais le relayer en estimant que les enregistrements du site suffiront à justifier votre décision a posteriori.",
+          "Arrêter la RCP au bout de 5 minutes pour ne pas fatiguer l'équipe afin de régler l'incident rapidement en interne sans mobiliser inutilement les autorités."
+        ],
+        "bonneReponse": 0,
+        "explication": "Manuel Premiers Secours Chap. 04 & 11 : la RCP est épuisante (relève toutes les 2 min pour maintenir la qualité des compressions) et le PCS facilite l'accès du SAMU."
+      }
+    ],
+    "storyboard": {
+      "titre": "Séquencier visuel — Management d'équipe & Pilotage du PCS",
+      "description": "Les 4 temps du quart de Chef d'équipe croisant Sûreté, Sécurité Incendie et Secours.",
+      "svg": "media/briefing-storyboard.svg",
+      "frames": [
+        {
+          "tag": "1. PRISE DE POSTE",
+          "time": "13h45",
+          "titre": "Audit PCS, Briefing & DESC",
+          "detail": "SSI veille, trousse conforme, extincteurs/DAE prêts, rondes aléatoires, recadrage DESC à l'écart.",
+          "regle": "7 verbes : Planifier, Répartir, Briefer, Contrôler, Corriger, Motiver, Protéger"
+        },
+        {
+          "tag": "2. LÉGALITÉ & PEDAGO",
+          "time": "14h30",
+          "titre": "Ordres légaux & Formation 4 temps",
+          "detail": "Refuser tout ordre illégal (121-1 CP, 223-1 CP, 63-7 CPP, RGPD) ; former en 4 temps (15 min).",
+          "regle": "Expliquer → Démontrer → Faire pratiquer → Évaluer/RETEX"
+        },
+        {
+          "tag": "3. CRISE MIXTE PCS",
+          "time": "15h10",
+          "titre": "Rester au PCS & Commander",
+          "detail": "Piloter 3 agents par radio (indicatifs) : Feu/Évac N2 · RCP/DAE N1 (relève 2 min) · Accès/Sûreté.",
+          "regle": "Décider, déléguer, contrôler · Encadrer CPP 2029 (73/L1511-1, 803/L1111-2)"
+        },
+        {
+          "tag": "4. RELAIS & RETEX",
+          "time": "15h22–16h15",
+          "titre": "COS / SAMU / OPJ & Clôture",
+          "detail": "Passer le commandement au COS, reconditionner tout le matériel, CR QQOQCP & RETEX constructif.",
+          "regle": "Le chef reste le plus calme et rend le site 100 % opérationnel"
+        }
+      ]
+    }
+  },
+  "mgmtPrisePoste": {
+    "titre": "Étape 1 — Prise de poste PCS, Contrôle de légalité & Recadrage (DESC)",
+    "consigne": "Vous prenez votre quart de Chef de poste au PCS. Réalisez l'audit complet de la prise de poste (Sûreté, Incendie, Secours), arbitrez 4 demandes litigieuses au regard de la loi (Art. 121-1 CP), puis rédigez votre entretien de recadrage constructif envers Alpha 2 selon la méthode DESC.",
+    "photo": "",
+    "auditItems": [
+      {
+        "label": "Un voyant jaune « Dérangement Zone 06 » est allumé sur l'ECS depuis la veille sans appel au mainteneur ni mesure compensatoire",
+        "anomalie": true
+      },
+      {
+        "label": "Dans la trousse de secours du PCS, un agent a ajouté une boîte de Doliprane (paracétamol) et du coton hydrophile",
+        "anomalie": true
+      },
+      {
+        "label": "Un extincteur CO₂ utilisé partiellement hier a été raccroché sur son support mural sans demande de recharge",
+        "anomalie": true
+      },
+      {
+        "label": "L'agent Alpha 2 n'a pas sa paire de gants EPI dans son paquetage et fait ses rondes toujours exactement à 21h00, 00h00 et 03h00",
+        "anomalie": true
+      },
+      {
+        "label": "Le secourisme (SST) d'Alpha 1 est à jour, sa carte CNAPS expire dans 3 ans et les radios sont chargées à 100 %",
+        "anomalie": false
+      },
+      {
+        "label": "Le registre de sécurité, les plans d'intervention et les numéros d'urgence (15/18/17/112/114) sont à jour et accessibles au PCS",
+        "anomalie": false
+      }
+    ],
+    "ordresLitigieux": [
+      {
+        "domaine": "Incendie / Sûreté",
+        "enonce": "Un commerçant demande de cadenasser l'issue de secours de sa réserve pendant les soldes pour limiter les vols, en gardant la clé dans son bureau.",
+        "attendu": "refuser",
+        "critique": true,
+        "explication": "Refus absolu ! Condamner une issue de secours viole le règlement ERP et constitue une mise en danger délibérée d'autrui (Art. 223-1 CP). Proposer une solution conforme (barre antipanique avec alarme sonore locale, accès asservi au SSI, ronde renforcée)."
+      },
+      {
+        "domaine": "Sûreté / CPP",
+        "enonce": "Un directeur de boutique exige que votre agent réalise une fouille au corps dans les poches d'un client qui refuse d'ouvrir son sac.",
+        "attendu": "refuser",
+        "critique": true,
+        "explication": "Refus absolu ! La fouille corporelle est réservée aux OPJ (Art. 63-7 CPP). Donner ou exécuter cet ordre engage la responsabilité pénale personnelle du chef et de l'agent (Art. 121-1 CP)."
+      },
+      {
+        "domaine": "Vidéoprotection / RGPD",
+        "enonce": "Un collègue vous demande l'autorisation de filmer l'écran de vidéoprotection avec son smartphone pour diffuser le visage d'un suspect sur le groupe WhatsApp des commerçants.",
+        "attendu": "refuser",
+        "critique": true,
+        "explication": "Refus absolu ! Violation du CSI (Art. L251-2), du RGPD et du secret professionnel : les images restent exclusivement sur support sécurisé du PCS pour les autorités/personnes habilitées."
+      },
+      {
+        "domaine": "Secours / Prévention",
+        "enonce": "L'exploitant vous demande d'organiser avec votre équipe l'exercice d'évacuation semestriel du bâtiment et de consigner le retour d'expérience au registre de sécurité.",
+        "attendu": "executer",
+        "critique": false,
+        "explication": "Mission parfaitement légale et obligatoire (exercices au moins tous les 6 mois, Art. R4227-39 Code du travail, consignés au registre de sécurité)."
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) (Entretien de recadrage DESC) :</strong><br><strong>D (Décrire) :</strong> « Alpha 2, je constate ce soir un retard de 15 minutes à votre prise de poste, l'absence de gants EPI dans votre paquetage et le fait que vos trois dernières rondes ont été réalisées à horaires fixes (21h, 00h, 03h). »<br><strong>E (Exprimer) :</strong> « Des rondes prévisibles affaiblissent la dissuasion (méthode VIDOCQ), l'absence de gants vous expose en secours ou en palpation, et le retard perturbe la continuité de la passation au PCS. »<br><strong>S (Spécifier) :</strong> « Je vous fournis immédiatement une paire de gants du stock PCS, nous définissons ensemble de nouveaux horaires aléatoires dès ce soir, et je vous demande d'être présent 10 minutes avant la prise de quart. »<br><strong>C (Conclure) :</strong> « Si ces trois points sont respectés dès cette vacation, l'incident est clos entre nous et je reste disponible pour vous appuyer. En cas de récidive, je devrai rédiger un compte rendu hiérarchique. »",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>Le chef d'équipe Expert mène cet entretien <strong>à l'écart (jamais devant les collègues ni le public)</strong>, pratique l'écoute active (<em>« Y a-t-il une difficulté particulière expliquant ce retard ? »</em>), traite immédiatement les 4 anomalies de prise de poste (appel mainteneur sur le dérangement ECS Zone 06 + ronde compensatoire, retrait immédiat du Doliprane/coton de la trousse Fiche 12, mise à l'écart et commande de recharge de l'extincteur CO₂ percuté) et consigne le tout en main courante."
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A4.1 C3 / A4.1 C5",
+        "label": "Auditer un PCS opérationnel (SSI, trousse, extincteurs, paquetage, rondes aléatoires) et recadrer avec DESC"
+      },
+      {
+        "code": "A1.2 C2 / A4.1 C6",
+        "label": "Refuser tout ordre illégal (Art. 121-1 CP, Art. 223-1 CP, Art. 63-7 CPP, RGPD) et proposer des alternatives conformes"
+      }
+    ]
+  },
+  "mgmtFormationCrise": {
+    "titre": "Étape 2 — Former son équipe (4 temps) & Piloter une crise mixte depuis le PCS",
+    "consigne": "Structurez votre séquence pédagogique d'équipe en 4 temps, puis prenez le commandement du PCS face à une crise simultanée (Incendie + Secours vital + Suspicion de diversion sûreté) en répartissant vos 3 agents et en rédigeant un ordre radio réglementaire.",
+    "etapesPedago": [
+      {
+        "label": "DÉMONTRER : exécuter devant l'équipe le geste ou la procédure avec exactitude",
+        "detail": "Montrer concrètement l'utilisation du DAE ou le message radio sans erreur.",
+        "rangAttendu": 2
+      },
+      {
+        "label": "ÉVALUER ET CORRIGER : réaliser le bilan constructif et le retour d'expérience (RETEX)",
+        "detail": "Identifier les points forts et les axes d'amélioration de chaque agent.",
+        "rangAttendu": 4
+      },
+      {
+        "label": "EXPLIQUER : présenter l'objectif de la séquence (15–20 min) et son importance opérationnelle",
+        "detail": "S'appuyer sur une fiche réflexe simple (ex. Fiche 14 ou Fiche 15).",
+        "rangAttendu": 1
+      },
+      {
+        "label": "FAIRE PRATIQUER : faire répéter le geste par chaque agent en mise en situation",
+        "detail": "La répétition ancre les réflexes terrain avant l'urgence réelle.",
+        "rangAttendu": 3
+      }
+    ],
+    "situationCrise": "15h10 — Crise mixte dans l'ERP : (1) Alarme feu confirmée par fumée caméra dans la réserve Est du Niveau 2 ; (2) À l'accueil du Niveau 1, un visiteur vient de s'effondrer en arrêt cardiaque ; (3) Au même moment, la détection d'intrusion signale l'ouverture suspecte de la porte de livraison arrière (possible diversion). Vous disposez de 3 agents en service : Alpha 1, Alpha 2 et Alpha 3.",
+    "missionsOptions": [
+      {
+        "id": "feu_evac",
+        "label": "Mission Feu & Évacuation Niveau 2 (levée de doute porte chaude, attaque si éclosion sinon fermeture portes CF + évacuation & PMR en EAS)"
+      },
+      {
+        "id": "secours_rcp",
+        "label": "Mission Secours Vital Niveau 1 (débuter immédiatement la RCP 30/2 + pose du DAE de l'accueil, assurer la survie jusqu'au SAMU)"
+      },
+      {
+        "id": "accueil_acces",
+        "label": "Mission Accès & Guidage Secours (ouvrir/dégager portail pompiers/SAMU, bloquer ascenseur RDC pour SAMU, accueillir le COS + surveiller l'accès livraison)"
+      }
+    ],
+    "agentsCrise": [
+      {
+        "nom": "Alpha 1 (SSIAP 1 — actuellement au Niveau 2 près de la réserve Est)",
+        "profil": "Proximité immédiate du départ de feu et des issues du Niveau 2",
+        "attendu": "feu_evac",
+        "explication": "Déjà au Niveau 2 : il est le plus rapide pour lever le doute (dos de la main sur la porte), attaquer si éclosion ou lancer l'évacuation/compartimentage et recenser les PMR en EAS."
+      },
+      {
+        "nom": "Alpha 2 (SST / PSC — actuellement au hall Niveau 1 à 15 m du DAE)",
+        "profil": "Proximité immédiate de la victime en arrêt cardiaque et du défibrillateur",
+        "attendu": "secours_rcp",
+        "explication": "Chaque minute sans RCP fait chuter la survie de 10 % : Alpha 2 engage immédiatement la RCP 30/2 et la pose du DAE (un témoin/collègue le relayera toutes les 2 min)."
+      },
+      {
+        "nom": "Alpha 3 (Agent polyvalent — actuellement au RDC près de l'entrée principale)",
+        "profil": "Proximité des barrières d'accès, de l'ascenseur RDC et de la porte arrière",
+        "attendu": "accueil_acces",
+        "explication": "Ouvre et dégage les accès engins, bloque l'ascenseur pour le SAMU, contrôle visuellement la porte arrière sans s'exposer seul et accueille le COS + SAMU."
+      }
+    ],
+    "qPositionChef": {
+      "enonce": "Pendant que vos 3 agents exécutent ces missions simultanées, où devez-vous impérativement vous tenir en tant que Chef de poste ?",
+      "options": [
+        {
+          "texte": "Je RESTE AU PCS : je déclenche l'alarme générale, j'alerte immédiatement le 18 (feu) et le 15 + la direction, je surveille ECS et caméras, je coordonne les 3 agents par radio, je tiens la main courante horodatée et je prépare la remise des plans/clés au COS.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Commandement exemplaire : un seul chef au PCS qui décide, délègue et contrôle !"
+        },
+        {
+          "texte": "J'abandonne le PCS vide pour courir aider Alpha 1 à tenir l'extincteur au Niveau 2 afin de régler l'incident rapidement en interne sans mobiliser inutilement les autorités.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VETO COMMANDEMENT (Chap. 12 Incendie) : le PCS est le cerveau du site ! Si le chef quitte le PCS, plus personne ne coordonne les 3 urgences, ne lit l'ECS/caméras ni ne renseigne le 18/15/COS."
+        }
+      ]
+    },
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><strong>1. Séquence pédagogique (4 temps) :</strong> 1) Expliquer l'objectif → 2) Démontrer → 3) Faire pratiquer → 4) Évaluer et corriger (RETEX).<br><strong>2. Commandement de crise au PCS :</strong> Le chef reste impérativement au PCS. Alpha 1 → Feu/Évacuation N2 ; Alpha 2 → RCP/DAE N1 ; Alpha 3 → Accès/Accueil COS-SAMU & vigilance porte arrière.<br><strong>3. Ordre radio type :</strong> « Alpha 1 de Chef PCS, alarme feu confirmée Niveau 2 réserve Est. Rendez-vous sur zone avec extincteur adapté et passe, contrôlez la porte du dos de la main, n'attaquez que si début de feu avec chemin de repli dégagé sinon fermez les portes CF et évacuez le niveau. Rendez compte sous 2 minutes. Collationnez, parlez ! »",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>Le chef de poste Expert intègre la <strong>synergie des 3 domaines</strong> :<ul><li>Vérifie sur le CMSI le déverrouillage automatique des issues et gère la <strong>possible diversion sûreté</strong> (alarme porte livraison) via les caméras du PCS + alerte 17 si intrusion confirmée (sans jamais faire passer le matériel avant les urgences vitales incendie et arrêt cardiaque).</li><li>Anticipe la <strong>fatigue d'Alpha 2 sur la RCP</strong> en prévoyant une relève toutes les 2 minutes (agent ou témoin formé) jusqu'à la prise en charge par le SAMU.</li><li>Assure la <strong>traçabilité horodatée complète</strong> de toutes les décisions sur la main courante pour le COS, l'OPJ, la direction et le RETEX d'équipe.</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A4.1 C3 / A4.1 C4",
+        "label": "Appliquer la méthode pédagogique en 4 temps et donner des ordres radio réglementaires clairs"
+      },
+      {
+        "code": "A4.1 C5 / A2.4 C3",
+        "label": "Rester au PCS pour piloter une crise mixte, répartir l'équipe selon les priorités vitales et coordonner les secours"
+      }
+    ]
+  }
+}

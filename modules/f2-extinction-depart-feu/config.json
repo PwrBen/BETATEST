@@ -1,0 +1,55 @@
+{
+  "id": "f2-extinction-depart-feu",
+  "fonction": "f2",
+  "fonctionLabel": "Fonction 2 · Sécurité Incendie (A2.3 — SSIAP 1)",
+  "titre": "Extinction d'un départ de feu (SSIAP 1)",
+  "duree": "4 heures",
+  "niveau": "Seconde BPMS · SSIAP 1",
+  "competencesCibles": [
+    "c_a23_c1",
+    "c_a23_c2",
+    "c_a23_c4",
+    "c_a23_c5",
+    "c_a23_c6",
+    "c_a21_c2",
+    "c_a22_c3",
+    "c_a22_c4",
+    "c_a24_c3"
+  ],
+  "etapes": [
+    {
+      "id": "briefing",
+      "type": "briefing",
+      "titre": "Briefing SSIAP 1 & Les 4 A"
+    },
+    {
+      "id": "feu_classes_extincteurs",
+      "type": "feu_classes_extincteurs",
+      "titre": "Classes de feux & Extincteurs"
+    },
+    {
+      "id": "feu_technique_recond",
+      "type": "feu_technique_recond",
+      "titre": "Attaque, RIA & Maintien en état"
+    },
+    {
+      "id": "ldvelh",
+      "type": "ldvelh",
+      "titre": "Aventure (LDVELH) : Départ de feu"
+    },
+    {
+      "id": "evaluation",
+      "type": "evaluation",
+      "titre": "Évaluation finale certificative"
+    },
+    {
+      "id": "fiche_e32",
+      "type": "fiche_activite_e32",
+      "titre": "Fiche d'activité (E32)"
+    }
+  ],
+  "ordre": 3,
+  "parcours": "seconde",
+  "parcoursLabel": "Palier 1 · Seconde — Fondamentaux APS / SSIAP 1 / PSC-SST",
+  "objectifMetier": "SSIAP 1 · Extinction départ de feu"
+}

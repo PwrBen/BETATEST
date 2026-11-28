@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <script>(function(){var s=localStorage.getItem("pfmp-theme");var p=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(s==="dark"||(s!=="light"&&p)){document.documentElement.setAttribute("data-theme","dark");}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module de formation — Arago Sécurité</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;500;600;700&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/module.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+  <div id="file-protocol-warning"></div>
+<header class="site-header">
+  <div class="logo-badge">APS</div>
+  <div class="header-text">
+    <h1>ARAGO SÉCURITÉ — PLATEFORME BPMS</h1>
+    <p>Bac Pro Métiers de la Sécurité &nbsp;·&nbsp; Lycée François Arago &nbsp;·&nbsp; Promotion « Prévoir ou Subir »</p>
+  </div>
+  <div class="header-badge">Formation &amp; Livret</div>
+</header>
+<nav class="platform-nav">
+  <div class="nav-links">
+    <a class="nav-link " href="index.html">Tableau de bord &amp; Modules</a>
+    <a class="nav-link " href="livret.html">Livret d'évaluation (46 comp.)</a>
+  </div>
+  <div class="nav-actions">
+    <button type="button" class="nav-btn" id="btn-export-json">💾 Sauvegarder dossier (.json)</button>
+    <button type="button" class="nav-btn" id="btn-import-json">📂 Charger dossier</button>
+    <button type="button" class="nav-btn nav-btn-danger" id="btn-reset-all" title="Effacer tous les modules effectués et la fiche de compétences">🔄 Remise à 0</button>
+    <button type="button" class="nav-btn" id="btn-logout-home" title="Revenir à la page d'accueil / changer d'élève">👤 Accueil</button>
+    <input type="file" id="input-import-json" accept="application/json" style="display:none;">
+  </div>
+</nav>
+
+
+  <main>
+    <div class="module-topbar">
+      <div>
+        <h2 id="mod-title">Chargement du module…</h2>
+        <div class="module-topbar-meta" id="mod-meta"></div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-secondary" id="btn-open-memo">📖 Mémo Protocole &amp; Cadre légal</button>
+        <a class="btn btn-secondary" href="livret.html">Mon Livret</a>
+        <button type="button" class="btn btn-danger" id="btn-raz-module" title="Remise à zéro de ce module (mot de passe enseignant)">🔄 RAZ Module</button>
+      </div>
+    </div>
+
+    <div class="stepper" id="module-stepper"></div>
+    <div id="module-stage"></div>
+  </main>
+
+  <aside id="memo-drawer" aria-label="Mémo protocole et cadre légal">
+    <div class="drawer-head">
+      <h3>Mémo Professionnel</h3>
+      <button type="button" class="nav-btn" id="btn-close-memo" style="background:#fff;color:#1a1a1a;">Fermer ✕</button>
+    </div>
+    <div class="drawer-tabs">
+      <button type="button" class="drawer-tab active" data-tab="protocole">Protocole</button>
+      <button type="button" class="drawer-tab" data-tab="legal">Lois</button>
+      <button type="button" class="drawer-tab" data-tab="cpp2029">CPP 2029</button>
+      <button type="button" class="drawer-tab" data-tab="glossaire">Glossaire</button>
+    </div>
+    <div class="drawer-body" id="memo-drawer-body"></div>
+  </aside>
+
+  <footer class="site-footer">
+  Arago Sécurité · Lycée François Arago · Bac Pro Métiers de la Sécurité · Promotion « Prévoir ou Subir »
+</footer>
+<div id="theme-toggle-wrap">
+  <div id="theme-toggle" onclick="toggleTheme()" role="switch" aria-checked="false" aria-label="Basculer mode sombre/clair" title="Mode sombre / Mode clair"></div>
+  <span class="toggle-label" id="toggle-label">Mode clair</span>
+</div>
+<div id="toast"></div>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="js/core/config.js"></script>
+  <script src="js/core/auth.js"></script>
+  <script src="js/core/theme.js"></script>
+  <script src="js/core/store.js"></script>
+  <script src="js/core/livret-sync.js"></script>
+  <script src="js/core/procedure-sheet.js"></script>
+  <script src="js/core/module-pdf-export.js"></script>
+  <script src="js/core/storyboard-player.js"></script>
+  <script src="js/engine/step-briefing.js"></script>
+  <script src="js/engine/step-observation.js"></script>
+  <script src="js/engine/step-simulation.js"></script>
+  <script src="js/engine/step-ldvelh.js"></script>
+  <script src="js/engine/step-ecrit-pro.js"></script>
+  <script src="js/engine/step-alerte-radio.js"></script>
+  <script src="js/engine/step-decision-risque.js"></script>
+  <script src="js/engine/step-checklist.js"></script>
+  <script src="js/engine/step-diagnostic-colis.js"></script>
+  <script src="js/engine/step-perimetre-evacuation.js"></script>
+  <script src="js/engine/step-alerte-17.js"></script>
+  <script src="js/engine/step-intrusion-obs.js"></script>
+  <script src="js/engine/step-mc-intrusion.js"></script>
+  <script src="js/engine/step-vehicule-id.js"></script>
+  <script src="js/engine/step-vehicule-genant.js"></script>
+  <script src="js/engine/step-vehicule-suspect.js"></script>
+  <script src="js/engine/step-constat-site.js"></script>
+  <script src="js/engine/step-exploitation-video.js"></script>
+  <script src="js/engine/step-rapport-croise.js"></script>
+  <script src="js/engine/step-filtrage-accueil.js"></script>
+  <script src="js/engine/step-filtrage-bagages.js"></script>
+  <script src="js/engine/step-filtrage-palpation.js"></script>
+  <script src="js/engine/step-pm-releve-valve.js"></script>
+  <script src="js/engine/step-pm-enlevement-fourriere.js"></script>
+  <script src="js/engine/step-feu-classes-extincteurs.js"></script>
+  <script src="js/engine/step-feu-technique-reconditionnement.js"></script>
+  <script src="js/engine/step-ssi-analyse-levee.js"></script>
+  <script src="js/engine/step-ssi-rearmement-das.js"></script>
+  <script src="js/engine/step-secours-protection.js"></script>
+  <script src="js/engine/step-secours-surveillance.js"></script>
+  <script src="js/engine/step-secours-malaise-pls.js"></script>
+  <script src="js/engine/step-secours-rcp-dae.js"></script>
+  <script src="js/engine/step-mgmt-prise-poste.js"></script>
+  <script src="js/engine/step-mgmt-formation-crise.js"></script>
+  <script src="js/engine/step-evaluation.js"></script>
+  <script src="js/engine/step-fiche-activite-e32.js"></script>
+  <script src="js/engine/module-runner.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function(){
+    if (window.Arago && window.Arago.Engine && window.Arago.Engine.Runner) {
+      window.Arago.Engine.Runner.init();
+    } else {
+      var t = document.getElementById("mod-title");
+      var s = document.getElementById("module-stage");
+      if (t) t.textContent = "Erreur d'initialisation du module";
+      if (s) s.innerHTML = '<div class="card"><p style="color:var(--red);font-weight:600;">Impossible d\'initialiser le moteur de module. Vérifiez la console navigateur (F12) et que le site est ouvert via GitHub Pages ou un serveur HTTP local.</p></div>';
+    }
+  });</script>
+</body>
+</html>

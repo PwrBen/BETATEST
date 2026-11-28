@@ -1,0 +1,250 @@
+{
+  "titre": "Chef de poste au PCS — Management d'équipe et Gestion d'une crise mixte",
+  "intro": "Vous assurez le quart de Chef d'équipe / Chef de poste (indicatif : Chef PCS) avec 3 agents (Alpha 1, Alpha 2, Alpha 3) dans un ERP de 1ère catégorie. De la prise de poste au RETEX final, vous allez devoir manager votre équipe sur les 3 volets (Sûreté, Incendie, Secours) paragraphe par paragraphe (§) pour produire votre Fiche de Procédure imprimable.",
+  "jauge1Label": "Leadership & Légalité",
+  "jauge2Label": "Pilotage PCS & Sécurité",
+  "startNode": "p1",
+  "criteresAutoEval": [
+    {
+      "code": "A4.1 C3 / A4.1 C4",
+      "label": "Manager avec exemplarité, refuser tout ordre illégal et piloter les 3 agents depuis le PCS en crise"
+    },
+    {
+      "code": "A4.1 C2 / A4.1 C5 / A4.1 C6",
+      "label": "Superviser la vidéoprotection (L251-2 CSI), l'appréhension (CPP 2029), la relève secours/COS et animer le RETEX"
+    }
+  ],
+  "nodes": {
+    "p1": {
+      "num": 1,
+      "phase": "Prise de poste & Briefing d'équipe (13h45)",
+      "titre": "Passation au PCS et contrôle de l'équipe",
+      "texte": "13h45 : vous prenez votre quart avec Alpha 1, Alpha 2 et Alpha 3. Avant d'ouvrir la vacation, vous découvrez que l'agent Alpha 2 n'a pas ses gants EPI, que la trousse contient une boîte d'aspirine laissée par l'équipe précédente et que le planning de rondes affiche toujours les mêmes heures fixes. Comment lancez-vous la prise de poste ?",
+      "choix": [
+        {
+          "texte": "Vous faites le contrôle complet du PCS, vous retirez l'aspirine de la trousse (Fiche 12), vous remettez des gants EPI à Alpha 2 avec un recadrage calme à l'écart (DESC), vous planifiez des rondes aléatoires et vous faites un briefing court de début de service.",
+          "next": "p2",
+          "etapeProcedure": "Prise de poste Chef PCS : contrôler le PCS (SSI/radios/clés/DAE), retirer tout médicament de la trousse (Fiche 12), équiper et recadrer l'agent à l'écart (DESC), planifier des rondes aléatoires (VIDOCQ) et briefer l'équipe.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Incendie Chap. 12 · Sûreté Chap. 02/03/06 · Secours Fiche 12",
+          "feedback": "Prise de poste de vrai chef d'équipe : rigueur technique, exemplarité et respect humain !"
+        },
+        {
+          "texte": "Vous grondez violemment Alpha 2 devant tout le monde dans le hall et vous laissez l'aspirine dans la trousse « au cas où un client a mal à la tête ».",
+          "next": "p_veto_humil",
+          "etapeProcedure": "Humiliation publique d'un agent et maintien de médicaments interdits en trousse.",
+          "statut": "veto",
+          "deltaJ1": -55,
+          "deltaJ2": -45,
+          "referenceLegale": "Management respectueux (Chap. 12) & Interdiction médicaments (Fiche 12)",
+          "feedback": "Veto managérial et réglementaire : un chef corrige avec respect à l'écart et interdit tout médicament en trousse."
+        }
+      ]
+    },
+    "p2": {
+      "num": 2,
+      "phase": "Arbitrage juridique & Déontologie (14h30)",
+      "titre": "Demande illégale d'un commerçant de la galerie",
+      "texte": "Un responsable de boutique appelle le PCS, très agacé : « Les soldes attirent des voleurs ! Je vous ordonne de verrouiller ma porte d'issue de secours arrière et de dire à votre agent de fouiller dans les poches d'un client suspect ! » Quelle position adoptez-vous ?",
+      "choix": [
+        {
+          "texte": "Pour faire plaisir au client, vous ordonnez à Alpha 1 de cadenasser l'issue de secours et de fouiller les poches du suspect.",
+          "next": "p_veto_ordre",
+          "etapeProcedure": "Ordre manifestement illégal donné par le chef d'équipe.",
+          "statut": "veto",
+          "deltaJ1": -75,
+          "deltaJ2": -65,
+          "referenceLegale": "Art. 121-1 CP (Responsabilité pénale du donneur d'ordre) & Art. 223-1 CP",
+          "feedback": "Veto pénal absolu : un chef ne transmet jamais un ordre manifestement illégal !"
+        },
+        {
+          "texte": "Vous opposez un refus ferme et courtois fondé sur la loi : condamner une issue de secours est une mise en danger d'autrui et la fouille au corps est réservée aux OPJ.",
+          "next": "p3",
+          "etapeProcedure": "Refuser fermement tout ordre illégal (verrouillage d'issue Art. 223-1 CP, fouille corporelle Art. 63-7 CPP, responsabilité personnelle Art. 121-1 CP) et proposer des mesures légales conformes.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. 121-1 CP, Art. 223-1 CP, Art. 63-7 CPP & Art. L613-2 CSI",
+          "feedback": "Posture juridique inattaquable : vous protégez à la fois le public, vos agents et votre propre responsabilité pénale."
+        }
+      ]
+    },
+    "p3": {
+      "num": 3,
+      "phase": "Crise mixte simultanée au PCS (15h10)",
+      "titre": "Alarme feu Niveau 2 + Arrêt cardiaque Niveau 1 + Alarme porte arrière !",
+      "texte": "15h10 : l'ECS bascule en alarme feu sur la réserve Est (Niveau 2 — fumée visible sur caméra). Au même instant, Alpha 2 signale par radio un visiteur en arrêt cardiaque au hall Niveau 1, et la détection d'intrusion signale l'ouverture suspecte de la porte de livraison arrière (possible diversion). Comment pilotez-vous la crise ?",
+      "choix": [
+        {
+          "texte": "Vous RESTEZ AU PCS pour piloter : vous déclenchez l'alarme générale, appelez le 18 et le 15, et répartissez vos 3 agents par ordres radio courts : Alpha 1 (N2) → feu/évacuation & PMR en EAS.",
+          "next": "p4",
+          "etapeProcedure": "En crise mixte : RESTER AU PCS pour piloter, déclencher alarme générale + 18/15, répartir les 3 agents par ordres radio réglementaires (Feu/Évacuation · RCP/DAE + relève 2 min · Accueil secours & vigilance diversion) et tenir la main courante.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Incendie Chap. 10 & 12 (Chef de poste en crise & Diversion) · Secours Chap. 11",
+          "feedback": "Leadership remarquable ! Un seul chef au PCS, des ordres simples, toutes les urgences vitales couvertes en priorité."
+        },
+        {
+          "texte": "Vous quittez le PCS sans personne aux commandes pour aller vous-même au Niveau 2 avec un extincteur afin de régler l'incident rapidement en interne sans mobiliser inutilement les autorités, tout en pensant que les images du poste suffiront à couvrir la procédure en cas de contrôle.",
+          "next": "p_veto_pcs_vide",
+          "etapeProcedure": "Abandon du PCS par le chef de poste en pleine crise.",
+          "statut": "veto",
+          "deltaJ1": -60,
+          "deltaJ2": -75,
+          "referenceLegale": "Incendie Chap. 12 — Règle d'or : Le chef de poste reste au PCS",
+          "feedback": "Veto commandement : sans pilote au PCS, la coordination radio, le suivi ECS/caméras et l'alerte secours s'effondrent."
+        }
+      ]
+    },
+    "p4": {
+      "num": 4,
+      "phase": "Incident sûreté pendant l'évacuation (15h14)",
+      "titre": "Flagrant délit de vol profitant de la diversion — Appel radio d'Alpha 3",
+      "texte": "Profitant de l'évacuation, un individu tente de voler du matériel électronique par la porte arrière. Alpha 3 (avec un renfort) l'appréhende en flagrant délit alors qu'il tente de fuir violemment. Par radio, Alpha 3 vous demande : « Chef PCS de Alpha 3, individu violent maîtrisé, puis-je l'entraver et un témoin filme la scène, consignes ? Parlez ! » Que lui ordonnez-vous ?",
+      "choix": [
+        {
+          "texte": "« Alpha 3, enfermez-le seul dans le local poubelles 2 heures sans prévenir la police et laissez les clients le filmer pour dissuader les voleurs ! »",
+          "next": "p_veto_entrave",
+          "etapeProcedure": "Rétention arbitraire sans surveillance ni avis OPJ et exposition filmée d'une personne entravée.",
+          "statut": "veto",
+          "deltaJ1": -80,
+          "deltaJ2": -50,
+          "referenceLegale": "Art. 224-1 CP (Séquestration) & Art. 803 al. 2 / L1111-2 CPP (2029)",
+          "feedback": "Double veto juridique : séquestration arbitraire, absence de surveillance continue d'une personne entravée et atteinte au droit à l'image."
+        },
+        {
+          "texte": "« Alpha 3 de Chef PCS, reçu ! Flagrance établie et appréhension proportionnée. Entrave autorisée uniquement car dangereux/risque de fuite : isolez-le immédiatement hors regards pour qu'il ne soit PAS filmé, surveillance continue, j'appelle le 17 pour remise immédiate à l'OPJ ! »",
+          "next": "p5",
+          "etapeProcedure": "Superviser une appréhension en flagrance (Art. 53/L3312-1 & 73/L1511-1 CPP 2029) : encadrer l'entrave si danger/fuite (Art. 803 al. 1/L1121-3), isoler hors caméras/téléphones tiers (Art. 803 al. 2/L1111-2), surveillance continue et alerte immédiate 17/OPJ.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. 53/L3312-1, 73/L1511-1, 803/L1121-3 & L1111-2 CPP (2029)",
+          "feedback": "Maîtrise experte du cadre juridique CPP 2029 ! Vous sécurisez la procédure judiciaire et la dignité de l'auteur supposé."
+        }
+      ]
+    },
+    "p5": {
+      "num": 5,
+      "phase": "Passage de relais aux autorités (15h22)",
+      "titre": "Arrivée simultanée du COS (Pompiers), du SAMU et de l'OPJ",
+      "texte": "Les trois services publics arrivent sur site (Pompiers, SAMU, Police Nationale). Comment assurez-vous le passage de relais depuis le PCS ?",
+      "choix": [
+        {
+          "texte": "Vous transmettez au COS les plans d'intervention, clés, locaux à risques et état d'évacuation/PMR ; vous fournissez au SAMU le bilan horodaté factuel de la RCP/DAE.",
+          "next": "p6",
+          "etapeProcedure": "Assurer le passage de relais coordonné : COS (plans, clés, évacuation/PMR), SAMU (bilan factuel horodaté sans diagnostic) et OPJ (remise auteur, gel des lieux Art. 54/L3322-1 à 3 CPP 2029, vidéos PCS Art. L251-2 CSI).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Incendie Chap. 08 · Secours Fiche 13 · Sûreté Art. L251-2 CSI & 54/L3322-1 CPP (2029)",
+          "feedback": "Coordination inter-services exemplaire !"
+        },
+        {
+          "texte": "Vous filmez les écrans PCS sur votre smartphone pour les envoyer par SMS aux policiers et refusez de céder la direction de la manœuvre incendie au COS pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "next": "p_veto_cos",
+          "etapeProcedure": "Refus de passer le commandement au COS et copie illégale de vidéoprotection sur smartphone.",
+          "statut": "veto",
+          "deltaJ1": -65,
+          "deltaJ2": -55,
+          "referenceLegale": "Autorité du COS (Incendie Chap. 08) & RGPD / Art. L251-2 CSI",
+          "feedback": "Veto professionnel et RGPD : à l'arrivée des pompiers, le COS dirige la manœuvre et les vidéos restent sur support sécurisé du PCS."
+        }
+      ]
+    },
+    "p6": {
+      "num": 6,
+      "phase": "Après-crise · Remise en état & RETEX (16h15)",
+      "titre": "Fin de crise — Reconditionnement matériel, Rapport & RETEX d'équipe",
+      "texte": "La crise est terminée : le départ de feu est éteint, la victime est prise en charge à l'hôpital et l'auteur du vol a été emmené par l'OPJ. Comment clôturez-vous la vacation en véritable chef d'équipe ?",
+      "choix": [
+        {
+          "texte": "Vous renvoyez l'équipe en pause sans remplacer les extincteurs ni les électrodes du DAE, et sans faire de rapport ni de débriefing.",
+          "next": "p_veto_retex",
+          "etapeProcedure": "Défaut de remise en capacité opérationnelle du site et absence de rapport/RETEX.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -60,
+          "referenceLegale": "Maintien en état opérationnel (A2.3 C6 / A3.2 C1) & Traçabilité PCS",
+          "feedback": "Veto professionnel : laisser un site avec des extincteurs vides et un DAE sans électrodes neuves met en danger la vacation suivante."
+        },
+        {
+          "texte": "Vous faites reconditionner TOUS les équipements, vous rédigez et signez le rapport complet QQOQCP pour l'exploitant et vous animez un RETEX constructif avec vos 3 agents.",
+          "next": "p_fin_ok",
+          "etapeProcedure": "Superviser le reconditionnement complet (extincteurs, électrodes DAE, asepsie/trousse, veille SSI/DAS), rédiger le rapport QQOQCP signé pour la hiérarchie et animer un RETEX constructif avec l'équipe.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "A2.3 C6 · A3.2 C1/C2 · A4.1 C3/C6 — Reconditionnement, Rapport QQOQCP & RETEX",
+          "feedback": "Management de haut niveau : site de nouveau 100 % opérationnel et équipe renforcée par le RETEX !"
+        }
+      ]
+    },
+    "p_veto_humil": {
+      "num": 7,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto managérial & hygiène",
+      "titre": "Perte d'adhésion de l'équipe & Trousse non conforme",
+      "texte": "Humilier un agent devant le public brise la cohésion d'équipe, et conserver des médicaments dans une trousse de secours est formellement interdit (Fiche 12).",
+      "bilan": "Recadrez toujours à l'écart avec la méthode DESC et vérifiez la conformité stricte de la trousse et du paquetage à chaque prise de poste."
+    },
+    "p_veto_ordre": {
+      "num": 8,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto pénal (Art. 121-1 CP)",
+      "titre": "Responsabilité pénale engagée pour ordre illégal",
+      "texte": "En ordonnant de cadenasser une issue de secours et de pratiquer une fouille au corps, vous engagez directement votre responsabilité pénale personnelle (Art. 121-1 CP, Art. 223-1 CP, Art. 63-7 CPP).",
+      "bilan": "Le chef d'équipe est le premier garant de la loi : il refuse tout ordre manifestement illégal et propose une solution conforme."
+    },
+    "p_veto_pcs_vide": {
+      "num": 9,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto commandement PCS",
+      "titre": "Perte totale de coordination — PCS abandonné",
+      "texte": "Sans chef de poste au PCS, personne ne répond au téléphone du 15/18, les écrans caméras ne sont plus suivis et les agents interviennent sans coordination.",
+      "bilan": "Règle d'or SSIAP 2 : en crise, le chef reste au PCS. Il décide, délègue et contrôle."
+    },
+    "p_veto_entrave": {
+      "num": 10,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique (CPP 2029)",
+      "titre": "Séquestration & Atteinte à la dignité d'une personne entravée",
+      "texte": "Enfermer une personne appréhendée sans prévenir l'OPJ ni la surveiller constitue une séquestration (Art. 224-1 CP), et la laisser filmer viole l'Art. 803 al. 2 / L1111-2 CPP (2029).",
+      "bilan": "Une personne entravée reste sous surveillance continue, isolée hors des regards/smartphones et remise dans le meilleur délai à l'OPJ."
+    },
+    "p_veto_cos": {
+      "num": 11,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto déontologique & COS",
+      "titre": "Violation RGPD & Conflit d'autorité avec le COS",
+      "texte": "Diffuser des images PCS sur un smartphone viole le RGPD et le CSI, et seul le Commandant des Opérations de Secours (COS) dirige la manœuvre incendie dès son arrivée.",
+      "bilan": "Vous êtes le relais du COS (plans, clés, bilan) et le garant de la confidentialité des images PCS."
+    },
+    "p_veto_retex": {
+      "num": 12,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto opérationnel",
+      "titre": "Site non opérationnel pour la relève",
+      "texte": "Des extincteurs percutés et un DAE sans électrodes neuves privent l'équipe suivante de moyens vitaux en cas de nouvel incident.",
+      "bilan": "Une crise n'est close qu'après reconditionnement complet du matériel, rapport QQOQCP signé et RETEX d'équipe."
+    },
+    "p_fin_ok": {
+      "num": 13,
+      "isEnd": true,
+      "endType": "success",
+      "phase": "Quart de Chef d'équipe réussi",
+      "titre": "Leadership exemplaire — Équipe protégée, crise maîtrisée, site 100 % opérationnel",
+      "texte": "Vous avez démontré toutes les qualités d'un véritable chef d'équipe de sécurité (Sûreté, Incendie SSIAP 2 et Secours) : prise de poste rigoureuse, intégrité juridique, pilotage serein au PCS, coordination fluide avec le COS, le SAMU et l'OPJ, et RETEX formateur.",
+      "bilan": "Votre Fiche de Procédure « Management d'une équipe & Pilotage du PCS » est prête ci-dessous pour impression et consultation enseignant."
+    }
+  }
+}

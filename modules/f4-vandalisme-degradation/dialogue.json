@@ -1,0 +1,186 @@
+{
+  "titre": "Ronde matinale — Façade vitrée brisée et effraction arrière",
+  "intro": "Première ronde du matin : vous découvrez la façade vitrée éventrée avant l'arrivée des salariés. Menez le constat, l'exploitation PCS et le recueil du témoin paragraphe par paragraphe (§) pour construire votre Fiche de Procédure.",
+  "jauge1Label": "Préservation des preuves & RGPD",
+  "jauge2Label": "Sécurité & Coordination",
+  "startNode": "p1",
+  "criteresAutoEval": [
+    {
+      "code": "A4.3 C3 / A1.3 C4",
+      "label": "Sécuriser la zone verre brisé, photographier multi-angles sans rien déplacer et alerter la maintenance"
+    },
+    {
+      "code": "A4.1 C2 / A4.1 C6",
+      "label": "Exploiter la vidéoprotection dans le cadre RGPD, recueillir le témoin et préparer le dossier plainte"
+    }
+  ],
+  "nodes": {
+    "p1": {
+      "num": 1,
+      "phase": "Phase 1 · Découverte & Sécurisation",
+      "titre": "Brèche béante sur la façade vitrée principale",
+      "texte": "Il est 06h50. Deux grands panneaux vitrés de la façade sont brisés avec des morceaux de verre encore instables en hauteur et un large tapis d'éclats sur le parvis. Un sac gris et un seau noir reposent au pied de la vitre. Les premiers salariés arrivent dans 10 minutes. Que faites-vous en priorité ?",
+      "choix": [
+        {
+          "texte": "Vous balayez vite les éclats de verre et déplacez le sac gris pour que l'entrée soit propre à l'arrivée des salariés.",
+          "next": "p_veto_nettoyage",
+          "etapeProcedure": "Nettoyage de la zone avant constat et passage police.",
+          "statut": "veto",
+          "deltaJ1": -65,
+          "deltaJ2": -30,
+          "referenceLegale": "Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029) — Préservation des traces et indices",
+          "feedback": "Veto juridique : nettoyer avant constat détruit les preuves matérielles et expose à des coupures."
+        },
+        {
+          "texte": "Vous délimitez immédiatement un périmètre interdit d'accès, déviez l'entrée des salariés, photographiez les dégâts sous plusieurs angles sans rien déplacer et alertez la maintenance et la hiérarchie.",
+          "next": "p2",
+          "etapeProcedure": "Sécuriser et baliser la zone dangereuse (éclats/chute de verre), photographier sous plusieurs angles sans déplacer d'indice, et alerter la maintenance et la hiérarchie.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Procédure Vandalisme — Constat & Action 1–3",
+          "feedback": "Enchaînement irréprochable : sécurité des passants, preuves intactes et maintenance déclenchée."
+        }
+      ]
+    },
+    "p2": {
+      "num": 2,
+      "phase": "Phase 2 · Constat complet",
+      "titre": "Prises de vue & Découverte à l'arrière du site",
+      "texte": "En faisant le tour extérieur pour vos clichés multi-angles, vous remarquez la caméra dôme juste au-dessus de la façade brisée ET des traces de tentative d'effraction sur la porte arrière du bâtiment. Que faites-vous ensuite ?",
+      "choix": [
+        {
+          "texte": "Vous photographiez aussi les traces d'effraction arrière sans y toucher, puis vous vous rendez au PCS pour consulter et isoler les enregistrements vidéo.",
+          "next": "p3",
+          "etapeProcedure": "Documenter également la tentative d'effraction arrière sans altérer les traces, puis consulter et isoler les caméras concernées au PCS.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Procédure Action n°2 — Consultation vidéo",
+          "feedback": "Très bon réflexe d'investigation : vous reliez immédiatement la façade et l'arrière du site."
+        },
+        {
+          "texte": "Vous ignorez la porte arrière puisqu'elle n'a pas cédé, et vous ne consultez pas les caméras pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "next": "p2_oubli",
+          "etapeProcedure": "Oubli de la tentative d'effraction arrière et des caméras.",
+          "statut": "warn",
+          "deltaJ1": -25,
+          "deltaJ2": -10,
+          "referenceLegale": "Exhaustivité du constat et exploitation vidéo",
+          "feedback": "Vous passez à côté de la principale piste visuelle sur l'auteur !"
+        }
+      ]
+    },
+    "p2_oubli": {
+      "num": 3,
+      "phase": "Conséquence · Indice manqué",
+      "titre": "Rappel du responsable sécurité",
+      "tone": "warn",
+      "texte": "Le responsable arrive et repère immédiatement les marques de forcement sur la porte arrière ainsi que la caméra dôme au-dessus de la vitrine brisée : il faut absolument exploiter les vidéos du PCS !",
+      "choix": [
+        {
+          "texte": "Photographier la porte arrière sans toucher aux marques et consulter les enregistrements au PCS.",
+          "next": "p3",
+          "etapeProcedure": "Photographier les marques d'effraction arrière et consulter les vidéos au PCS.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Exploitation vidéoprotection",
+          "feedback": "Bonne correction : vous exploitez désormais l'ensemble des preuves."
+        }
+      ]
+    },
+    "p3": {
+      "num": 4,
+      "phase": "Phase 2 · Exploitation vidéo & RGPD",
+      "titre": "Séquence repérée au PCS (02h30)",
+      "texte": "Sur les enregistrements de la nuit, vous repérez clairement une silhouette à capuche sombre à 02h30 devant la façade puis vers l'accès arrière. Un collègue vous propose de filmer l'écran avec son smartphone pour diffuser la vidéo sur le groupe WhatsApp de l'entreprise. Quelle est votre réponse ?",
+      "choix": [
+        {
+          "texte": "Vous acceptez de filmer l'écran au smartphone pour aller plus vite et voir si un salarié reconnaît la capuche.",
+          "next": "p_veto_rgpd",
+          "etapeProcedure": "Copie et diffusion illégale d'images de vidéoprotection sur smartphone.",
+          "statut": "veto",
+          "deltaJ1": -70,
+          "deltaJ2": -20,
+          "referenceLegale": "RGPD & Confidentialité vidéoprotection",
+          "feedback": "Veto juridique : violation grave de la réglementation vidéoprotection et du RGPD."
+        },
+        {
+          "texte": "Refus catégorique : vous isolez et exportez la séquence horodatée sur support sécurisé depuis le PCS en vue d'une remise exclusive aux forces de l'ordre et à la direction habilitée.",
+          "next": "p4",
+          "etapeProcedure": "Isoler et sauvegarder les séquences vidéo natives sur le système sécurisé du PCS dans le respect strict du RGPD / CSI (aucune copie sur téléphone personnel).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Fiche 32 — Vidéoprotection (Art. L251-2 CSI, façade publique) / Vidéosurveillance (RGPD, zone privée)",
+          "feedback": "Déontologie et sécurité des données irréprochables !"
+        }
+      ]
+    },
+    "p4": {
+      "num": 5,
+      "phase": "Phase 3 · Témoin, Rapport & Plainte",
+      "titre": "Recueil du témoignage de Serge & Finalisation du dossier",
+      "texte": "Vous rencontrez Serge (agent d'entretien), qui confirme avoir vu vers 02h30 une silhouette à capuche sombre devant la porte vitrée, entendu le bris de verre et vu l'individu fuir par la cour arrière. Comment concluez-vous votre mission ?",
+      "choix": [
+        {
+          "texte": "Vous consignez les coordonnées et le récit factuel de Serge, croisez les 3 sources dans un rapport complet et transmettez à la direction pour dépôt de plainte & Art. 1240 Code Civil).",
+          "next": "p_fin_ok",
+          "etapeProcedure": "Recueillir le témoignage (Serge, 02h30), croiser les 3 sources dans un rapport complet (faits, estimation, actions) et remettre le dossier à la direction pour dépôt de plainte.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. 322-1 CP (Dégradation) & Procédure Rapport",
+          "feedback": "Dossier complet, recoupé et immédiatement exploitable par la direction, l'assurance et la police !"
+        },
+        {
+          "texte": "Vous ne notez pas le témoignage de Serge puisqu'il n'a pas vu le visage, et vous conseillez à la direction de ne pas porter plainte en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "next": "p_veto_plainte",
+          "etapeProcedure": "Abandon du témoignage clé et renoncement au rapport/plainte.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -30,
+          "referenceLegale": "Obligation de compte rendu & Intérêt assurantiel/judiciaire",
+          "feedback": "Faute professionnelle : le témoignage fixe l'heure exacte (02h30) et la direction de fuite, et la plainte est indispensable."
+        }
+      ]
+    },
+    "p_veto_nettoyage": {
+      "num": 6,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique & sécurité",
+      "titre": "Altération de la scène et risque de blessure",
+      "texte": "En nettoyant avant le constat et l'intervention maintenance, vous détruisez des indices potentiels et vous vous exposez à la chute des panneaux de verre instables.",
+      "bilan": "Toujours baliser, photographier sous plusieurs angles sans rien déplacer, puis laisser la maintenance sécuriser après accord."
+    },
+    "p_veto_rgpd": {
+      "num": 7,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique (RGPD)",
+      "titre": "Diffusion illégale d'images de vidéoprotection",
+      "texte": "La vidéo circule en dehors de l'entreprise. La CNIL et l'employeur engagent votre responsabilité disciplinaire et pénale.",
+      "bilan": "Les images de vidéoprotection restent strictement sur support sécurisé du PCS et ne sont remises qu'aux autorités/personnes habilitées."
+    },
+    "p_veto_plainte": {
+      "num": 8,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto professionnel",
+      "titre": "Dossier incomplet — Préjudice non indemnisé",
+      "texte": "Sans témoignage consigné ni dépôt de plainte étayé par un rapport complet, l'assureur refuse la prise en charge du bris de vitrine et aucune enquête n'est ouverte.",
+      "bilan": "Même sans visage visible, un témoignage qui confirme l'horaire, la tenue et la fuite est un maillon décisif du recoupement."
+    },
+    "p_fin_ok": {
+      "num": 9,
+      "isEnd": true,
+      "endType": "success",
+      "phase": "Mission accomplie",
+      "titre": "Dossier vandalisme complet transmis à la direction et aux OPJ",
+      "texte": "La zone est sécurisée par la maintenance, les clichés multi-angles, les vidéos natives PCS et le témoignage recoupé de Serge accompagnent le dépôt de plainte de la direction. Votre travail est salué pour sa rigueur.",
+      "bilan": "Votre Fiche de Procédure « Acte de vandalisme / Dégradation » est prête ci-dessous."
+    }
+  }
+}

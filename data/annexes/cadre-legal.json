@@ -1,0 +1,269 @@
+[
+  {
+    "categorie": "CPP",
+    "code": "Art. 53 CPP",
+    "code2029": "Art. L3312-1 CPP (2029)",
+    "titre": "La notion de flagrance (crime ou délit flagrant)",
+    "texte": "Est qualifié crime ou délit flagrant celui qui se commet actuellement ou qui vient de se commettre, ainsi que lorsque, dans un temps très voisin de l'action, la personne soupçonnée est poursuivie par la clameur publique, trouvée en possession d'objets ou présente des traces ou indices laissant penser qu'elle y a participé. L'enquête de flagrance (contrôlée par le procureur) dure 8 jours (prolongeable 8 jours si peine ≥ 5 ans)."
+  },
+  {
+    "categorie": "CPP",
+    "code": "Art. 54 CPP",
+    "code2029": "Art. L3322-1 à L3322-3 CPP (2029)",
+    "titre": "Conservation des indices et gel des lieux",
+    "texte": "En cas de crime ou délit flagrant, l'OPJ veille à la conservation des indices susceptibles de disparaître et de tout ce qui sert à la manifestation de la vérité. Premier arrivé sur place, l'agent de sûreté prépare son travail en gelant immédiatement les lieux (périmètre de sécurité, ne rien toucher ni déplacer) pour éviter le délit d'entrave (Art. 434-4 CP)."
+  },
+  {
+    "categorie": "CPP",
+    "code": "Art. 73 CPP",
+    "code2029": "Art. L1511-1 CPP (2029)",
+    "titre": "Appréhension en flagrant délit puni d'emprisonnement",
+    "texte": "Dans les cas de crime flagrant ou de délit flagrant puni d'emprisonnement (jamais pour une simple contravention), toute personne a qualité pour en appréhender l'auteur supposé et le conduire devant l'OPJ le plus proche, ou le retenir jusqu'à remise à l'OPJ avisé dans le meilleur délai permis par les circonstances. Le CPP 2029 consacre expressément la présomption d'innocence (« auteur supposé »), le maintien sur place et l'exigence d'une « contrainte nécessaire et proportionnée ». Attention : un protocole d'entreprise (ex. vol à l'étalage en magasin) peut imposer une consigne interne plus restrictive de non-rétention physique."
+  },
+  {
+    "categorie": "CPP",
+    "code": "Art. 803 al. 1 CPP",
+    "code2029": "Art. L1121-3 CPP (2029)",
+    "titre": "Menottes et moyens d'entrave",
+    "texte": "Nul ne peut être soumis au port des menottes ou des entraves que s'il est considéré soit comme dangereux pour autrui ou pour lui-même, soit comme susceptible de tenter de prendre la fuite. La surveillance de la personne entravée doit être continue jusqu'à la remise à l'OPJ."
+  },
+  {
+    "categorie": "CPP",
+    "code": "Art. 803 al. 2 CPP",
+    "code2029": "Art. L1111-2 CPP (2029)",
+    "titre": "Respect de la dignité et droit à l'image de la personne entravée",
+    "texte": "Lorsqu'une personne est menottée ou entravée, toutes mesures utiles doivent être prises (local discret, écran, périmètre) pour éviter qu'elle ne soit filmée ou photographiée. La diffusion de telles images est réprimée par l'art. 35 ter de la loi du 29 juillet 1881."
+  },
+  {
+    "categorie": "CPP",
+    "code": "Art. 78-2, 78-3 & 78-6 CPP",
+    "code2029": "Art. L3222-1 à L3222-7 CPP (2029)",
+    "titre": "Contrôle, vérification et relevé d'identité (vs Recueil APS)",
+    "texte": "Le contrôle d'identité (Art. 78-2 / L3222-1 et L3222-2) et la vérification d'identité jusqu'à 4 h (Art. 78-3 / L3222-4) sont strictement réservés aux OPJ/APJ. Le relevé d'identité lors d'une contravention appartient aux APJA / Police Municipale (Art. 78-6 / L3222-3, L3222-6, L3222-7). L'agent de sûreté privée ne fait JAMAIS de contrôle d'identité et ne confisque jamais une pièce : il pratique le recueil d'identité ou la vérification d'accès (règlement du site)."
+  },
+  {
+    "categorie": "CPP",
+    "code": "Art. 62-2 & 63-1 CPP",
+    "code2029": "Art. L3523-1, L3521-5 & L3524-2 CPP (2029)",
+    "titre": "Garde à vue (GAV) et droits de la personne gardée à vue",
+    "texte": "Mesure de contrainte décidée exclusivement par un OPJ (24 h renouvelables) après remise de l'auteur supposé (Art. 62-2 / L3523-1). La personne bénéficie dès le début de droits notifiés : motif, prévenir un proche/employeur, médecin, avocat, interprète, droit au silence (Art. 63-1 / L3521-5 et L3524-2)."
+  },
+  {
+    "categorie": "CPP",
+    "code": "Art. 21, 21-1 & 21-2 CPP",
+    "code2029": "Art. L2224-1 à L2224-3 CPP (2029)",
+    "titre": "Agents de Police Judiciaire Adjoints (Police Municipale)",
+    "texte": "Les policiers municipaux ont la qualité d'APJA : ils secondent les OPJ, constatent les infractions (notamment Code de la route et arrêtés municipaux) et rendent compte sans délai de tous crimes, délits ou contraventions à l'OPJ."
+  },
+  {
+    "categorie": "CPP",
+    "code": "Art. 63-7 CPP",
+    "code2029": "Réservé OPJ (Procédure GAV)",
+    "titre": "Interdiction absolue de la fouille corporelle intégrale",
+    "texte": "La fouille corporelle intégrale ou la fouille dans les poches/vêtements est un acte de contrainte strictement réservé à l'Officier de Police Judiciaire (OPJ). Elle est absolument interdite aux agents de sécurité privée."
+  },
+  {
+    "categorie": "CSI",
+    "code": "Art. L611-1, L612-1 & L612-20 CSI",
+    "titre": "Accès à la profession, carte CNAPS et déontologie",
+    "texte": "Pour exercer, l'agent de sûreté doit disposer d'un diplôme, d'un casier vierge, d'aucune mention incompatible au TAJ et d'une carte professionnelle délivrée par le CNAPS (valable 5 ans, renouvellement 6 mois avant expiration). Il respecte le Code de déontologie (dignité, proportionnalité, confidentialité, non-discrimination)."
+  },
+  {
+    "categorie": "CSI",
+    "code": "Art. L613-1 CSI",
+    "titre": "Limite stricte des lieux d'exercice",
+    "texte": "Les agents de sûreté ne peuvent exercer leurs fonctions qu'à l'intérieur des bâtiments ou dans la limite des lieux dont ils ont la garde. Conséquence directe : interdiction de poursuivre un individu hors du site sur la voie publique."
+  },
+  {
+    "categorie": "CSI",
+    "code": "Art. L613-2 CSI",
+    "titre": "Inspection/fouille de bagages et palpation en cas de menace grave",
+    "texte": "Les agents de sûreté peuvent procéder à l'inspection visuelle des bagages et, avec le consentement exprès du propriétaire, à leur fouille (de même pour l'inspection visuelle des véhicules en filtrage). En cas de menace grave ou de périmètre de protection (Art. L226-1 CSI, arrêté préfectoral), ils peuvent réaliser des palpations de sécurité avec consentement exprès et par une personne de même sexe. En cas de refus : interdiction d'accès au site."
+  },
+  {
+    "categorie": "CSI",
+    "code": "Art. L613-3 CSI",
+    "titre": "Sécurisation des rassemblements (> 300 spectateurs)",
+    "texte": "Pour les manifestations sportives, récréatives ou culturelles rassemblant plus de 300 spectateurs, les agents agréés peuvent effectuer des palpations de sécurité sous contrôle d'un OPJ, avec consentement exprès et par une personne de même sexe, ainsi que l'inspection/fouille des bagages et l'usage de dispositifs d'imagerie millimétrique (avec alternative en cas de refus)."
+  },
+  {
+    "categorie": "CSI",
+    "code": "Art. L251-1 à L255-1 CSI (L251-2 & L251-3)",
+    "titre": "Vidéoprotection (lieux ouverts au public) vs Vidéosurveillance (privé)",
+    "texte": "La VIDÉOPROTECTION (CSI, arrêté préfectoral, conservation 30 jours max hors procédure, masquage des habitations) concerne la voie publique et les lieux ouverts au public (magasin, centre commercial, lycée/ERP, CSU). La VIDÉOSURVEILLANCE (RGPD & Code du travail, registre RGPD, masquage de la voie publique) concerne les lieux privés non ouverts au public (entrepôt industriel, bureaux, zones de fret, PCS). Dans tous les cas : secret professionnel absolu et interdiction de copie sur smartphone personnel."
+  },
+  {
+    "categorie": "CSI",
+    "code": "Art. R311-2 CSI & Art. L2331-1 Code de la Défense",
+    "titre": "Catégories d'armes (A, B, C, D)",
+    "texte": "Cat. A : interdites ; Cat. B : autorisation ; Cat. C : déclaration (SIA) ; Cat. D : vente libre aux majeurs (armes blanches, lacrymogènes < 100 ml). Un agent de sûreté n'a le droit de porter aucune arme (même Cat. D) sans autorisation préfectorale nominative liée à sa mission."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 121-1 CP",
+    "titre": "Responsabilité pénale personnelle",
+    "texte": "« Nul n'est responsable pénalement que de son propre fait. » Exécuter un ordre manifestement illégal engage la responsabilité pénale personnelle de l'agent. La responsabilité pénale vise à punir le trouble à l'ordre public."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 121-4, 121-6 & 121-7 CP",
+    "titre": "Auteur, co-auteur et complice",
+    "texte": "L'auteur commet personnellement l'infraction (121-4) ; le co-auteur réalise les actes matériels avec lui ; le complice (121-7) participe par aide/assistance (ex. guetteur) ou instigation. Règle d'or (Art. 121-6) : le complice est puni comme l'auteur."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 121-5 CP",
+    "titre": "La tentative punissable",
+    "texte": "La tentative est punie comme l'infraction consommée si deux conditions sont réunies : un commencement d'exécution (ex. forcer une serrure ou escalader une clôture) et l'absence de désistement volontaire (interruption due à une cause extérieure : alarme, apparition manifeste de l'agent)."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 122-5 al. 1 & al. 2 CP",
+    "titre": "Légitime défense des personnes (al. 1) et des biens (al. 2)",
+    "texte": "Al. 1 (Personnes) : atteinte injustifiée envers soi-même ou autrui, riposte immédiate (« dans le même temps »), nécessaire et proportionnée. Al. 2 (Biens) : interrompre un crime ou délit contre un bien (« 3D » ou vol, jamais une contravention) par un acte strictement nécessaire et proportionné, AUTRE QU'UN HOMICIDE VOLONTAIRE."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 122-6 CP",
+    "titre": "Présomption simple de légitime défense",
+    "texte": "Est présumé en légitime défense celui qui repousse de nuit une entrée par effraction, violence ou ruse dans un lieu habité (al. 1), ou qui se défend contre des vols ou pillages exécutés avec violence (al. 2). Présomption simple : tombe en cas de riposte manifestement disproportionnée."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 122-7 CP",
+    "titre": "L'état de nécessité (« le moindre mal »)",
+    "texte": "Irresponsabilité pénale de celui qui, face à un danger actuel ou imminent menaçant soi-même, autrui ou un bien (hors agression), accomplit un acte nécessaire et proportionné à la sauvegarde (ex. forcer une porte pour éteindre un incendie ou retenir une personne en détresse)."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 132-75 CP",
+    "titre": "Définition juridique d'une arme (4 cas)",
+    "texte": "1) Arme par nature (conçue pour tuer/blesser : couteau, pistolet) ; 2) Arme par destination (tout objet détourné pour menacer/blesser : barre métallique, pied-de-biche, pavé, mais aussi lampe torche ou extincteur saisi par un agent) ; 3) Arme par imitation (réplique créant confusion) ; 4) Animal utilisé pour menacer/blesser."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 223-6 CP",
+    "titre": "Assistance à personne en péril (et bascule SST)",
+    "texte": "Obligation d'empêcher sans risque pour soi ou les tiers un crime/délit contre l'intégrité corporelle ou de porter assistance à une personne en péril (alerte 15/18, gestes SST). La sécurité du sauveteur prime toujours (ex. pas d'intervention physique face à une arme)."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 224-1 CP",
+    "titre": "Séquestration et détention arbitraire",
+    "texte": "Arrêter, détenir ou séquestrer une personne hors les cas prévus par la loi (ex. retenir sans flagrance ou garder sans aviser immédiatement l'OPJ) est puni de 20 ans de réclusion criminelle (5 ans et 75 000 € si libération volontaire avant le 7e jour)."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 311-1 & 311-4 CP",
+    "titre": "Vol simple et circonstances aggravantes",
+    "texte": "Le vol est la soustraction frauduleuse de la chose d'autrui (3 ans et 45 000 € — Art. 311-1). En magasin, il est caractérisé au franchissement effectif de la ligne de caisse sans paiement. Peine portée à 5 ans et 75 000 € en cas de circonstance aggravante (Art. 311-4 : réunion, effraction/escalade, arme, établissement ouvert au public, vulnérabilité)."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 322-1 & 322-3 CP",
+    "titre": "Destruction, dégradation et détérioration (« 3D »)",
+    "texte": "La destruction, dégradation ou détérioration d'un bien appartenant à autrui est punie de 2 ans d'emprisonnement et 30 000 € d'amende (Art. 322-1), aggravée notamment en réunion ou avec dissimulation du visage (Art. 322-3). Le dépôt de plainte appartient au représentant légal de l'établissement."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 434-4 CP",
+    "titre": "Délit d'entrave à la manifestation de la vérité",
+    "texte": "Modifier l'état des lieux d'un crime ou délit (altérer/effacer des traces, déplacer des objets) ou détruire une preuve est puni de 3 ans de prison et 45 000 € d'amende — porté à 5 ans et 75 000 € pour une personne appelée par ses fonctions à concourir à la manifestation de la vérité. À associer à Art. 54 / L3322-1 à L3322-3 CPP."
+  },
+  {
+    "categorie": "Civil & Route",
+    "code": "Art. 1240 Code Civil",
+    "titre": "Responsabilité civile (« Qui casse, paye »)",
+    "texte": "Tout fait quelconque de l'homme qui cause à autrui un dommage oblige celui par la faute duquel il est arrivé à le réparer (3 conditions cumulatives : faute + dommage + lien de causalité). Un compte rendu factuel (QQOQCP) est indispensable pour indemniser la victime ou l'employeur."
+  },
+  {
+    "categorie": "Civil & Route",
+    "code": "Art. R417-3, R417-10, R417-11 & R417-12 Code de la Route",
+    "titre": "Stationnement illicite, gênant, zone bleue et abusif",
+    "texte": "R417-3 : non-respect zone bleue ; R417-10 & R417-11 : stationnement gênant ou très gênant (entrées, accès secours) passible de mise en fourrière (prescrite sur voie publique par OPJ/APJA) ; R417-12 : stationnement abusif > 7 jours (véhicule « ventouse »)."
+  },
+  {
+    "categorie": "Vigipirate",
+    "code": "Vigipirate / PPMS — Colis & Véhicule suspect",
+    "titre": "Conduite face au risque explosif (100–200 m)",
+    "texte": "NE JAMAIS TOUCHER / NE PAS APPROCHER → 1. ISOLER (périmètre ≥ 100 m, extensible à 200 m sur ordre police) → 2. ALERTER le 17 à distance (pas de radio ni téléphone à proximité : risque de déclenchement) → 3. ÉVACUER (étages sup./inf., bâtiments adjacents, ouvrir fenêtres pour limiter l'effet de souffle, ne pas toucher aux interrupteurs) → 4. ATTENDRE les démineurs."
+  },
+  {
+    "categorie": "CSI",
+    "code": "Art. L317-8 CSI & Art. L332-8 / L332-9 Code du Sport",
+    "titre": "Port d'arme prohibée et introduction d'armes / fumigènes en enceinte sportive",
+    "texte": "Le port ou transport sans motif légitime d'une arme de catégorie D (couteau/poignard) est un délit puni d'emprisonnement (Art. L317-8 CSI). De même, l'introduction d'engins pyrotechniques (fumigènes) ou d'armes dans une enceinte sportive constitue un délit puni d'emprisonnement (Code du sport), caractérisant la flagrance (Art. 53 / L3312-1 CPP 2029) et ouvrant le droit d'appréhension (Art. 73 / L1511-1 CPP 2029) en vue de la remise immédiate à l'OPJ."
+  },
+  {
+    "categorie": "CSI",
+    "code": "Art. L511-1 CSI",
+    "titre": "Missions des agents de Police Municipale (autorité du Maire)",
+    "texte": "Sous l'autorité du Maire, les agents de Police Municipale assurent la prévention et la surveillance du bon ordre, de la tranquillité, de la sécurité et de la salubrité publiques. Assermentés devant le tribunal, ils font respecter les arrêtés municipaux et le Code de la route (leurs PV font foi jusqu'à preuve contraire)."
+  },
+  {
+    "categorie": "Civil & Route",
+    "code": "Art. L325-1, L325-1-2 & R325-12 à R325-16 Code de la Route",
+    "titre": "Procédure de mise en fourrière (véhicule en stationnement abusif)",
+    "texte": "Un véhicule en infraction de stationnement abusif (> 7 jours consécutifs au même point, Art. R417-12, ou durée inférieure fixée par arrêté municipal) peut être mis en fourrière sur prescription d'un OPJ ou d'un agent de police judiciaire adjoint chef de police municipale habilité. Préalables obligatoires : vérification au fichier des véhicules volés (FVV), fiche descriptive de l'état du véhicule (photos), présence jusqu'à l'enlèvement effectif. Tant que deux roues n'ont pas quitté le sol, le propriétaire revenu peut récupérer son véhicule contre règlement des frais de déplacement."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 433-5 CP",
+    "titre": "Outrage à personne dépositaire de l'autorité publique / chargée de mission de service public",
+    "texte": "Insultes, menaces ou gestes outrageants adressés dans l'exercice des fonctions : délit puni de 7 500 € d'amende et 6 mois d'emprisonnement (peines doublées envers un agent dépositaire de l'autorité publique comme un policier municipal). Caractérise un délit flagrant puni d'emprisonnement (Art. 53 / L3312-1 CPP 2029) ouvrant l'appréhension (Art. 73 / L1511-1 CPP 2029) et le compte rendu immédiat à l'OPJ (Art. 21-2 / L2224-2 CPP 2029)."
+  },
+  {
+    "categorie": "Incendie",
+    "code": "Arrêté du 25 juin 1980 (ERP) & Art. MS 38",
+    "titre": "Règlement de sécurité incendie ERP et implantation des extincteurs",
+    "texte": "Fixe les règles de construction, d'aménagement et d'exploitation des ERP (types J à Y, catégories 1 à 5). L'article MS 38 impose au moins un extincteur par niveau et un appareil pour 200 m² de plancher, visible, accessible, poignée à 1,20 m maximum du sol, complété par des extincteurs adaptés aux risques spécifiques (CO₂/poudre près des locaux techniques)."
+  },
+  {
+    "categorie": "Incendie",
+    "code": "Arrêté du 2 mai 2005 (modifié) & Arrêté du 30 déc. 2011 (IGH)",
+    "titre": "Qualification SSIAP 1/2/3 et sécurité incendie en IGH",
+    "texte": "Définit les missions et qualifications du service de sécurité incendie : SSIAP 1 (agent : rondes, alerte, évacuation, début de feu, PCS), SSIAP 2 (chef d'équipe), SSIAP 3 (chef de service). Conditions : aptitude médicale, secourisme à jour (SST, PSC < 2 ans ou PSE1) et recyclage obligatoire tous les 3 ans (avec 1 607 h d'activité sur 36 mois, sinon remise à niveau)."
+  },
+  {
+    "categorie": "Incendie",
+    "code": "Code du Travail — Art. R4227-1 et suivants (R4227-39)",
+    "titre": "Obligations de prévention incendie sur les lieux de travail",
+    "texte": "Impose à l'employeur les moyens de premier secours (extincteurs, RIA), les consignes affichées, la formation du personnel et des exercices d'évacuation au moins tous les 6 mois (Art. R4227-39)."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 223-1 CP",
+    "titre": "Mise en danger délibérée de la personne d'autrui",
+    "texte": "Exposer directement autrui à un risque immédiat de mort ou de blessures par violation manifestement délibérée d'une obligation de sécurité (ex. condamner une issue de secours, remettre en place un extincteur vide, neutraliser un détecteur sans consigne) est puni d'1 an d'emprisonnement et 15 000 € d'amende."
+  },
+  {
+    "categorie": "CP",
+    "code": "Art. 322-6 & 322-14 CP",
+    "titre": "Incendie volontaire (crime) et fausse alerte",
+    "texte": "L'incendie volontaire (Art. 322-6 CP) est puni de 10 ans d'emprisonnement (crime/délit grave nécessitant le gel des traces et indices). La fausse alerte volontaire visant à faire croire à un sinistre (Art. 322-14 CP) est punie de 2 ans de prison et 30 000 € d'amende (une alerte de bonne foi n'est jamais une faute)."
+  },
+  {
+    "categorie": "Incendie",
+    "code": "Arrêté du 25 juin 1980 — Art. MS 53 à MS 68 (SSI)",
+    "titre": "Système de Sécurité Incendie (Catégories A à E), Alarme restreinte / générale & DAS",
+    "texte": "Définit l'architecture du SSI : SDI (détecteurs automatiques, déclencheurs manuels DM, ECS) et SMSI (CMSI, UGA, DAS). L'alarme restreinte avertit le personnel au PCS et lance une temporisation (max 5 min) pour la levée de doute ; dans le doute, l'alarme générale et l'alerte 18/112 ne doivent jamais être retardées. Après levée de doute négative : réarmement physique du DM (clé dédiée), puis réarmement ECS, puis réarmement UGA/CMSI et remise en position d'attente de tous les DAS."
+  },
+  {
+    "categorie": "Secours",
+    "code": "Art. 223-6 al. 2 CP — Non-assistance à personne en péril",
+    "titre": "Obligation pénale de porter secours (5 ans / 75 000 €)",
+    "texte": "Quiconque s'abstient volontairement de porter à une personne en péril l'assistance que, sans risque pour lui ou pour les tiers, il pouvait lui prêter soit par son action personnelle, soit en provoquant un secours encourt 5 ans d'emprisonnement et 75 000 € d'amende. Si un danger mortel empêche d'approcher, l'obligation minimale absolue est d'alerter (15 / 18 / 112)."
+  },
+  {
+    "categorie": "Secours",
+    "code": "Art. 122-7 CP & Statut de Collaborateur Occasionnel du Service Public",
+    "titre": "Protection juridique du sauveteur de bonne foi (Dégagement d'urgence / RCP)",
+    "texte": "L'état de nécessité (Art. 122-7 CP) protège intégralement le sauveteur qui doit briser une vitre, forcer une porte, tirer vivement une victime lors d'un dégagement d'urgence ou occasionner une côte cassée lors d'une RCP pour sauver une vie. Le citoyen sauveteur de bonne foi bénéficie également du statut de Collaborateur Occasionnel du Service Public."
+  },
+  {
+    "categorie": "Secours",
+    "code": "Alerte aux populations (SAIP & FR-Alert) & Trousse de secours (Fiche 12)",
+    "titre": "Signaux officiels, confinement PPMS et règles trousse/hygiène",
+    "texte": "Signal National d'Alerte : 3 cycles modulés de 1 min 41 s (essai : 1 cycle le 1er mercredi du mois à 12h00) ; fin d'alerte : son continu de 30 s. FR-Alert : diffusion cellulaire sur smartphone. Trousse de secours : aucun médicament, pas de coton hydrophile, pas d'alcool à 90° ni d'éosine. EPI obligatoires (gants, masque si besoin) et lavage des mains après retrait des gants."
+  }
+]

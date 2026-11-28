@@ -1,0 +1,211 @@
+{
+  "briefing": {
+    "contexte": "Vous êtes Agent de Police Judiciaire Adjoint (APJA — Police Municipale assermentée, Art. 21 CPP / L2224-1 CPP 2029) sous l'autorité du Maire (Art. L511-1 CSI). Lors de votre patrouille matinale sur la commune (indicatif radio : Sierra 2), vous devez traiter deux missions réglementaires sur la voie publique : (1) établir la fiche officielle de relevé de valves (1ère constatation) d'un véhicule soupçonné de stationnement prolongé rue de la République, puis (2) procéder à la 2ème constatation (à J+9) et à l'enlèvement en fourrière d'un second véhicule en stationnement abusif (véhicule « ventouse » > 7 jours, Art. R417-12 Code de la route) avenue de l'Europe.",
+    "problematique": "Comment un Agent de Police Judiciaire Adjoint (APJA) prouve-t-il rigoureusement un stationnement abusif par relevé de valves (Fiche 28.4) et mène-t-il une mise en fourrière juridiquement inattaquable tout en maîtrisant ses prérogatives vis-à-vis de l'OPJ et des administrés ?",
+    "defis": [
+      {
+        "titre": "Force probante & 1ère constatation",
+        "texte": "Remplir sans erreur la Fiche officielle de relevé de valves (28.4) : identification complète, CT/Assurance, 4 cadrans horaires et marquage craie."
+      },
+      {
+        "titre": "Procédure de fourrière irréprochable",
+        "texte": "Attendre l'expiration du délai légal (> 7 jours, Art. R417-12), vérifier le fichier FVV, dresser PVe + fiche descriptive d'état + photos avant chargement et rendre compte à l'OPJ (Art. 21-2 / L2224-2 CPP 2029)."
+      },
+      {
+        "titre": "Prérogatives APJA & Gestion d'incident",
+        "texte": "Distinguer relevé d'identité (Art. 78-6 / L3222-3 CPP 2029) et contrôle d'identité (réservé OPJ/APJ), appliquer la règle des 2 roues quittant le sol et réagir face à un outrage (Art. 433-5 CP)."
+      }
+    ],
+    "protocole": [
+      {
+        "titre": "1. Statut & Pouvoirs de l'APJA (Chap. 28)",
+        "points": [
+          "Police Municipale sous l'autorité du Maire (Art. L511-1 CSI) ; qualité d'APJA (Art. 21 / L2224-1 CPP 2029).",
+          "Assermentation devant le tribunal : confère force probante aux procès-verbaux jusqu'à preuve contraire.",
+          "Obligation de seconder les OPJ et rendre compte de tous crimes, délits et contraventions (Art. 21-1 & 21-2 / L2224-2 & L2224-3 CPP 2029).",
+          "Distinction identité : Relevé d'identité sur contravention (Art. 78-6 / L3222-3, L3222-6, L3222-7 CPP 2029) — jamais de contrôle d'identité autonome (Art. 78-2 / L3222-1 réservé OPJ/APJ)."
+        ]
+      },
+      {
+        "titre": "2. 1ère Constatation — Relevé de valves (Fiche 28.4)",
+        "points": [
+          "Noter date, heure exacte, adresse précise, marque, modèle, immatriculation, contrôle technique et assurance.",
+          "Relever sur les 4 cadrans horaires (1h à 12h) la position exacte des valves : AVD, AVG, ARD, ARG.",
+          "Effectuer un marquage à la craie aligné pneu + chaussée et vérifier au fichier FVV que le véhicule n'est pas volé.",
+          "Ne JAMAIS prescrire de fourrière dès la 1ère constatation pour simple stationnement abusif (attendre > 7 jours, ou délai fixé par arrêté municipal — Art. R417-12)."
+        ]
+      },
+      {
+        "titre": "3. 2ème Constatation (> 7 jours) & Enlèvement fourrière",
+        "points": [
+          "Comparer les 4 valves et le trait de craie à J+7 minimum : si le véhicule a bougé → cocher « Le véhicule a été déplacé, fin de la procédure ».",
+          "Si position strictement identique : infraction de stationnement abusif caractérisée (Art. R417-12 Code de la route).",
+          "Établir le PVe + la fiche descriptive d'état du véhicule avec photographies (prévention litiges Art. 1240 CC).",
+          "Prescription de mise en fourrière (OPJ ou chef de PM habilité — Art. L325-1 & R325-12+ CR), sécurisation de la chaussée, noter l'heure de demande et l'heure d'enlèvement effectif."
+        ]
+      },
+      {
+        "titre": "4. Retour du propriétaire, Refus d'identité & Outrage",
+        "points": [
+          "Règle des 2 roues : tant que deux roues du véhicule n'ont pas quitté le sol, le propriétaire revenu peut récupérer son véhicule contre paiement des frais de déplacement de la dépanneuse (Art. R325-16 CR).",
+          "Si le conducteur refuse de justifier son identité lors du PV (Art. 78-6 / L3222-3 CPP 2029) : en référer immédiatement à l'OPJ qui peut ordonner la retenue.",
+          "Outrage à agent (Art. 433-5 CP) : délit flagrant puni d'emprisonnement → sommation calme, appréhension si nécessaire/proportionnée (Art. 73 / L1511-1 CPP 2029), menottage uniquement si danger/fuite (Art. 803 / L1121-3 & L1111-2 CPP 2029) et remise immédiate à l'OPJ."
+        ]
+      }
+    ],
+    "quizFlash": [
+      {
+        "question": "Au bout de quelle durée de stationnement ininterrompu au même point de la voie publique le stationnement abusif (véhicule « ventouse ») est-il caractérisé par l'Article R417-12 du Code de la route ?",
+        "options": [
+          "Au bout de 24 heures.",
+          "Uniquement au bout de 30 jours.",
+          "Plus de 7 jours consécutifs (ou une durée inférieure fixée par arrêté municipal)."
+        ],
+        "bonneReponse": 2,
+        "explication": "L'Article R417-12 du Code de la route fixe la limite à 7 jours ininterrompus (sauf délai plus court prévu par arrêté municipal)."
+      },
+      {
+        "question": "À quoi sert précisément le relevé de la position horaire des 4 valves complété d'un marquage à la craie (Fiche 28.4) ?",
+        "options": [
+          "À apporter la preuve matérielle incontestable que le véhicule n'a pas bougé entre la 1ère et la 2ème constatation.",
+          "À vérifier la pression des pneus du véhicule en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "À permettre d'enlever le véhicule immédiatement sans attendre le délai légal pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site."
+        ],
+        "bonneReponse": 0,
+        "explication": "La comparaison des 4 cadrans horaires et du repère craie prouve l'absence de déplacement sur la durée légale."
+      },
+      {
+        "question": "Lors d'une contravention au Code de la route, quel pouvoir d'identification détient l'Agent de Police Judiciaire Adjoint (Police Municipale) ?",
+        "options": [
+          "Le contrôle d'identité préventif autonome sur n'importe quel passant sans infraction (Art. 78-2).",
+          "Le relevé d'identité pour rédiger le PV — en référant à l'OPJ en cas de refus.",
+          "Aucun pouvoir de verbalisation ni d'identification."
+        ],
+        "bonneReponse": 1,
+        "explication": "La Police Municipale pratique le relevé d'identité (Art. 78-6 / L3222-3 CPP 2029) lorsqu'une infraction est constatée ; le contrôle d'identité autonome (Art. 78-2 / L3222-1) appartient aux OPJ/APJ."
+      },
+      {
+        "question": "Le propriétaire revient en courant alors que la dépanneuse vient d'arriver mais qu'aucune roue du véhicule n'a encore quitté le sol. Que prévoit la réglementation ?",
+        "options": [
+          "Refuser de lui rendre la voiture et forcer le chargement en fourrière.",
+          "Annuler totalement le PV et laisser la dépanneuse repartir sans rien consigner.",
+          "Interrompre le chargement : tant que deux roues n'ont pas quitté le sol, il peut récupérer son véhicule en s'acquittant des frais de déplacement de la fourrière."
+        ],
+        "bonneReponse": 2,
+        "explication": "L'enlèvement n'est considéré comme commencé que lorsque deux roues ont quitté le sol (Art. R325-16 CR)."
+      }
+    ],
+    "storyboard": {
+      "titre": "Séquencier visuel — Police Municipale (APJA) : Valves & Fourrière",
+      "description": "Déroulement réglementaire de la 1ère constatation (Fiche 28.4) à l'enlèvement en fourrière et au compte rendu OPJ.",
+      "svg": "media/briefing-storyboard.svg",
+      "frames": [
+        {
+          "tag": "1. CONSTAT J0",
+          "time": "09h15",
+          "titre": "Relevé de valves (Fiche 28.4)",
+          "detail": "Peugeot 208 FG-714-KM : CT/assurance, 4 cadrans horaires (3h/9h/6h/12h), craie + FVV.",
+          "regle": "Jamais d'enlèvement à J0 : attendre > 7 jours (Art. R417-12 CR)"
+        },
+        {
+          "tag": "2. CONSTAT J+9",
+          "time": "09h35",
+          "titre": "Valves identiques → PVe & État",
+          "detail": "Clio DM-309-PR immobile 9 jours : PVe R417-12 + fiche descriptive & photos (1240 CC).",
+          "regle": "Prescription fourrière par OPJ ou Chef PM habilité (Art. L325-1 CR)"
+        },
+        {
+          "tag": "3. RÈGLE 2 ROUES",
+          "time": "10h02",
+          "titre": "Retour propriétaire & Outrage",
+          "detail": "Avant 2 roues levées : restitution contre frais (R325-16). Refus ID (78-6) / Outrage (433-5).",
+          "regle": "Si outrage : appréhension (73/L1511-1) & entrave encadrée (803/L1121-3)"
+        },
+        {
+          "tag": "4. CLÔTURE OPJ",
+          "time": "10h15",
+          "titre": "Enlèvement effectif & CR OPJ",
+          "detail": "Sécuriser le chargement, noter heure d'enlèvement (10h12) et rendre compte à l'OPJ.",
+          "regle": "Obligation APJA : Art. 21-2 / L2224-2 CPP (2029)"
+        }
+      ]
+    }
+  },
+  "pmReleveValve": {
+    "titre": "Étape 1 — 1ère Constatation : Établir la Fiche officielle de relevé de valves (Véhicule A)",
+    "consigne": "Rue de la République (face au n° 14), un riverain vous signale une Peugeot 208 grise qui ne bougerait plus. En tant qu'APJA, complétez la Fiche officielle 28.4 (identification, CT, assurance, pointage exact des 4 valves sur les cadrans horaires, marquage craie, vérification FVV et programmation de la 2ème constatation).",
+    "photoVehiculeA": "",
+    "vehiculeA": {
+      "adresse": "14 rue de la République",
+      "marque": "Peugeot",
+      "modele": "208",
+      "plaque": "FG-714-KM",
+      "valves": {
+        "avd": 3,
+        "avg": 9,
+        "ard": 6,
+        "arg": 12
+      }
+    },
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) (Fiche 28.4 complète) :</strong><br><strong>1ère constatation :</strong> 28/11/2026 à 09h15 · 14 rue de la République · Peugeot 208 grise · <code>FG-714-KM</code> · CT valide (08/2027) · Assurance valide (FVA).<br><strong>Relevé des 4 valves :</strong> AVD = <strong>3h</strong> · AVG = <strong>9h</strong> · ARD = <strong>6h</strong> · ARG = <strong>12h</strong> + marquage à la craie pneu/chaussée.<br><strong>Suite immédiate :</strong> Vérification FVV (non volé) ; <strong>aucun enlèvement à J0</strong>. Programmation de la 2ème constatation après expiration du délai légal de <strong>7 jours</strong> (Art. R417-12 Code de la route, soit à partir du 05/12/2026 à 09h15).",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>L'APJA Expert consigne également des <strong>photographies horodatées de la position initiale</strong> (vues d'ensemble avec numéro de rue + gros plans du repère craie), note les signes annexes éventuels (poussière, feuilles sous les roues, état des pneumatiques) et inscrit le suivi dans la main courante du poste PM afin que l'équipage en service à J+7 puisse effectuer une 2ème constatation juridiquement incontestable (force probante de l'agent assermenté)."
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A1.4 C1 / A1.2 C3",
+        "label": "Compléter intégralement la Fiche 28.4 (identification, CT/Assurance, 4 valves exactes, craie)"
+      },
+      {
+        "code": "A4.1 C6",
+        "label": "Respecter la règle du délai légal > 7 jours (Art. R417-12 CR) et vérifier le fichier FVV"
+      }
+    ]
+  },
+  "pmEnlevement": {
+    "titre": "Étape 2 — 2ème Constatation (> 7 jours) & Enlèvement en fourrière (Véhicule B)",
+    "consigne": "Vous poursuivez votre patrouille avenue de l'Europe (face au n° 36, près du lycée Arago) où votre brigade a réalisé une 1ère constatation 9 jours plus tôt sur le Véhicule B. Vérifiez les 4 cadrans horaires, qualifiez l'infraction, ordonnez les 5 étapes de la mise en fourrière et rédigez la fiche descriptive d'état du véhicule avant chargement.",
+    "dossierVehiculeB": "Renault Clio bleue, immatriculée <strong>DM-309-PR</strong>, stationnée 36 avenue de l'Europe. <strong>1ère constatation :</strong> il y a 9 jours (19/11/2026 à 09h30) — Valves : AVD=2h, AVG=10h, ARD=5h, ARG=7h + marquage craie. <strong>2ème constatation ce jour (28/11/2026 à 09h35 — J+9) :</strong> les 4 valves sont strictement identiques (2h / 10h / 5h / 7h) et le trait de craie pneu/sol est intact. État extérieur relevé : carrosserie globalement saine sauf une rayure de 20 cm sur l'aile avant droite, enjoliveur arrière gauche manquant, pneu arrière droit sous-gonflé, vitres fermées.",
+    "etapesFourriere": [
+      {
+        "label": "Assurer la sécurité de la circulation jusqu'à l'enlèvement effectif et noter l'heure d'enlèvement",
+        "detail": "Protéger la zone de chargement de la dépanneuse (A1.4 C2/C3) et renseigner la case « Véhicule enlevé à ... H ... ».",
+        "rangAttendu": 4
+      },
+      {
+        "label": "Effectuer la 2ème constatation (> 7 jours) et vérifier le fichier des véhicules volés (FVV)",
+        "detail": "Comparer les 4 valves et la craie ; s'assurer que le véhicule n'a pas été signalé volé entre-temps.",
+        "rangAttendu": 1
+      },
+      {
+        "label": "Transmettre le compte rendu / rapport de mise en fourrière à l'OPJ et clôturer la fiche",
+        "detail": "Obligation de compte rendu de l'APJA à l'OPJ (Art. 21-2 / L2224-2 CPP 2029) + archivage main courante PM.",
+        "rangAttendu": 5
+      },
+      {
+        "label": "Rédiger le PVe (Art. R417-12) et établir la fiche descriptive d'état du véhicule avec photographies",
+        "detail": "Noter tous les chocs/rayures existants et photographier les 4 faces pour éviter tout litige (Art. 1240 Code Civil).",
+        "rangAttendu": 2
+      },
+      {
+        "label": "Obtenir la prescription de mise en fourrière (OPJ / Chef PM habilité) et requérir la fourrière",
+        "detail": "Noter l'heure de demande de mise en fourrière sur la fiche 28.4 (Art. L325-1 & R325-12+ Code de la route).",
+        "rangAttendu": 3
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><strong>Constat J+9 :</strong> Position des valves <strong>identique</strong> (2h/10h/5h/7h) et marque craie intacte → <strong>Stationnement abusif > 7 jours (Art. R417-12 CR)</strong>.<br><strong>Ordre réglementaire :</strong> 1) 2e constat & FVV → 2) PVe + Fiche descriptive d'état + photos → 3) Prescription fourrière (OPJ / Chef PM habilité) et appel dépanneuse (09h40) → 4) Protection de la zone de chargement jusqu'à enlèvement effectif (10h12) → 5) Compte rendu à l'OPJ (Art. 21-2 / L2224-2 CPP 2029).<br><strong>Fiche descriptive :</strong> Renault Clio bleue <code>DM-309-PR</code>, rayure 20 cm aile AVD, enjoliveur ARG absent, pneu ARD sous-gonflé, vitres fermées, 4 photos horodatées.",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>L'APJA Expert précise la <strong>finalité juridique de la fiche descriptive</strong> (prévenir toute mise en cause en responsabilité civile Art. 1240 Code Civil pour dégâts supposés lors du remorquage), rappelle la <strong>règle des deux roues quittant le sol</strong> (Art. R325-16 CR) en cas de retour du propriétaire, vérifie que la fiche 28.4 porte bien le nom/matricule de l'<strong>agent verbalisateur assermenté</strong> (force probante), l'heure de demande et l'heure d'enlèvement effectif."
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A1.4 C1 / A1.2 C2",
+        "label": "Qualifier le stationnement abusif (Art. R417-12) et respecter le rôle de chaque acteur (APJA, Chef PM/OPJ, Fourrière)"
+      },
+      {
+        "code": "A1.4 C2 / A1.4 C3",
+        "label": "Ordonner les 5 étapes de la fourrière, protéger la zone de chargement et rédiger une fiche d'état précise (Art. 1240 CC)"
+      }
+    ]
+  }
+}

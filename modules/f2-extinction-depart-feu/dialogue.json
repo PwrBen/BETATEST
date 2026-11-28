@@ -1,0 +1,260 @@
+{
+  "titre": "Départ de feu au Centre Commercial « Les Arcades » (ERP 1ère cat.)",
+  "intro": "Vous êtes agent SSIAP 1 (indicatif Alpha 2) en service dans un centre commercial de 1ère catégorie avec bureaux, réserve et restaurant. Vous enchaînez levée de doute, attaque d'un feu à l'éclosion, cas d'un feu de friteuse, repli face à un feu qui résiste et maintien en état du matériel. Chaque décision construit votre Fiche de Procédure imprimable.",
+  "jauge1Label": "Sécurité personnelle & Public",
+  "jauge2Label": "Procédure SSIAP / 4 A",
+  "startNode": "p1",
+  "criteresAutoEval": [
+    {
+      "code": "A2.3 C1 / A2.3 C4",
+      "label": "Respecter la sécurité personnelle (porte chaude/backdraft, 5 conditions, savoir se retirer si le feu résiste)"
+    },
+    {
+      "code": "A2.3 C2 / A2.3 C5 / A2.3 C6",
+      "label": "Utiliser le bon extincteur, appliquer les gestes techniques et maintenir le matériel opérationnel"
+    }
+  ],
+  "nodes": {
+    "p1": {
+      "num": 1,
+      "phase": "1. ANALYSER · Levée de doute (14h15)",
+      "titre": "Alarme feu zone 08 — Porte d'un local technique / bureau fermée",
+      "texte": "L'ECS signale une alarme feu sur la zone 08 (bureau administratif / local stockage niveau 1). Vous prévenez le PC (« PC de Alpha 2, je pars en levée de doute zone 08 niveau 1 »), vous vous équipez (radio, lampe, clés, plan) et arrivez devant la porte fermée du local où une légère odeur de plastique brûlé se fait sentir. Quelle est votre toute première précaution avant d'ouvrir ?",
+      "choix": [
+        {
+          "texte": "Vous ouvrez brutalement la porte en grand sans la toucher pour voir rapidement ce qui brûle.",
+          "next": "p_veto_backdraft",
+          "etapeProcedure": "Ouverture brutale d'une porte sans contrôle thermique.",
+          "statut": "veto",
+          "deltaJ1": -70,
+          "deltaJ2": -40,
+          "referenceLegale": "Danger absolu — Explosion de fumées (Backdraft)",
+          "feedback": "Veto sécurité : ouvrir brutalement une porte sans contrôle thermique expose à un backdraft mortel."
+        },
+        {
+          "texte": "Vous vérifiez l'absence de fumée noire sous la porte et testez la température du panneau avec le DOS DE LA MAIN avant toute ouverture.",
+          "next": "p2",
+          "etapeProcedure": "ANALYSER (Levée de doute) : informer le PC par radio, tester la porte du dos de la main avant toute ouverture (prévention backdraft).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 02 & 08 — Prévention Backdraft & Levée de doute",
+          "feedback": "Réflexe vital ! La porte est froide et aucune fumée noire ne s'échappe : vous entrebâillez prudemment."
+        }
+      ]
+    },
+    "p2": {
+      "num": 2,
+      "phase": "2. ALERTER & 3. AGIR · Feu électrique / Papier à l'éclosion",
+      "titre": "Départ de feu de multiprise surchargée + corbeille à papier",
+      "texte": "Dans le local, une multiprise surchargée est en feu et commence à enflammer une corbeille à papier voisine (petit foyer à l'éclosion, fumées légères). Deux extincteurs sont à votre portée : un Eau pulvérisée et un CO₂. Un arrêt d'urgence électrique du local est juste à côté de la porte. Comment agissez-vous ?",
+      "choix": [
+        {
+          "texte": "Vous prévenez immédiatement le PC par radio, vous coupez l'alimentation électrique du local, vous vérifiez les 5 conditions et attaquez à l'extincteur CO₂.",
+          "next": "p3",
+          "etapeProcedure": "ALERTER (PC + 18/112), couper le courant, vérifier les 5 conditions et attaquer le feu électrique/papier au CO₂ (poignée isolante) puis refroidir les braises hors tension.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 07 & Fiche 15 — Feu d'origine électrique & 5 conditions",
+          "feedback": "Intervention techniquement irréprochable : aucun risque électrique et prévention de la reprise de braises !"
+        },
+        {
+          "texte": "Sans couper le courant ni prévenir le PC, vous aspergez aussitôt la multiprise en flammes avec l'extincteur à eau pulvérisée pour éviter d'inquiéter inutilement les occupants et reprendre le service le plus vite possible.",
+          "next": "p_veto_elec",
+          "etapeProcedure": "Projection d'eau sur une installation électrique sous tension.",
+          "statut": "veto",
+          "deltaJ1": -75,
+          "deltaJ2": -45,
+          "referenceLegale": "Fiche 15 — Interdiction absolue d'eau sur feu électrique sous tension",
+          "feedback": "Veto sécurité : risque immédiat d'électrocution !"
+        }
+      ]
+    },
+    "p3": {
+      "num": 3,
+      "phase": "3. AGIR · Gestes techniques d'attaque",
+      "titre": "Exécution de l'attaque à l'extincteur",
+      "texte": "Vous tenez votre extincteur prêt face au départ de feu. Quelle gestuelle exacte garantit une extinction rapide et sûre ?",
+      "choix": [
+        {
+          "texte": "Vous passez derrière le foyer (dos au mur du fond) et visez le sommet des flammes pour les rabattre en considérant que votre première évaluation visuelle suffit à écarter tout danger résiduel.",
+          "next": "p3_mauvais_geste",
+          "etapeProcedure": "Visée en haut des flammes et perte du chemin de repli.",
+          "statut": "warn",
+          "deltaJ1": -30,
+          "deltaJ2": -20,
+          "referenceLegale": "Chap. 07 — Visée base des flammes & Chemin de repli",
+          "feedback": "Le feu ne s'éteint pas (le sommet des flammes est inefficace) et vous venez de couper votre propre chemin de sortie !"
+        },
+        {
+          "texte": "Vous vous placez courant d'air dans le dos et dos tourné vers la sortie, retirez la goupille, faites un bref test du jet, visez la BASE des flammes et balayez du plus proche vers le fond sans traverser le foyer.",
+          "next": "p4",
+          "etapeProcedure": "Appliquer la technique d'attaque : dos au vent et à la sortie, goupille + bref test, viser la BASE des flammes, balayer proche→fond sans traverser et surveiller la reprise.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 07 — Technique d'attaque extincteur (A2.3 C5)",
+          "feedback": "Le foyer du bureau est totalement éteint en quelques secondes !"
+        }
+      ]
+    },
+    "p3_mauvais_geste": {
+      "num": 4,
+      "phase": "Conséquence · Mauvaise posture",
+      "titre": "Fumée rabattue et sortie derrière le foyer",
+      "tone": "warn",
+      "texte": "Les flammes continuent de grandir et la fumée vous pique les yeux. Vous contournez rapidement le foyer pour vous remettre impérativement dos à la sortie.",
+      "choix": [
+        {
+          "texte": "Se repositionner dos à la sortie, viser la BASE des flammes et balayer du plus proche vers le fond jusqu'à extinction, puis surveiller.",
+          "next": "p4",
+          "etapeProcedure": "Se placer dos à la sortie, viser la base des flammes, balayer proche→fond et surveiller la reprise.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 07 — Technique d'attaque",
+          "feedback": "Bonne correction : le foyer est maîtrisé."
+        }
+      ]
+    },
+    "p4": {
+      "num": 5,
+      "phase": "3. AGIR · Cas particulier (Classe F — Cuisine ERP)",
+      "titre": "Seconde alerte — Friteuse enflammée en cuisine du restaurant",
+      "texte": "Lors d'un autre exercice/incident en cuisine du restaurant (Type N), une friteuse remplie d'huile de cuisson s'enflamme violemment. Un commis affolé saisit une casserole d'eau et se tient près d'un extincteur à eau pulvérisée. Quelle action immédiate imposez-vous ?",
+      "choix": [
+        {
+          "texte": "STOP ! Vous empêchez absolument toute projection d'eau : vous faites couper la source de chaleur, vous étouffez la friteuse avec un couvercle métallique / une couverture anti-feu ou utilisez un extincteur spécifique Classe F.",
+          "next": "p5",
+          "etapeProcedure": "Feu d'huile / friteuse (Classe F) : interdire absolument l'eau, couper la source de chaleur et étouffer (couvercle, couverture anti-feu ou extincteur Classe F).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Fiche 15 & Chap. 07 — Feu de classe F (huiles de cuisson)",
+          "feedback": "Vous venez d'éviter un accident gravissime de projection d'huile enflammée !"
+        },
+        {
+          "texte": "Vous laissez le commis verser l'eau ou utilisez l'extincteur à eau pulvérisée pour refroidir vite l'huile afin de limiter les dégâts matériels sans attendre la confirmation de l'équipe ou du PC, tout en privilégiant la rapidité de remise en service avant le passage de l'équipe suivante.",
+          "next": "p_veto_huile",
+          "etapeProcedure": "Projection d'eau sur un feu d'huile de friteuse (Classe F).",
+          "statut": "veto",
+          "deltaJ1": -85,
+          "deltaJ2": -50,
+          "referenceLegale": "Fiche 15 — Interdiction absolue d'eau sur Classe F",
+          "feedback": "Veto sécurité mortel : explosion de vapeur et projection d'huile brûlante !"
+        }
+      ]
+    },
+    "p5": {
+      "num": 6,
+      "phase": "3. AGIR → 4. ACCUEILLIR · Savoir s'arrêter",
+      "titre": "Un feu de réserve résiste — Chaleur intense et fumée épaisse",
+      "texte": "Dans la réserve voisine, un second foyer dans des cartons résiste après un premier extincteur. La fumée noire s'épaissit rapidement au plafond, la visibilité tombe et la chaleur devient insupportable (risque imminent de flash-over). Que faites-vous ?",
+      "choix": [
+        {
+          "texte": "Vous continuez seul à avancer dans la fumée noire sans appareil respiratoire pour essayer de sauver la marchandise en estimant que les automatismes du bâtiment suffisent à sécuriser le reste de l'étage.",
+          "next": "p_veto_fumee",
+          "etapeProcedure": "Engagement seul dans une fumée noire toxique sans protection respiratoire.",
+          "statut": "veto",
+          "deltaJ1": -80,
+          "deltaJ2": -45,
+          "referenceLegale": "Chap. 02 & 09 — Toxicité des fumées (CO/HCN) & Sécurité personnelle",
+          "feedback": "Veto sécurité : la fumée tue avant les flammes ; un agent intoxiqué ne sauve plus personne."
+        },
+        {
+          "texte": "Vous appliquez la règle d'or : vous cessez l'attaque immédiatement, vous évacuez avec votre binôme en vous baissant sous la fumée, vous FERMEZ les portes coupe-feu derrière vous, confirmez l'alarme générale + l'alerte 18/112 et préparez l'accueil du COS.",
+          "next": "p6",
+          "etapeProcedure": "Si le feu résiste (fumée épaisse / chaleur) : cesser l'attaque, évacuer en se baissant, fermer les portes coupe-feu (compartimentage), confirmer alarme générale + 18/112 et accueillir le COS.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 07, 08 & 09 — Limites d'intervention, Compartimentage & Accueil COS",
+          "feedback": "Décision exemplaire ! Votre rôle est de sauver des vies et de guider les sapeurs-pompiers, pas de jouer au héros."
+        }
+      ]
+    },
+    "p6": {
+      "num": 7,
+      "phase": "Post-intervention · Maintien en état & Compte rendu",
+      "titre": "Après le départ des sapeurs-pompiers — Remise en capacité opérationnelle",
+      "texte": "Les sapeurs-pompiers (COS) ont sécurisé le site grâce à vos plans et à vos coupures d'énergie. Deux extincteurs ont été partiellement utilisés et un RIA a été déroulé en protection. Comment clôturez-vous votre intervention ?",
+      "choix": [
+        {
+          "texte": "Vous ne remettez JAMAIS les extincteurs utilisés en place, vous réenroulez proprement le RIA, rechargez radios/lampes, consignez tout en main courante/registre et faites un compte rendu oral QQOQCP à votre chef d'équipe SSIAP 2.",
+          "next": "p_fin_ok",
+          "etapeProcedure": "Maintenir la capacité opérationnelle (A2.3 C6) : isoler/signaler tout extincteur utilisé (jamais remis en place), remettre en état RIA/radios/lampes, consigner en main courante et rendre compte oralement QQOQCP (A2.4 C3).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 07 & 12 — Maintien en état (A2.3 C6) & Compte rendu QQOQCP (A2.4 C3)",
+          "feedback": "Clôture d'intervention SSIAP 1 irréprochable !"
+        },
+        {
+          "texte": "Vous raccrochez au mur l'extincteur encore à moitié plein pour éviter de commander une recharge et reprenez vos rondes sans rien écrire pour éviter d'inquiéter inutilement les occupants et reprendre le service le plus vite possible.",
+          "next": "p_veto_recond",
+          "etapeProcedure": "Remise en place d'un extincteur partiellement vidé sans signalement.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -60,
+          "referenceLegale": "Chap. 07 (Maintien en état) & Art. 223-1 CP (Mise en danger)",
+          "feedback": "Veto professionnel : un extincteur percuté remis en place est un piège dangereux qui engage votre responsabilité."
+        }
+      ]
+    },
+    "p_veto_backdraft": {
+      "num": 8,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité absolu",
+      "titre": "Risque d'explosion de fumées (Backdraft)",
+      "texte": "En ouvrant une porte fermée sans tester sa température du dos de la main, l'appel d'air brutal peut déclencher une explosion de fumées mortelle.",
+      "bilan": "Toujours tester la porte du dos de la main : si elle est chaude ou laisse passer de la fumée noire, ne l'ouvrez pas et alertez immédiatement."
+    },
+    "p_veto_elec": {
+      "num": 9,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité absolu",
+      "titre": "Électrocution — Eau projetée sous tension",
+      "texte": "L'eau pulvérisée sur une multiprise encore alimentée crée un arc électrique conducteur dangereux pour l'intervenant.",
+      "bilan": "Coupez toujours le courant d'abord, puis utilisez CO₂ ou poudre (jamais d'eau ni de RIA sous tension)."
+    },
+    "p_veto_huile": {
+      "num": 10,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité absolu",
+      "titre": "Projection d'huile enflammée (Boil-over)",
+      "texte": "L'eau versée sur de l'huile en feu se vaporise instantanément sous la couche d'huile et projette une boule de feu sur tout le personnel de cuisine.",
+      "bilan": "Sur un feu de Classe F (huile/friteuse) : JAMAIS d'eau. Couper la chaleur + couvercle/couverture anti-feu ou extincteur Classe F."
+    },
+    "p_veto_fumee": {
+      "num": 11,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité absolu",
+      "titre": "Intoxication mortelle dans la fumée",
+      "texte": "La fumée contient du monoxyde de carbone (CO) et des gaz toxiques (HCN) qui font perdre connaissance en quelques inspirations. Sans appareil respiratoire ni mission de pompier, l'engagement est proscrit.",
+      "bilan": "Savoir s'arrêter, évacuer, fermer les portes coupe-feu et guider les pompiers est la marque du vrai professionnel SSIAP."
+    },
+    "p_veto_recond": {
+      "num": 12,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto professionnel",
+      "titre": "Extincteur non fiable remis en service",
+      "texte": "Lors de l'incident suivant, un collègue saisit l'extincteur déjà percuté qui ne délivre plus aucune pression face aux flammes. Votre responsabilité (Art. 223-1 CP) est engagée.",
+      "bilan": "Tout extincteur utilisé, même partiellement, doit être immédiatement retiré, signalé pour recharge/remplacement et consigné."
+    },
+    "p_fin_ok": {
+      "num": 13,
+      "isEnd": true,
+      "endType": "success",
+      "phase": "Mission SSIAP 1 accomplie",
+      "titre": "Départs de feu maîtrisés, site sécurisé et matériel reconditionné",
+      "texte": "Le chef d'équipe SSIAP 2 et le COS saluent votre réactivité, votre respect des 4 A, votre choix sans faute des agents extincteurs et la rigueur de votre remise en état opérationnel.",
+      "bilan": "Votre Fiche de Procédure « Extinction d'un départ de feu » est générée ci-dessous et prête à imprimer."
+    }
+  }
+}

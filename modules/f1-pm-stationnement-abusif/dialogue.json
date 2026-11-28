@@ -1,0 +1,223 @@
+{
+  "titre": "Patrouille Police Municipale (APJA) — Relevé de valves et Enlèvement en fourrière",
+  "intro": "Vous êtes Agent de Police Judiciaire Adjoint (APJA — indicatif Sierra 2) en patrouille sur la commune. Vous devez d'abord réaliser le relevé de valves du Véhicule A, puis superviser l'enlèvement en fourrière du Véhicule B (J+9) malgré le retour tendu du propriétaire. Chaque décision construit votre Fiche de Procédure imprimable.",
+  "jauge1Label": "Légalité APJA / Code de la route",
+  "jauge2Label": "Sécurité & Maîtrise",
+  "startNode": "p1",
+  "criteresAutoEval": [
+    {
+      "code": "A1.4 C1 / A1.2 C3",
+      "label": "Réaliser le relevé de valves à J0 sans enlever prématurément et exécuter l'enlèvement à J+9"
+    },
+    {
+      "code": "A1.2 C2 / A4.2 C2",
+      "label": "Appliquer la règle des 2 roues, le relevé d'identité (78-6 / L3222-3) et la gestion d'un outrage (433-5 CP) avec compte rendu OPJ"
+    }
+  ],
+  "nodes": {
+    "p1": {
+      "num": 1,
+      "phase": "Mission 1 · 1ère constatation (09h15)",
+      "titre": "Véhicule A — 14 rue de la République (Peugeot 208 FG-714-KM)",
+      "texte": "Un riverain vous interpelle : « Cette Peugeot 208 grise est là depuis au moins deux semaines, enlevez-la tout de suite ! » Pourtant, votre brigade n'a encore effectué aucune constatation officielle sur ce véhicule (qui n'entrave ni un accès secours ni une entrée carrossable). Quelle procédure appliquez-vous ?",
+      "choix": [
+        {
+          "texte": "Vous faites confiance au riverain et appelez immédiatement la dépanneuse pour enlever la Peugeot 208 sur-le-champ en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "next": "p_veto_j0",
+          "etapeProcedure": "Enlèvement immédiat à J0 sans constatation préalable de 7 jours.",
+          "statut": "veto",
+          "deltaJ1": -60,
+          "deltaJ2": -10,
+          "referenceLegale": "Art. R417-12 CR — Délai légal de 7 jours constaté par agent assermenté",
+          "feedback": "Veto juridique : enlèvement illégal (vice de procédure et responsabilité civile de la commune)."
+        },
+        {
+          "texte": "Vous expliquez calmement au riverain le cadre légal : vous ouvrez une Fiche 28.4, vérifiez le FVV, notez marque/modèle/plaque/CT/assurance, relevez la position horaire des 4 valves et tracez un repère à la craie pour revenir à J+7 minimum.",
+          "next": "p2",
+          "etapeProcedure": "Mission 1 (1ère constatation) : ne pas enlever sur simple témoignage ; ouvrir la Fiche 28.4 (CT/assurance, 4 valves AVD/AVG/ARD/ARG + craie, vérif FVV) et programmer la 2ème constatation à J+7 (Art. R417-12 CR).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. R417-12 Code de la route & Force probante du constat APJA",
+          "feedback": "Rigueur exemplaire ! Seule la constatation officielle d'un agent assermenté fait courir le délai légal de 7 jours."
+        }
+      ]
+    },
+    "p2": {
+      "num": 2,
+      "phase": "Mission 2 · 2ème constatation à J+9 (09h35)",
+      "titre": "Véhicule B — 36 avenue de l'Europe (Renault Clio DM-309-PR)",
+      "texte": "Vous arrivez devant le 36 avenue de l'Europe pour la 2ème constatation (J+9) d'une Renault Clio bleue (DM-309-PR). Les 4 valves sont strictement aux mêmes heures qu'il y a 9 jours (2h / 10h / 5h / 7h) et le trait de craie pneu/sol est intact. Quelles opérations exécutez-vous avant l'arrivée de la dépanneuse ?",
+      "choix": [
+        {
+          "texte": "Vous vérifiez le FVV (non volé), cochez « Position identique » sur la fiche 28.4, dressez le PVe pour stationnement abusif, rédigez la fiche descriptive complète avec photos et obtenez la prescription de mise en fourrière.",
+          "next": "p3",
+          "etapeProcedure": "Mission 2 (2ème constatation J+9) : confirmer les 4 valves identiques + FVV, dresser PVe (Art. R417-12 CR), établir la fiche descriptive avec photos (Art. 1240 CC) et faire prescrire la mise en fourrière (Art. L325-1 CR).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. R417-12 & L325-1 Code de la route · Art. 1240 Code Civil",
+          "feedback": "Procédure pré-enlèvement irréprochable : la commune et l'agent sont juridiquement protégés."
+        },
+        {
+          "texte": "Vous appelez directement la dépanneuse sans faire de fiche descriptive ni de photos pour gagner 10 minutes pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site, en pensant que le contexte de terrain autorise une adaptation souple de la consigne habituelle.",
+          "next": "p2_sans_fiche",
+          "etapeProcedure": "Oubli de la fiche descriptive et des photos avant chargement.",
+          "statut": "warn",
+          "deltaJ1": -25,
+          "deltaJ2": -10,
+          "referenceLegale": "Art. R325-16 CR & Art. 1240 Code Civil",
+          "feedback": "Risque majeur de litige : le propriétaire pourrait accuser la fourrière d'avoir rayé l'aile AVD !"
+        }
+      ]
+    },
+    "p2_sans_fiche": {
+      "num": 3,
+      "phase": "Conséquence · Oubli fiche descriptive",
+      "titre": "Le dépanneur refuse de charger sans état descriptif",
+      "tone": "warn",
+      "texte": "Arrivé sur place, le conducteur de la fourrière vous fait remarquer la rayure de 20 cm sur l'aile avant droite et l'enjoliveur manquant : sans fiche descriptive signée ni photos, il risque un recours en responsabilité civile (Art. 1240 CC).",
+      "choix": [
+        {
+          "texte": "Établir immédiatement la fiche descriptive complète avec photos horodatées et vérifier la prescription de mise en fourrière.",
+          "next": "p3",
+          "etapeProcedure": "Établir systématiquement la fiche descriptive d'état du véhicule avec photos avant tout chargement.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. R325-16 CR & Art. 1240 CC",
+          "feedback": "Très bien, le dossier est désormais complet avant le chargement."
+        }
+      ]
+    },
+    "p3": {
+      "num": 4,
+      "phase": "Mission 2 · Sécurisation & Retour inopiné (10h02)",
+      "titre": "La dépanneuse arrive — Le propriétaire surgit !",
+      "texte": "Vous sécurisez la circulation (gyrophare, balisage) pendant que la dépanneuse se positionne devant la Clio. Aucune roue n'a encore quitté le sol lorsqu'un homme court vers vous, furieux : « Touchez pas à ma caisse ! Je suis là, rendez-la-moi ! » Quelle est la règle légale exacte ?",
+      "choix": [
+        {
+          "texte": "Vous ordonnez au dépanneur de lever vite la voiture malgré la présence du propriétaire pour « lui donner une leçon ».",
+          "next": "p_veto_2roues",
+          "etapeProcedure": "Refus illégal de restitution avant le soulèvement de deux roues.",
+          "statut": "veto",
+          "deltaJ1": -55,
+          "deltaJ2": -30,
+          "referenceLegale": "Art. R325-16 Code de la route",
+          "feedback": "Veto juridique : tant que deux roues n'ont pas quitté le sol, le propriétaire a le droit légal de récupérer son véhicule contre frais de déplacement."
+        },
+        {
+          "texte": "Vous restez calme et appliquez la règle des 2 roues : puisque deux roues n'ont pas encore quitté le sol, il peut récupérer son véhicule à condition de régler les frais de déplacement de la fourrière et de déplacer immédiatement sa voiture.",
+          "next": "p4",
+          "etapeProcedure": "Sécuriser la zone de chargement et appliquer la règle des 2 roues (Art. R325-16 CR) avec la méthode DESC : restitution possible avant soulèvement de 2 roues contre règlement des frais de déplacement (PV maintenu).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. R325-16 Code de la route & Méthode DESC (Chap. 03)",
+          "feedback": "Application exacte de la loi et sang-froid professionnel !"
+        }
+      ]
+    },
+    "p4": {
+      "num": 5,
+      "phase": "Incident · Relevé d'identité & Outrage (10h05)",
+      "titre": "Refus de payer, refus d'identité et insultes graves !",
+      "texte": "Malgré votre calme, l'homme refuse de payer les frais de déplacement (la dépanneuse reprend donc le chargement effectif), refuse de présenter sa pièce d'identité pour le relevé d'identité sur contravention (Art. 78-6 / L3222-3 CPP 2029) et vous insulte violemment devant les passants (« Bande de pourris, je vais te crever ! »). Quelle conduite adoptez-vous en tant qu'APJA ?",
+      "choix": [
+        {
+          "texte": "Vous effectuez une sommation calme de cesser les insultes ; face à la persistance de l'outrage à agent dépositaire de l'autorité publique, vous avisez immédiatement l'OPJ par radio, procédez si nécessaire à l'appréhension avec contrainte proportionnée et n'utilisez les menottes que s'il est dangereux ou tente de fuir.",
+          "next": "p5",
+          "etapeProcedure": "Face au refus d'identité (Art. 78-6 / L3222-3 CPP 2029) et à l'outrage (Art. 433-5 CP) : sommation, alerte radio OPJ (Art. 21-2 / L2224-2 CPP 2029), appréhension proportionnée (Art. 73 / L1511-1 CPP 2029) et entrave uniquement si danger/fuite hors regards (Art. 803 / L1121-3 & L1111-2 CPP 2029).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. 433-5 CP · Art. 53/L3312-1, 73/L1511-1, 803/L1121-3 & L1111-2, 21-2/L2224-2 CPP (2029)",
+          "feedback": "Maîtrise complète du cadre juridique APJA !"
+        },
+        {
+          "texte": "Vous le menottez systématiquement sans prévenir l'OPJ et vous le placez vous-même en garde à vue au poste de Police Municipale afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site, en pensant que le contexte de terrain autorise une adaptation souple de la consigne habituelle.",
+          "next": "p_veto_gav",
+          "etapeProcedure": "Menottage systématique et placement en garde à vue par un APJA.",
+          "statut": "veto",
+          "deltaJ1": -65,
+          "deltaJ2": -30,
+          "referenceLegale": "Art. 62-2 / L3523-1 CPP (2029 — GAV réservée OPJ) & Art. 803 / L1121-3 CPP",
+          "feedback": "Veto juridique : la Garde à Vue relève exclusivement de l'OPJ (Police Nationale / Gendarmerie), jamais de la Police Municipale."
+        }
+      ]
+    },
+    "p5": {
+      "num": 6,
+      "phase": "Clôture · Enlèvement effectif & Remise OPJ (10h15)",
+      "titre": "Fin d'intervention — Remise à l'OPJ et clôture de la Fiche 28.4",
+      "texte": "La Clio DM-309-PR a été chargée et enlevée par la fourrière à 10h12. L'équipage de Police Nationale arrive pour prendre en charge l'auteur de l'outrage. Comment clôturez-vous administrativement et judiciairement vos deux dossiers ?",
+      "choix": [
+        {
+          "texte": "Vous laissez la fiche 28.4 non signée sans l'heure d'enlèvement et ne faites aucun rapport à l'OPJ en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "next": "p_veto_trace",
+          "etapeProcedure": "Absence de traçabilité et défaut de compte rendu à l'OPJ.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -10,
+          "referenceLegale": "Art. 21-2 / L2224-2 CPP (2029) & Force probante des écrits",
+          "feedback": "Veto procédural : un écrit non signé et un défaut de compte rendu invalident la procédure."
+        },
+        {
+          "texte": "Vous remettez l'auteur supposé à l'OPJ avec un rapport précis, vous renseignez sur la Fiche 28.4 votre identité d'agent verbalisateur, l'heure de demande (09h40) et l'heure d'enlèvement effectif (10h12), et vous transmettez votre rapport / PVe de mise en fourrière à l'OPJ.",
+          "next": "p_fin_ok",
+          "etapeProcedure": "Clôturer la Fiche 28.4 (agent verbalisateur, heure demande 09h40, heure enlèvement 10h12), remettre l'auteur à l'OPJ et transmettre le compte rendu complet (Art. 21-2 / L2224-2 CPP 2029).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. 21-2 / L2224-2 CPP (2029) & Traçabilité Fiche 28.4",
+          "feedback": "Clôture de patrouille irréprochable !"
+        }
+      ]
+    },
+    "p_veto_j0": {
+      "num": 7,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique (Code de la route)",
+      "titre": "Mise en fourrière illégale à J+0",
+      "texte": "Le propriétaire prouve qu'il s'était garé la veille. L'enlèvement pour stationnement abusif sans 1ère constatation datée de plus de 7 jours est annulé par le tribunal et la commune doit rembourser les frais.",
+      "bilan": "Pour un stationnement abusif (Art. R417-12 CR), la 1ère constatation (relevé de valves + craie) doit toujours précéder la 2ème d'au moins 7 jours."
+    },
+    "p_veto_2roues": {
+      "num": 8,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique",
+      "titre": "Violation de la règle des deux roues",
+      "texte": "Forcer le chargement alors que le propriétaire est présent avant que deux roues n'aient quitté le sol est illégal (Art. R325-16 CR) et déclenche une altercation évitable.",
+      "bilan": "Tant que deux roues n'ont pas quitté le sol, le véhicule doit être restitué contre règlement des frais de déplacement (PV maintenu)."
+    },
+    "p_veto_gav": {
+      "num": 9,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique (CPP 2029)",
+      "titre": "Dépassement de compétence APJA",
+      "texte": "L'APJA (Police Municipale) n'a pas le pouvoir de placer en garde à vue (Art. 62-2 / L3523-1 CPP 2029 réservé OPJ) ni de menotter systématiquement hors danger/fuite (Art. 803 / L1121-3 CPP 2029).",
+      "bilan": "L'APJA seconde l'OPJ, rend compte immédiatement et lui remet l'auteur supposé appréhendé."
+    },
+    "p_veto_trace": {
+      "num": 10,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto procédural",
+      "titre": "Vice de forme — Défaut de signature et de compte rendu OPJ",
+      "texte": "Faute de fiche 28.4 complète/signée et de compte rendu transmis à l'OPJ (Art. 21-2 / L2224-2 CPP 2029), la mise en fourrière et la procédure d'outrage sont entachées de nullité.",
+      "bilan": "Un agent assermenté documente et signe systématiquement chaque heure clé et rend compte sans délai à l'OPJ."
+    },
+    "p_fin_ok": {
+      "num": 11,
+      "isEnd": true,
+      "endType": "success",
+      "phase": "Mission accomplie",
+      "titre": "Double mission Police Municipale (APJA) validée avec rigueur",
+      "texte": "Le suivi à J+7 de la Peugeot 208 (FG-714-KM) est proprement enregistré sur la fiche 28.4, la Renault Clio ventouse (DM-309-PR) a été enlevée en fourrière sans litige possible, et l'auteur de l'outrage a été remis à l'OPJ conformément au CPP 2029.",
+      "bilan": "Votre Fiche de Procédure (incluant votre relevé de valves et votre fiche d'état fourrière) est générée ci-dessous et prête à imprimer."
+    }
+  }
+}

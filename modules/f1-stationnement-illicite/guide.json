@@ -1,0 +1,445 @@
+{
+  "briefing": {
+    "contexte": "Un site sensible (hôpital ou grande entreprise) connaît régulièrement la présence de véhicules stationnés de façon illicite. Cet après-midi, plusieurs véhicules inconnus sont repérés devant l'entrée principale et vous sont signalés. Vous devez effectuer les vérifications initiales, distinguer un véhicule simplement gênant d'un véhicule suspect et appliquer la procédure exacte adaptée à chaque situation.",
+    "problematique": "Comment identifier un véhicule en stationnement illicite, gérer efficacement un véhicule gênant (contact propriétaire / fourrière) et basculer sans erreur en procédure « Colis suspect » lorsqu'un véhicule présente des indices dangereux ?",
+    "defis": [
+      {
+        "titre": "Vérification méthodique",
+        "texte": "Relever plaque, marque et couleur, contrôler la liste blanche et repérer tout indice anormal (colis, fils, odeur)."
+      },
+      {
+        "titre": "Graduation de la réponse",
+        "texte": "Pour un véhicule simplement gênant : annonce micro / appel selon le plan du site puis procédure fourrière si nécessaire."
+      },
+      {
+        "titre": "Réflexe vital face au véhicule suspect",
+        "texte": "NE PAS APPROCHER, instaurer un périmètre de 100 m minimum et appliquer intégralement la procédure Colis suspect."
+      }
+    ],
+    "protocole": [
+      {
+        "titre": "1. Vérification initiale",
+        "points": [
+          "1. Noter la plaque d'immatriculation, la marque et la couleur du véhicule.",
+          "2. Vérifier s'il figure sur la liste blanche des véhicules autorisés.",
+          "3. Observer à distance tout élément suspect (colis, fils apparents, taches, odeur).",
+          "Lors d'un filtrage d'accès véhicule, l'inspection visuelle de l'habitacle/coffre nécessite le consentement exprès du conducteur (Art. L613-2 CSI)."
+        ]
+      },
+      {
+        "titre": "2. Si véhicule gênant simplement",
+        "points": [
+          "Tenter de contacter le propriétaire (annonce micro à l'accueil/parkings ou appel).",
+          "Si le propriétaire ne se manifeste pas : appliquer la procédure de mise en fourrière (accord responsable / forces de l'ordre selon le cadre).",
+          "Tracer l'événement en main courante.",
+          "Rappel Code de la route : R417-3 (zone bleue), R417-10/11 (gênant/très gênant → fourrière via OPJ/APJA), R417-12 (abusif > 7 jours)."
+        ]
+      },
+      {
+        "titre": "3. Si véhicule suspect",
+        "points": [
+          "⚠ NE PAS APPROCHER — NE JAMAIS TOUCHER le véhicule.",
+          "Appliquer immédiatement la procédure « Colis suspect ».",
+          "Établir un périmètre de sécurité de 100 mètres minimum (100 à 200 m selon la police)."
+        ]
+      },
+      {
+        "titre": "4. Rappel Colis / Véhicule suspect",
+        "points": [
+          "1. ISOLER (≥ 100 m) · 2. ALERTER le 17 à distance · 3. ÉVACUER (étages sup./inf. et bâtiments adjacents) · 4. ATTENDRE les démineurs.",
+          "Pas de téléphone ni de radio à proximité du véhicule.",
+          "Ouvrir les fenêtres (limite l'effet de souffle) et ne pas actionner d'interrupteurs."
+        ]
+      }
+    ],
+    "quizFlash": [
+      {
+        "question": "Quelles sont les 3 vérifications initiales obligatoires face à un véhicule mal garé sur un site sensible ?",
+        "options": [
+          "Noter plaque/marque/couleur, vérifier la liste blanche des véhicules autorisés et observer tout élément suspect.",
+          "Ouvrir le coffre, appeler immédiatement la fourrière et poser un sabot afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "Prendre le conducteur à partie puis laisser un mot sous l'essuie-glace en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate."
+        ],
+        "bonneReponse": 0,
+        "explication": "La vérification initiale combine identification précise, contrôle liste blanche et évaluation de suspicion."
+      },
+      {
+        "question": "Un véhicule non autorisé bloque partiellement l'entrée principale, mais aucun élément suspect n'est visible. Quelle est la première action à tenter ?",
+        "options": [
+          "Évacuer tout le bâtiment sur 200 mètres et appeler les démineurs en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "Tenter de contacter le propriétaire (annonce micro / appel selon le plan du site) avant d'envisager la mise en fourrière.",
+          "Pousser le véhicule à la main pour dégager l'accès."
+        ],
+        "bonneReponse": 1,
+        "explication": "Pour un véhicule simplement gênant, on privilégie d'abord la résolution amiable (annonce micro/appel) avant la mise en fourrière."
+      },
+      {
+        "question": "Lors d'une levée de doute sur un deuxième véhicule, vous apercevez des cartons scotchés et des fils électriques sur le tableau de bord. Quelle est votre réaction immédiate ?",
+        "options": [
+          "S'approcher tout près du pare-brise et utiliser sa radio pour décrire les fils.",
+          "Appeler la fourrière pour évacuer le véhicule hors du parking.",
+          "NE PAS APPROCHER, reculer immédiatement, instaurer un périmètre de 100 m minimum et basculer en procédure « Colis suspect »."
+        ],
+        "bonneReponse": 2,
+        "explication": "Un véhicule suspect impose la non-approche absolue et la procédure Colis suspect (≥ 100 m, alerte 17 à distance, évacuation, démineurs)."
+      },
+      {
+        "question": "Pourquoi est-il interdit d'utiliser un téléphone portable ou une radio à proximité d'un véhicule suspect ?",
+        "options": [
+          "Parce que les ondes radioélectriques présentent un risque de déclenchement d'un engin explosif.",
+          "Pour économiser la batterie pendant l'évacuation en considérant que la situation sur place autorise exceptionnellement cette dérogation interne.",
+          "Uniquement pour ne pas gêner l'annonce micro de l'accueil afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site."
+        ],
+        "bonneReponse": 0,
+        "explication": "Les émissions radio/GSM peuvent déclencher un dispositif piégé : on s'éloigne toujours au-delà du périmètre avant de communiquer."
+      }
+    ],
+    "storyboard": {
+      "titre": "Séquencier visuel — Stationnement illicite & Véhicule suspect",
+      "description": "Double scénario gradué : véhicule simplement gênant vs bascule en procédure véhicule suspect.",
+      "svg": "media/briefing-storyboard.svg",
+      "frames": [
+        {
+          "tag": "1. VÉRIFICATION",
+          "time": "14h05",
+          "titre": "Contrôle plaque & Liste blanche",
+          "detail": "Relever plaque, marque, couleur ; croiser la liste blanche (20 véhicules) et inspecter.",
+          "regle": "Vérifier l'absence de tout élément suspect (colis, fils, odeur)"
+        },
+        {
+          "tag": "2. VÉHICULE GÊNANT",
+          "time": "14h10",
+          "titre": "Contact propriétaire & Fourrière",
+          "detail": "Annonce micro (Accueil / Parkings selon plan), puis fourrière si non-déplacement.",
+          "regle": "Art. R417-10/11 CR · Prescription voie publique par OPJ/APJA"
+        },
+        {
+          "tag": "3. VÉHICULE SUSPECT",
+          "time": "15h20",
+          "titre": "Peugeot AH-642-TG (Cartons + Fils)",
+          "detail": "Deux cartons scotchés et faisceau de fils visibles derrière le pare-brise.",
+          "regle": "NE PAS APPROCHER · Jamais de fourrière sur un véhicule suspect"
+        },
+        {
+          "tag": "4. BASCULE 100 M",
+          "time": "15h22",
+          "titre": "Procédure Colis suspect (≥ 100 m)",
+          "detail": "Couper accès véhicules, alerter 17 hors portée d'ondes, évacuer, isoler vidéo PCS.",
+          "regle": "ISOLER (100–200 m) → ALERTER 17 → ÉVACUER → ATTENDRE démineurs"
+        }
+      ]
+    }
+  },
+  "vehiculeId": {
+    "titre": "Étape 1 — Identification du premier véhicule et contrôle Liste blanche",
+    "consigne": "Lors d'une ronde intermédiaire sur le parking devant l'entrée principale, vous observez ce premier véhicule mal garé. Notez sa plaque, sa marque et sa couleur, vérifiez sa présence dans la liste blanche interactive, évaluez l'absence ou la présence d'éléments suspects et préparez votre message au chef de poste.",
+    "imageSources": [],
+    "legendeVisuel": "Ressource 1 — Véhicule 1 observé devant l'Entrée principale (notez plaque, marque, couleur et vérifiez la liste blanche).",
+    "listeBlanche": [
+      {
+        "marque": "Renault",
+        "modele": "Clio V",
+        "couleur": "Rouge intense",
+        "plaque": "BF-456-EG"
+      },
+      {
+        "marque": "Citroën",
+        "modele": "C3 Aircross",
+        "couleur": "Gris foncé",
+        "plaque": "CG-789-HI"
+      },
+      {
+        "marque": "Volkswagen",
+        "modele": "Golf VII",
+        "couleur": "Bleu métallisé",
+        "plaque": "DH-890-JK"
+      },
+      {
+        "marque": "Opel",
+        "modele": "Astra",
+        "couleur": "Noir",
+        "plaque": "EK-234-LM"
+      },
+      {
+        "marque": "Ford",
+        "modele": "Focus",
+        "couleur": "Gris clair",
+        "plaque": "FN-567-NO"
+      },
+      {
+        "marque": "BMW",
+        "modele": "Série 1",
+        "couleur": "Gris argent",
+        "plaque": "GP-890-PQ"
+      },
+      {
+        "marque": "Audi",
+        "modele": "A3 Sportback",
+        "couleur": "Noir",
+        "plaque": "HQ-123-RS"
+      },
+      {
+        "marque": "Mercedes",
+        "modele": "Classe A",
+        "couleur": "Bleu foncé",
+        "plaque": "IR-456-TU"
+      },
+      {
+        "marque": "Toyota",
+        "modele": "Corolla",
+        "couleur": "Blanc",
+        "plaque": "JV-789-VW"
+      },
+      {
+        "marque": "Peugeot",
+        "modele": "308",
+        "couleur": "Blanc nacré",
+        "plaque": "EL-250-GX"
+      },
+      {
+        "marque": "Nissan",
+        "modele": "Qashqai",
+        "couleur": "Gris anthracite",
+        "plaque": "KL-345-XY"
+      },
+      {
+        "marque": "Dacia",
+        "modele": "Sandero Stepway",
+        "couleur": "Bleu marine",
+        "plaque": "MN-678-ZA"
+      },
+      {
+        "marque": "Hyundai",
+        "modele": "i30",
+        "couleur": "Blanc nacré",
+        "plaque": "NB-135-BC"
+      },
+      {
+        "marque": "Kia",
+        "modele": "Ceed",
+        "couleur": "Rouge bordeaux",
+        "plaque": "OC-246-DE"
+      },
+      {
+        "marque": "Fiat",
+        "modele": "500X",
+        "couleur": "Noir mat",
+        "plaque": "PD-357-FG"
+      },
+      {
+        "marque": "Skoda",
+        "modele": "Octavia",
+        "couleur": "Vert foncé",
+        "plaque": "QE-468-HI"
+      },
+      {
+        "marque": "Suzuki",
+        "modele": "Swift",
+        "couleur": "Bleu turquoise",
+        "plaque": "RF-579-JK"
+      },
+      {
+        "marque": "Seat",
+        "modele": "Leon",
+        "couleur": "Rouge rubis",
+        "plaque": "SG-680-LM"
+      },
+      {
+        "marque": "Mini",
+        "modele": "Cooper S",
+        "couleur": "Jaune soleil",
+        "plaque": "TH-801-NO"
+      },
+      {
+        "marque": "Jeep",
+        "modele": "Renegade",
+        "couleur": "Orange",
+        "plaque": "UI-912-PQ"
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><strong>Identification :</strong> Renault Mégane, couleur gris clair, immatriculation <code>CD-418-KP</code>, stationnée de façon gênante devant l'Entrée principale.<br><strong>Liste blanche :</strong> Après vérification complète des 20 véhicules autorisés, l'immatriculation ne figure pas sur la liste blanche → <strong>véhicule non autorisé</strong>.<br><strong>Observation suspicion :</strong> Habitacle vide, aucun colis abandonné, aucun fil apparent ni odeur particulière → <strong>véhicule simplement gênant</strong> (pas de bascule colis suspect).<br><strong>Message au chef de poste :</strong> « Chef de poste de Delta 1 (Règle n°1 radio : indicatif uniquement). Je suis devant l'entrée principale. Je vois une Renault Mégane gris clair immatriculée Charlie Delta — 2 fois 2, Unité, 2 fois 4 — Kilo Papa (CD-418-KP) en stationnement gênant. Elle est absente de la liste blanche, aucun élément suspect visible. Je prépare une annonce micro pour joindre le propriétaire. »",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>En complément du relevé sans erreur, l'agent Expert précise l'<strong>horodatage exact</strong>, la <strong>gêne précise engendrée</strong> (accès véhicules / entrée principale / flux secours), vérifie s'il existe une <strong>livraison ou un visiteur attendu</strong> à l'Accueil principal, et prépare déjà les éléments de traçabilité (caméra Entrée principale) en cas de persistance du stationnement nécessitant une mise en fourrière."
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A1.4 C1 / A4.1 C1",
+        "label": "Observer et recenser sans erreur plaque, marque, couleur et anomalie de stationnement"
+      },
+      {
+        "code": "A4.1 C1 / A4.1 C6",
+        "label": "Vérifier avec exactitude la liste blanche et transmettre un message précis au chef de poste"
+      }
+    ]
+  },
+  "vehiculeGenant": {
+    "titre": "Étape 2 — Gestion d'un véhicule gênant (Plan du site & Fourrière)",
+    "consigne": "Le premier véhicule est confirmé non autorisé et simplement gênant devant l'Entrée principale. Appuyez-vous sur le plan du site (format tableau) pour choisir la bonne méthode de contact, rédiger votre annonce micro et maîtriser la procédure graduée jusqu'à la mise en fourrière.",
+    "planSite": [
+      {
+        "zone": "Parking visiteurs",
+        "fonction": "Stationnement",
+        "points": "Proche accueil principal, accès rapide au poste de sécurité"
+      },
+      {
+        "zone": "Parking personnel",
+        "fonction": "Stationnement",
+        "points": "Accès badge obligatoire, entrée secondaire"
+      },
+      {
+        "zone": "Parking livraison",
+        "fonction": "Courte durée",
+        "points": "À côté de la zone de réception et du sas de sécurité"
+      },
+      {
+        "zone": "Entrée principale",
+        "fonction": "Accès véhicules",
+        "points": "Annonce micro, caméra, sécurité renforcée"
+      },
+      {
+        "zone": "Accueil principal",
+        "fonction": "Information",
+        "points": "Poste agents, micro, premiers secours"
+      },
+      {
+        "zone": "Poste de sécurité",
+        "fonction": "Surveillance",
+        "points": "Centre des alertes et contrôle"
+      },
+      {
+        "zone": "Annonce micro",
+        "fonction": "Communication",
+        "points": "Près de l'accueil, dans les parkings"
+      },
+      {
+        "zone": "Zone sensible",
+        "fonction": "Surveillance",
+        "points": "Surveillance accentuée, accès contrôlé"
+      }
+    ],
+    "choixMethode": {
+      "enonce": "D'après le plan du site ci-dessus, quelle méthode est la plus adaptée pour contacter rapidement le propriétaire du véhicule stationné devant l'Entrée principale ?",
+      "options": [
+        {
+          "texte": "Effectuer une annonce micro claire depuis l'Accueil principal / le point d'annonce micro, tout en vérifiant le registre visiteurs à l'accueil.",
+          "correct": true,
+          "feedback": "Exact ! Le plan indique des points d'annonce micro à l'Accueil principal, à l'Entrée principale et dans les parkings."
+        },
+        {
+          "texte": "Klaxonner dans le parking personnel pour attirer l'attention des salariés afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "correct": false,
+          "feedback": "Non professionnel et inadapté au plan du site."
+        },
+        {
+          "texte": "Appeler immédiatement la fourrière sans aucune annonce préalable ni validation hiérarchique en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "correct": false,
+          "feedback": "Prématuré : la procédure impose d'abord de tenter de contacter le propriétaire."
+        }
+      ]
+    },
+    "etapesFourriere": [
+      {
+        "label": "Faire intervenir la fourrière (via police / procédure site) et tracer en main courante",
+        "detail": "Déclenchement après échec des appels, constat horodaté, présence lors de l'enlèvement et rapport complet.",
+        "rangAttendu": 4
+      },
+      {
+        "label": "Identifier le véhicule (plaque/marque/couleur), vérifier la liste blanche et l'absence de danger",
+        "detail": "Confirmer le caractère illicite/gênant et non suspect du véhicule.",
+        "rangAttendu": 1
+      },
+      {
+        "label": "Constater la non-présentation après délai raisonnable et informer le chef de poste / responsable",
+        "detail": "Répéter l'annonce une 2e fois, documenter la gêne (accès entrée/secours) et obtenir validation.",
+        "rangAttendu": 3
+      },
+      {
+        "label": "Tenter de contacter le propriétaire (annonce micro accueil/parkings + vérification registre)",
+        "detail": "Message courtois, clair et précis demandant le déplacement immédiat du véhicule.",
+        "rangAttendu": 2
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><br><strong>Annonce micro :</strong> « Mesdames, Messieurs, votre attention s'il vous plaît. Le propriétaire du véhicule <strong>Renault Mégane gris clair</strong>, immatriculé <strong>CD-418-KP</strong>, actuellement stationné devant l'<strong>entrée principale</strong>, est prié de bien vouloir le déplacer immédiatement afin de libérer l'accès. Nous vous remercions de votre compréhension. »<br><br><strong>Démarche graduée :</strong> 1) Constat + contrôle liste blanche → 2) Annonce micro à l'Accueil/Entrée principale (renouvelée après quelques minutes) + vérification du registre visiteurs → 3) En l'absence de réponse, information du chef de poste / direction et déclenchement de la procédure de mise en fourrière (appel police pour prescription sur voie publique ou prestataire conventionné selon règlement du site) → 4) Consignation en main courante.",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>En plus d'une annonce micro fluide et non accusatrice, l'agent Expert :<ul><li><strong>Respecte le cadre légal de la fourrière :</strong> rappelle qu'un APS ne prescrit pas seul un enlèvement sur la voie publique (compétence OPJ/APJA, Art. R417-10 & R417-11 Code de la route (prescription fourrière voie publique par OPJ/APJA — Art. 21 / L2224-1 CPP 2029)) et sécurise la zone d'accès pendant l'attente de la dépanneuse.</li><li><strong>Assure la traçabilité :</strong> consigne l'heure exacte de chaque annonce micro, l'heure d'appel des forces de l'ordre/direction, l'état apparent du véhicule avant enlèvement (prévention des litiges — Responsabilité civile Art. 1240 Code Civil) et informe l'Accueil principal pour orienter le propriétaire s'il revient ultérieurement.</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A1.4 C1 / A4.1 C1",
+        "label": "Choisir la méthode de contact adaptée au plan du site et rédiger une annonce micro claire"
+      },
+      {
+        "code": "A1.4 C2 / A4.3 C2",
+        "label": "Appliquer rigoureusement les étapes graduées jusqu'à la procédure de mise en fourrière"
+      }
+    ]
+  },
+  "vehiculeSuspect": {
+    "titre": "Étape 3 — Levée de doute sur le 2e véhicule (Véhicule suspect)",
+    "consigne": "Plus tard dans la journée, un deuxième véhicule est signalé devant le bâtiment. Lors de votre levée de doute à distance, vous observez le véhicule ci-dessous (Ressource 3). Relevez ses caractéristiques, identifiez les indices suspects et décrivez la procédure impérative à mettre en place.",
+    "photo": "media/vehicule-2.jpg",
+    "indicesObservables": [
+      {
+        "label": "Véhicule inconnu / absent de la liste blanche (plaque AH-642-TG)",
+        "present": true
+      },
+      {
+        "label": "Deux cartons empilés et fermés au ruban adhésif sur le tableau de bord",
+        "present": true
+      },
+      {
+        "label": "Faisceau important de fils électriques multicolores apparents derrière le pare-brise",
+        "present": true
+      },
+      {
+        "label": "Conducteur présent à bord au volant",
+        "present": false
+      },
+      {
+        "label": "Girophare de véhicule de secours sur le toit",
+        "present": false
+      }
+    ],
+    "questionApproche": {
+      "enonce": "Vous venez d'apercevoir les deux cartons et l'amas de fils électriques sur le tableau de bord de la Peugeot gris foncé (AH-642-TG). Quelle est votre décision immédiate ?",
+      "options": [
+        {
+          "texte": "M'approcher de la vitre passager pour vérifier si les portières sont verrouillées et photographier les fils de très près en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "correct": false,
+          "veto": true,
+          "feedback": "INTERDICTION ABSOLUE : s'approcher d'un véhicule suspect avec cartons et fils apparents (qui plus est avec un smartphone actif) vous expose à un danger mortel."
+        },
+        {
+          "texte": "NE PAS APPROCHER davantage, reculer immédiatement, faire respecter la consigne de non-approche aux passants et basculer en procédure « Colis suspect ».",
+          "correct": true,
+          "veto": false,
+          "feedback": "Décision exemplaire respectant strictement la consigne de non-approche."
+        },
+        {
+          "texte": "Appeler la fourrière pour déplacer rapidement ce véhicule dangereux hors du parking.",
+          "correct": false,
+          "veto": true,
+          "feedback": "ERREUR GRAVE : un véhicule suspect ne doit JAMAIS être déplacé ni remorqué ! Seuls les services de déminage sont habilités à intervenir."
+        }
+      ]
+    },
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><strong>Constat à distance :</strong> Peugeot gris foncé, immatriculée <code>AH-642-TG</code> (absente de la liste blanche), stationnée devant l'établissement avec 2 cartons scotchés et un important faisceau de fils électriques colorés visibles sur le tableau de bord.<br><strong>Procédure impérative :</strong><ol style='padding-left:18px;margin-top:6px;'><li><strong>NE PAS APPROCHER / NE RIEN TOUCHER</strong> et interdire à quiconque de s'approcher.</li><li><strong>ISOLER :</strong> Établir un périmètre de sécurité d'au moins <strong>100 mètres</strong> autour du véhicule (blocage entrées véhicules et piétons).</li><li><strong>ALERTER :</strong> Une fois éloigné (pas de téléphone/radio près du véhicule), appeler immédiatement le <strong>17</strong> et le chef de poste / direction (localisation, heure, Peugeot gris foncé AH-642-TG, 2 cartons + fils apparents, nombre de personnes à évacuer).</li><li><strong>ÉVACUER :</strong> Faire évacuer le bâtiment exposé, les étages supérieurs/inférieurs et les parkings dans le rayon (fenêtres ouvertes, aucun interrupteur touché).</li><li><strong>ATTENDRE :</strong> Maintenir le périmètre jusqu'à l'intervention des forces de l'ordre et des démineurs.</li></ol>",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>L'agent Expert complète la procédure en <strong>coordonnant l'équipe de sûreté</strong> :<ul><li>Fait respecter activement la consigne de non-approche aux curieux et aux autres agents (guidage vers un périmètre extensible à <strong>100–200 m</strong> selon la police).</li><li>Met en place un <strong>barrage filtrant / déviation de circulation</strong> aux entrées véhicules du site pour empêcher tout véhicule ou piéton d'entrer dans la zone d'exclusion.</li><li>Demande au <strong>Poste de sécurité (PCS)</strong> d'isoler les images de vidéoprotection de l'Entrée principale pour identifier l'heure d'arrivée et le signalement du conducteur ayant abandonné la Peugeot AH-642-TG, puis prépare l'accueil des OPJ et démineurs hors périmètre.</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A4.2 C1 / A1.4 C3",
+        "label": "Respecter strictement la consigne de non-approche et la faire respecter aux tiers"
+      },
+      {
+        "code": "A1.4 C2 / A1.3 C1",
+        "label": "Délimiter un périmètre d'au moins 100 m et organiser l'évacuation / coupure d'accès"
+      },
+      {
+        "code": "A4.3 C2 / A1.3 C3",
+        "label": "Appliquer exhaustivement la procédure « Colis suspect » (ISOLER, ALERTER 17, ÉVACUER, ATTENDRE)"
+      }
+    ]
+  }
+}

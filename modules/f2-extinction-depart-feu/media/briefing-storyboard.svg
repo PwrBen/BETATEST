@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Séquencier visuel — Extinction d&#x27;un départ de feu (SSIAP 1)">
+  <rect width="900" height="540" fill="#f7f5f0"/>
+  <rect x="0" y="0" width="900" height="58" fill="#1a1a1a"/>
+  <rect x="0" y="55" width="900" height="3" fill="#8a3020"/>
+  <text x="24" y="29" font-family="Barlow Condensed,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#ffffff">Séquencier visuel — Extinction d&#x27;un départ de feu (SSIAP 1)</text>
+  <text x="24" y="47" font-family="Barlow,Arial,sans-serif" font-size="12" fill="#cbd5e1">Les 4 A → 5 conditions d&#x27;attaque → Extincteur / RIA → Maintien en capacité opérationnelle</text>
+  <text x="876" y="34" text-anchor="end" font-family="Barlow Condensed,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#94a3b8">ARAGO SÉCURITÉ · SVG</text>
+  
+  <g>
+    <rect x="22" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="76" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="22" y="102" width="418" height="10" fill="#8a3020"/>
+    <text x="36" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">1. ANALYSER</text>
+    <text x="426" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">14h15</text>
+    
+    <rect x="36" y="130" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,181)">
+          <polygon points="0,-25 28,22 -28,22" fill="#8a3020" opacity="0.18" stroke="#8a3020" stroke-width="3"/>
+          <line x1="0" y1="-10" x2="0" y2="7" stroke="#8a3020" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="0" cy="15" r="2.8" fill="#8a3020"/>
+        </g>
+    <text x="140" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Levée de doute &amp; Porte chaude</text>
+    <text x="140" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Informer le PC, tester la porte du dos</text><text x="140" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">de la main : si chaude/fumée noire → ne</text><text x="140" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">pas…</text>
+    <rect x="36" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ Prévention explosion de fumées (Backdraft — Chap. 02)</text>
+  </g>
+  <g>
+    <rect x="460" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="76" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="460" y="102" width="418" height="10" fill="#8a3020"/>
+    <text x="474" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">2. CHOIX AGENT</text>
+    <text x="864" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">14h16</text>
+    
+    <rect x="474" y="130" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,181)">
+          <path d="M0,-26 C14,-10 22,0 16,14 C12,22 4,24 0,24 C-12,24 -20,14 -16,0 C-13,-8 -6,-14 0,-26 Z" fill="#8a3020" opacity="0.22" stroke="#8a3020" stroke-width="3"/>
+          <path d="M0,-6 C6,2 8,10 4,16 C2,19 -2,19 -4,16 C-8,10 -6,2 0,-6 Z" fill="#8a3020"/>
+        </g>
+    <text x="578" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Classes A, B, C, D, F, L &amp; Élec.</text>
+    <text x="578" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Couper courant + CO₂ sur feu électrique</text><text x="578" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">; couvercle/Classe F sur huile (JAMAIS</text><text x="578" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">d&#x27;eau).</text>
+    <rect x="474" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ 5 conditions réunies : éclosion, alerte, bon agent, repli, binôme</text>
+  </g>
+  <g>
+    <rect x="22" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="306" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="22" y="332" width="418" height="10" fill="#8a3020"/>
+    <text x="36" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">3. ATTAQUE / REPLI</text>
+    <text x="426" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">14h17</text>
+    
+    <rect x="36" y="360" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,411)">
+          <rect x="-12" y="-8" width="24" height="32" rx="6" fill="#8a3020" opacity="0.22" stroke="#8a3020" stroke-width="2.5"/>
+          <rect x="-5" y="-16" width="10" height="8" fill="#8a3020"/>
+          <path d="M5,-14 L22,-20 L26,-12 L10,-10" fill="#8a3020"/>
+          <line x1="-12" y1="6" x2="12" y2="6" stroke="#8a3020" stroke-width="2"/>
+        </g>
+    <text x="140" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Base des flammes ou Repli</text>
+    <text x="140" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Dos au vent et à la sortie, goupille +</text><text x="140" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">test, balayer. Si le feu résiste :</text><text x="140" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">évacuer…</text>
+    <rect x="36" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ Une vie vaut plus qu&#x27;un bien · Accueillir et guider le COS</text>
+  </g>
+  <g>
+    <rect x="460" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="306" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="460" y="332" width="418" height="10" fill="#8a3020"/>
+    <text x="474" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">4. MAINTIEN ÉTAT</text>
+    <text x="864" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">14h30</text>
+    
+    <rect x="474" y="360" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,411)">
+          <rect x="-18" y="-23" width="36" height="46" rx="2" fill="#8a3020" opacity="0.14" stroke="#8a3020" stroke-width="2.5"/>
+          <line x1="-11" y1="-12" x2="11" y2="-12" stroke="#8a3020" stroke-width="2.5"/>
+          <line x1="-11" y1="-2" x2="11" y2="-2" stroke="#8a3020" stroke-width="2.5"/>
+          <line x1="-11" y1="8" x2="5" y2="8" stroke="#8a3020" stroke-width="2.5"/>
+        </g>
+    <text x="578" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Reconditionnement &amp; CR QQOQCP</text>
+    <text x="578" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Isoler tout extincteur utilisé (même 3</text><text x="578" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">s), réenrouler RIA, recharger radios, CR</text><text x="578" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">chef…</text>
+    <rect x="474" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ Jamais remettre en place un extincteur percuté (A2.3 C6)</text>
+  </g>
+</svg>

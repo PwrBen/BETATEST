@@ -1,0 +1,61 @@
+{
+  "id": "f1-stationnement-illicite",
+  "fonction": "f1",
+  "fonctionLabel": "Fonction 1 · Sécurité routière & Espaces privés (A1.4 / A1.3)",
+  "titre": "Stationnement illicite / Véhicule suspect",
+  "duree": "4 heures",
+  "niveau": "Seconde BPMS · APS",
+  "competencesCibles": [
+    "c_a14_c1",
+    "c_a14_c2",
+    "c_a14_c3",
+    "c_a13_c1",
+    "c_a13_c2",
+    "c_a13_c3",
+    "c_a41_c1",
+    "c_a41_c6",
+    "c_a42_c1",
+    "c_a43_c2"
+  ],
+  "etapes": [
+    {
+      "id": "briefing",
+      "type": "briefing",
+      "titre": "Contexte, Vidéo & Procédures"
+    },
+    {
+      "id": "vehicule_id",
+      "type": "vehicule_id",
+      "titre": "Identifier le 1er véhicule"
+    },
+    {
+      "id": "vehicule_genant",
+      "type": "vehicule_genant",
+      "titre": "Gérer un véhicule gênant"
+    },
+    {
+      "id": "vehicule_suspect",
+      "type": "vehicule_suspect",
+      "titre": "Gérer un véhicule suspect"
+    },
+    {
+      "id": "ldvelh",
+      "type": "ldvelh",
+      "titre": "Aventure (LDVELH) : Double alerte"
+    },
+    {
+      "id": "evaluation",
+      "type": "evaluation",
+      "titre": "Évaluation finale certificative"
+    },
+    {
+      "id": "fiche_e32",
+      "type": "fiche_activite_e32",
+      "titre": "Fiche d'activité (E32)"
+    }
+  ],
+  "ordre": 1,
+  "parcours": "seconde",
+  "parcoursLabel": "Palier 1 · Seconde — Fondamentaux APS / SSIAP 1 / PSC-SST",
+  "objectifMetier": "APS · Contrôle d'accès & Véhicules"
+}

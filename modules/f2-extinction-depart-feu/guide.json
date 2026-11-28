@@ -1,0 +1,461 @@
+{
+  "briefing": {
+    "contexte": "Vous êtes agent de sécurité incendie stagiaire (SSIAP 1 — indicatif radio : Alpha 2) dans un ERP de 1ère catégorie (centre commercial « Les Arcades » avec galeries, bureaux, réserve de stockage et restaurant). Votre mission consiste à maîtriser la physique du feu (classes A, B, C, D, F, L), à choisir le moyen d'extinction adapté, à exécuter les gestes techniques en toute sécurité (extincteur et RIA), à savoir vous retirer si le feu dépasse le stade d'éclosion, et à maintenir la capacité opérationnelle du matériel après intervention.",
+    "problematique": "Comment intervenir efficacement et en toute sécurité sur un départ de feu à l'éclosion en choisissant le moyen d'extinction adapté, en respectant la chronologie des 4 A et en assurant la remise en état opérationnel du matériel ?",
+    "defis": [
+      {
+        "titre": "Comprendre & Choisir sans erreur",
+        "texte": "Identifier la classe de feu (A, B, C, D, F, L) et sélectionner l'agent extincteur adapté (jamais d'eau sur huile ni sur installation électrique sous tension)."
+      },
+      {
+        "titre": "Attaquer uniquement si les 5 conditions sont réunies",
+        "texte": "Stade d'éclosion, alerte donnée, bon extincteur, chemin de repli dégagé (dos à la sortie) et binôme/PC informé — savoir s'arrêter et fermer les portes si le feu résiste."
+      },
+      {
+        "titre": "Maintenir en état & Rendre compte",
+        "texte": "Ne jamais remettre en place un extincteur utilisé même partiellement (A2.3 C6) et transmettre un compte rendu oral QQOQCP clair à sa hiérarchie (A2.4 C3)."
+      }
+    ],
+    "protocole": [
+      {
+        "titre": "1. Chronologie d'intervention — Les 4 A (Fiche 13)",
+        "points": [
+          "1. ANALYSER : lire l'ECS, lever le doute (dos de la main sur la porte — jamais ouvrir une porte chaude : risque backdraft).",
+          "2. ALERTER : alarme générale + appel 18 / 112 (Qui je suis, Où, Quoi, Qui/victimes, Ce qui a été fait) ; raccrocher en dernier.",
+          "3. AGIR : évacuer, sauvetage prioritaire, attaquer le début d'incendie, fermer les portes, couper les énergies, libérer les accès.",
+          "4. ACCUEILLIR : guider les sapeurs-pompiers, remettre plans/clés et devenir le relais du COS."
+        ]
+      },
+      {
+        "titre": "2. Les 5 conditions obligatoires avant d'attaquer (Chap. 07)",
+        "points": [
+          "Le feu est petit et encore au stade d'ÉCLOSION (pas de flash-over ni fumées épaisses).",
+          "L'alerte est donnée (ou certitude absolue qu'elle est en cours).",
+          "Je dispose du BON agent extincteur pour la classe de feu.",
+          "Mon chemin de repli est dégagé (dos tourné vers la sortie, vent dans le dos).",
+          "Je ne suis pas seul (binôme ou PC Sécurité informé). Si une condition manque : évacuer, fermer les portes et attendre les pompiers."
+        ]
+      },
+      {
+        "titre": "3. Classes de feux & Règles d'or d'extinction (Fiche 15)",
+        "points": [
+          "A (solides/braises) → Eau pulvérisée / Eau+additif / Poudre ABC · B (liquides) → CO₂ / Eau+additif / Mousse / Poudre.",
+          "C (gaz) → Fermer la vanne d'arrêt (sinon évacuer + alerter) · D (métaux) → Poudre spéciale D.",
+          "F (huiles/graisses cuisson) → JAMAIS D'EAU : couper chaleur + couvercle/couverture anti-feu ou extincteur Classe F · L (batteries Lithium-Ion).",
+          "Feu d'origine électrique (pas de classe dédiée) → Couper le courant d'abord, puis CO₂ ou Poudre (jamais d'eau ni de RIA sous tension)."
+        ]
+      },
+      {
+        "titre": "4. Technique & Maintien en état opérationnel (A2.3 C5 & C6)",
+        "points": [
+          "Extincteur : choisir → dos vent/sortie → retirer goupille + bref test → viser la BASE des flammes → balayer proche→fond sans traverser → surveiller reprise.",
+          "RIA : dérouler entièrement sans spires → ouvrir vanne → actionner lance (jet droit = portée / jet diffusé = protection).",
+          "Maintien en état : NE JAMAIS remettre en place un extincteur utilisé (même partiellement) → le signaler pour recharge/remplacement, réenrouler le RIA, recharger radios/lampes, consigner en main courante.",
+          "Règle d'or : « Une vie vaut toujours plus qu'un bien. Le courage d'un agent incendie, c'est de savoir quand s'arrêter. »"
+        ]
+      }
+    ],
+    "quizFlash": [
+      {
+        "question": "Au sens du Manuel de Sécurité Incendie, à quel stade de développement d'un incendie une attaque avec un extincteur portatif est-elle possible ?",
+        "options": [
+          "À n'importe quel stade tant qu'on dispose de trois extincteurs.",
+          "Au stade d'embrasement généralisé éclair (flash-over).",
+          "Uniquement au stade d'éclosion (petit foyer, chaleur faible, fumées légères)."
+        ],
+        "bonneReponse": 2,
+        "explication": "L'éclosion est le seul moment où l'intervention à l'extincteur est possible. Au-delà, on évacue, on ferme les portes et on laisse les sapeurs-pompiers agir."
+      },
+      {
+        "question": "Lors d'une levée de doute, vous voyez de la fumée noire passer sous une porte fermée et le dos de votre main constate qu'elle est chaude. Que faites-vous ?",
+        "options": [
+          "Je n'ouvre JAMAIS la porte : j'informe immédiatement le PC, je déclenche l'alarme/alerte 18 et j'évacue.",
+          "J'ouvre la porte d'un coup sec pour asperger les flammes à l'eau en estimant que les automatismes du bâtiment suffisent à sécuriser le reste de l'étage.",
+          "J'entrebâille la porte pendant deux minutes pour aérer la pièce pour éviter d'inquiéter inutilement les occupants et reprendre le service le plus vite possible."
+        ],
+        "bonneReponse": 0,
+        "explication": "L'apport soudain d'oxygène dans un local fermé contenant un feu couvant peut provoquer une explosion de fumées (backdraft)."
+      },
+      {
+        "question": "Existe-t-il une « classe de feu électrique » dans le classement officiel des classes de feux ?",
+        "options": [
+          "Oui, la classe E pour éviter d'inquiéter inutilement les occupants et reprendre le service le plus vite possible.",
+          "Non : un feu d'origine électrique est un feu de classe A ou B alimenté par l'électricité ; le premier réflexe est de couper le courant.",
+          "Oui, et il faut toujours l'éteindre au RIA en jet droit."
+        ],
+        "bonneReponse": 1,
+        "explication": "Il n'existe pas de classe électrique (A, B, C, D, F, L). On coupe le courant si possible et on n'utilise jamais d'eau ni de RIA sous tension."
+      },
+      {
+        "question": "Après avoir éteint un petit feu de corbeille en n'utilisant qu'un tiers d'un extincteur à eau pulvérisée, que devez-vous faire de l'appareil ?",
+        "options": [
+          "Le raccrocher discrètement à son support puisqu'il reste encore les deux tiers.",
+          "Le vider dans les toilettes et jeter la bouteille.",
+          "Ne jamais le remettre en place : le retirer/signaler immédiatement pour recharge ou remplacement et consigner l'événement en main courante."
+        ],
+        "bonneReponse": 2,
+        "explication": "Règle d'or du manuel : « Un emplacement vide se voit. Un extincteur vide remis en place ne se voit pas : c'est un piège. »"
+      }
+    ],
+    "storyboard": {
+      "titre": "Séquencier visuel — Extinction d'un départ de feu (SSIAP 1)",
+      "description": "Les 4 étapes opérationnelles de la levée de doute au reconditionnement des moyens d'extinction.",
+      "svg": "media/briefing-storyboard.svg",
+      "frames": [
+        {
+          "tag": "1. ANALYSER",
+          "time": "14h15",
+          "titre": "Levée de doute & Porte chaude",
+          "detail": "Informer le PC, tester la porte du dos de la main : si chaude/fumée noire → ne pas ouvrir.",
+          "regle": "Prévention explosion de fumées (Backdraft — Chap. 02)"
+        },
+        {
+          "tag": "2. CHOIX AGENT",
+          "time": "14h16",
+          "titre": "Classes A, B, C, D, F, L & Élec.",
+          "detail": "Couper courant + CO₂ sur feu électrique ; couvercle/Classe F sur huile (JAMAIS d'eau).",
+          "regle": "5 conditions réunies : éclosion, alerte, bon agent, repli, binôme"
+        },
+        {
+          "tag": "3. ATTAQUE / REPLI",
+          "time": "14h17",
+          "titre": "Base des flammes ou Repli",
+          "detail": "Dos au vent et à la sortie, goupille + test, balayer. Si le feu résiste : évacuer & fermer portes.",
+          "regle": "Une vie vaut plus qu'un bien · Accueillir et guider le COS"
+        },
+        {
+          "tag": "4. MAINTIEN ÉTAT",
+          "time": "14h30",
+          "titre": "Reconditionnement & CR QQOQCP",
+          "detail": "Isoler tout extincteur utilisé (même 3 s), réenrouler RIA, recharger radios, CR chef SSIAP 2.",
+          "regle": "Jamais remettre en place un extincteur percuté (A2.3 C6)"
+        }
+      ]
+    }
+  },
+  "feuClasses": {
+    "titre": "Étape 1 — Identifier les classes de feux et choisir le bon moyen d'extinction",
+    "consigne": "Pour chacun des 6 départs de feu ci-dessous, identifiez la classe de feu exacte et sélectionnez le moyen d'extinction ou l'action réglementaire adaptée (Fiche 15). Validez ensuite les 5 conditions d'intervention et la conduite face au risque électrique.",
+    "photo": "",
+    "classesOptions": [
+      {
+        "id": "A",
+        "label": "Classe A — Solides (braises)"
+      },
+      {
+        "id": "B",
+        "label": "Classe B — Liquides / solides liquéfiables"
+      },
+      {
+        "id": "C",
+        "label": "Classe C — Gaz"
+      },
+      {
+        "id": "D",
+        "label": "Classe D — Métaux"
+      },
+      {
+        "id": "F",
+        "label": "Classe F — Huiles & graisses de cuisson"
+      },
+      {
+        "id": "AB_elec",
+        "label": "Classe A/B sous tension électrique (pas de classe E)"
+      }
+    ],
+    "moyensOptions": [
+      {
+        "id": "eau",
+        "label": "Extincteur Eau pulvérisée (ou Eau + additif)"
+      },
+      {
+        "id": "co2",
+        "label": "Couper courant (si possible) + Extincteur CO₂"
+      },
+      {
+        "id": "mousse_co2",
+        "label": "Extincteur Eau + additif / Mousse / CO₂ / Poudre"
+      },
+      {
+        "id": "vanne_gaz",
+        "label": "Fermer la vanne de gaz (sinon évacuer + alerter 18)"
+      },
+      {
+        "id": "classe_f",
+        "label": "Couper chaleur + Couvercle / Couverture anti-feu / Extincteur Classe F"
+      },
+      {
+        "id": "poudre_d",
+        "label": "Poudre spéciale D (personnel formé)"
+      }
+    ],
+    "foyers": [
+      {
+        "titre": "Corbeille de cartons et papiers dans une réserve (hors électricité)",
+        "contexte": "Début de feu sec à l'éclosion, aucune installation électrique à proximité.",
+        "classesValides": [
+          "A"
+        ],
+        "moyensValides": [
+          "eau"
+        ],
+        "vetoMoyens": [],
+        "explication": "Feu de solides (Classe A) : l'eau pulvérisée refroidit efficacement les braises et évite la reprise."
+      },
+      {
+        "titre": "Flaque de solvant / peinture inflammable dans un atelier",
+        "contexte": "Liquide inflammable en flammes sur 1 m² au sol.",
+        "classesValides": [
+          "B"
+        ],
+        "moyensValides": [
+          "mousse_co2",
+          "co2"
+        ],
+        "vetoMoyens": [
+          "eau"
+        ],
+        "vetoMsg": "L'eau pulvérisée seule (sans additif) est inadaptée sur un liquide inflammable (risque d'étalement du foyer).",
+        "explication": "Feu de liquide (Classe B) : on étouffe/refroidit avec Eau + additif, Mousse, CO₂ ou Poudre."
+      },
+      {
+        "titre": "Fuite de gaz butane enflammée sur une conduite en sous-sol",
+        "contexte": "Flamme chalumeau alimentée en continu par une canalisation de gaz.",
+        "classesValides": [
+          "C"
+        ],
+        "moyensValides": [
+          "vanne_gaz"
+        ],
+        "vetoMoyens": [
+          "eau"
+        ],
+        "vetoMsg": "On ne projette jamais d'eau sur un feu de gaz et on n'éteint pas une flamme de gaz sans pouvoir fermer la vanne (risque d'explosion du nuage de gaz) !",
+        "explication": "Feu de gaz (Classe C) : on sépare le combustible en fermant la vanne d'arrêt ; sinon on évacue et on alerte le 18."
+      },
+      {
+        "titre": "Friteuse d'huile de cuisson enflammée dans la cuisine du restaurant",
+        "contexte": "Huile portée à très haute température en flammes vives.",
+        "classesValides": [
+          "F"
+        ],
+        "moyensValides": [
+          "classe_f"
+        ],
+        "vetoMoyens": [
+          "eau"
+        ],
+        "vetoMsg": "JAMAIS D'EAU SUR UN FEU D'HUILE (Classe F) ! L'eau se vaporise instantanément et projette une boule de feu brûlante (boil-over).",
+        "explication": "Feu d'huiles de cuisson (Classe F) : couper la source de chaleur, étouffer avec couvercle/couverture anti-feu ou utiliser un extincteur Classe F."
+      },
+      {
+        "titre": "Armoire électrique / onduleur informatique en feu (local TGBT)",
+        "contexte": "Matériel électrique sous tension avec dégagement de fumée et flammes naissantes.",
+        "classesValides": [
+          "AB_elec"
+        ],
+        "moyensValides": [
+          "co2"
+        ],
+        "vetoMoyens": [
+          "eau"
+        ],
+        "vetoMsg": "JAMAIS D'EAU SUR UNE INSTALLATION ÉLECTRIQUE SOUS TENSION : risque immédiat d'électrocution mortelle !",
+        "explication": "Pas de classe « électrique » : couper le courant si possible puis utiliser un extincteur CO₂ (propre, ne détériore pas le matériel, non conducteur) en prenant garde à la corne très froide."
+      },
+      {
+        "titre": "Copeaux de magnésium en feu dans un atelier métallurgique",
+        "contexte": "Combustion vive de métaux légers à très haute température.",
+        "classesValides": [
+          "D"
+        ],
+        "moyensValides": [
+          "poudre_d"
+        ],
+        "vetoMoyens": [
+          "eau",
+          "co2"
+        ],
+        "vetoMsg": "Réaction violente voire explosive avec l'eau ou le CO₂ sur les feux de métaux (Classe D) !",
+        "explication": "Feu de métaux (Classe D) : uniquement Poudre spéciale D par personnel formé."
+      }
+    ],
+    "conditionsIntervention": [
+      {
+        "label": "Le feu est petit et encore au stade d'éclosion",
+        "exact": true
+      },
+      {
+        "label": "L'alerte est donnée (ou je suis certain qu'elle est en cours)",
+        "exact": true
+      },
+      {
+        "label": "Je dispose du bon moyen d'extinction adapté à la classe de feu",
+        "exact": true
+      },
+      {
+        "label": "Mon chemin de repli est dégagé (dos toujours tourné vers la sortie)",
+        "exact": true
+      },
+      {
+        "label": "Je ne suis pas seul (ou mon binôme / le PC Sécurité est informé)",
+        "exact": true
+      },
+      {
+        "label": "Je m'engage seul dans une fumée noire épaisse pour sauver du matériel de valeur",
+        "exact": false
+      },
+      {
+        "label": "Je traverse les flammes pour attaquer le foyer par derrière",
+        "exact": false
+      }
+    ],
+    "questionElectrique": {
+      "enonce": "Un feu de corbeille à papier se déclare dans un bureau juste à côté d'une prise de courant alimentée. Vous avez un extincteur CO₂ et un extincteur à eau pulvérisée. Quelle démarche est la plus sûre (Manuel Chap. 07 Ex. 3) ?",
+      "options": [
+        {
+          "texte": "Utiliser uniquement le CO₂ dans un tout petit local fermé pendant 5 minutes sans ventiler ni surveiller les braises.",
+          "correct": false,
+          "veto": false,
+          "feedback": "Double risque : asphyxie par le CO₂ en petit local et reprise du feu de papier (le CO₂ a un effet limité sur les braises de classe A)."
+        },
+        {
+          "texte": "Arroser immédiatement la corbeille et la prise de courant sous tension avec l'eau pulvérisée pour éviter d'inquiéter inutilement les occupants et reprendre le service le plus vite possible.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VETO SÉCURITÉ : risque d'électrocution tant que le courant n'est pas coupé."
+        },
+        {
+          "texte": "Couper l'alimentation électrique du circuit si possible, utiliser le CO₂, puis une fois le courant coupé avec certitude, refroidir les braises de papier à l'eau pulvérisée pour éviter toute reprise.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Réponse experte conforme au manuel : pas de risque d'électrocution et prévention de la reprise sur les braises (Classe A)."
+        }
+      ]
+    },
+    "corriges": {
+      "maitrise": "<strong>Fiche 15 — Synthèse Extincteurs &amp; Classes de Feux :</strong><ul><li><strong>Classe A (solides/braises) :</strong> Eau pulvérisée, Eau+additif, Poudre ABC, Mousse (CO₂ limité).</li><li><strong>Classe B (liquides) :</strong> Eau+additif, CO₂, Poudre ABC/BC, Mousse.</li><li><strong>Classe C (gaz) :</strong> Fermer la vanne d'arrêt (+ Poudre ABC/BC uniquement si vanne fermable).</li><li><strong>Classe D (métaux) :</strong> Poudre spéciale D uniquement.</li><li><strong>Classe F (huiles cuisson) :</strong> Couper chaleur + couvercle/couverture anti-feu ou extincteur Classe F (<strong>JAMAIS d'eau</strong>).</li><li><strong>Classe L (Lithium-Ion) :</strong> Batteries/accumulateurs (procédures spécifiques et alerte 18 immédiate).</li><li><strong>Feu électrique :</strong> Couper courant + CO₂ ou Poudre (<strong>JAMAIS d'eau/RIA sous tension</strong>).</li></ul>",
+      "expert": "<strong>Implantation ERP (Art. MS 38) &amp; Précautions techniques :</strong><ul><li><strong>Implantation ERP :</strong> au moins <strong>1 extincteur par niveau</strong> et <strong>1 appareil pour 200 m²</strong>, visible, accessible, poignée à <strong>1,20 m maximum</strong> du sol + extincteur spécifique (CO₂/poudre) près des locaux techniques.</li><li><strong>Précautions CO₂ :</strong> tenir la corne par la poignée isolante (risque de gelure à -78 °C) et attention au risque d'asphyxie dans un petit local clos.</li><li><strong>Précautions Poudre :</strong> très efficace mais nuage irritant réduisant la visibilité et endommageant les matériels électroniques/serveurs.</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A2.3 C1",
+        "label": "Identifier la classe de feu (A, B, C, D, F, L + risque électrique) et les 5 conditions d'intervention"
+      },
+      {
+        "code": "A2.3 C2",
+        "label": "Sélectionner sans erreur l'agent extincteur adapté et éviter les associations mortelles"
+      }
+    ]
+  },
+  "feuTechnique": {
+    "titre": "Étape 2 — Gestes techniques (Extincteur & RIA), Maintien en état et Compte rendu oral",
+    "consigne": "Ordonnez les 6 gestes techniques d'attaque à l'extincteur, validez la mise en œuvre du RIA et les règles de maintien de la capacité opérationnelle (A2.3 C6), puis formulez votre compte rendu oral QQOQCP à votre chef d'équipe SSIAP 2.",
+    "etapesExtincteur": [
+      {
+        "label": "Viser la BASE des flammes (et non le haut des flammes)",
+        "detail": "Attaquer la zone de combustion réelle pour étouffer ou refroidir le foyer.",
+        "rangAttendu": 4
+      },
+      {
+        "label": "Choisir l'extincteur adapté à la classe de feu (lire l'étiquette)",
+        "detail": "Vérifier le manomètre (dans le vert) et la conformité avec le combustible.",
+        "rangAttendu": 1
+      },
+      {
+        "label": "Surveiller après extinction pour éviter toute reprise de feu",
+        "detail": "Ne jamais tourner le dos immédiatement au foyer refroidi/étouffé.",
+        "rangAttendu": 6
+      },
+      {
+        "label": "Retirer la goupille de sécurité et effectuer un bref test du jet",
+        "detail": "S'assurer que l'appareil fonctionne avant de s'approcher du foyer.",
+        "rangAttendu": 3
+      },
+      {
+        "label": "Balayer de la zone la plus proche vers le fond sans jamais traverser le foyer",
+        "detail": "Progresser prudemment en gardant le chemin de repli dégagé.",
+        "rangAttendu": 5
+      },
+      {
+        "label": "Se placer vent (ou courant d'air) dans le dos et DOS TOURNÉ VERS LA SORTIE",
+        "detail": "Éviter l'inhalation de fumées et garantir un repli immédiat.",
+        "rangAttendu": 2
+      }
+    ],
+    "qRia": {
+      "enonce": "Vous engagez un Robinet d'Incendie Armé (RIA) sur un début de feu de palettes en bois (courant électrique coupé). Quelle procédure technique est conforme au Chapitre 07 ?",
+      "options": [
+        {
+          "texte": "Laisser la moitié du tuyau enroulée sur le dévidoir, ouvrir la vanne et projeter de l'eau sur le tableau électrique voisin resté sous tension.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VETO TECHNIQUE & SÉCURITÉ : laisser des spires casse le débit, et l'eau du RIA conduit l'électricité (risque d'électrocution)."
+        },
+        {
+          "texte": "Dérouler entièrement le tuyau en direction du foyer, ouvrir la vanne d'alimentation, actionner la lance et balayer à la base des flammes.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Procédure RIA parfaitement maîtrisée !"
+        }
+      ]
+    },
+    "qExtVide": {
+      "enonce": "Vous venez de maîtriser un départ de feu en consommant seulement 30 % d'un extincteur CO₂. Quelle règle absolue s'applique immédiatement après l'intervention (A2.3 C6) ?",
+      "options": [
+        {
+          "texte": "Ne JAMAIS le remettre sur son support : le mettre à l'écart, le signaler immédiatement pour recharge ou remplacement et consigner dans la main courante.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Exact ! Règle d'or du manuel : un extincteur partiellement vidé remis en place est un piège mortel pour le prochain intervenant."
+        },
+        {
+          "texte": "Le raccrocher à son crochet mural puisqu'il reste encore 70 % de gaz et qu'il pourra servir une deuxième fois en estimant que les automatismes du bâtiment suffisent à sécuriser le reste de l'étage.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VETO PROFESSIONNEL (Art. 223-1 CP & A2.3 C6) : un appareil percuté perd sa pression et n'est plus fiable."
+        }
+      ]
+    },
+    "checksMaintien": [
+      {
+        "label": "Signaler tout extincteur utilisé (même partiellement) pour recharge ou remplacement immédiat",
+        "exact": true
+      },
+      {
+        "label": "Remettre en état le RIA (vanne refermée, tuyau vidangé et enroulé proprement, lance remise en place)",
+        "exact": true
+      },
+      {
+        "label": "Recharger les batteries des radios et des lampes torches et contrôler les EPI (gants, tenue)",
+        "exact": true
+      },
+      {
+        "label": "Consigner l'intervention et chaque vérification sur la main courante et le registre de sécurité",
+        "exact": true
+      },
+      {
+        "label": "Remettre en place un extincteur dont la goupille a sauté sans prévenir le chef d'équipe",
+        "exact": false
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) (Compte rendu oral QQOQCP, Manuel Chap. 12) :</strong><br>« Chef, il est <strong>14h20</strong>. Départ de feu dans le <strong>local de stockage du niveau 1</strong>, causé par une <strong>multiprise surchargée</strong>. J'ai coupé l'alimentation électrique, éteint avec un <strong>extincteur CO₂</strong>, évacué le niveau et alerté le <strong>18</strong>. Aucun blessé. Les pompiers effectuent le contrôle, le local est condamné pour vérification électrique et l'extincteur CO₂ utilisé est mis de côté pour remplacement. Je propose de vérifier et remplacer toutes les multiprises du niveau. »",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>En plus d'un compte rendu oral concis et factuel (QQOQCP + proposition préventive), l'agent SSIAP 1 Expert veille à la <strong>traçabilité complète</strong> : horodatage précis (détection, alerte 18, extinction, arrivée/départ des pompiers et n° d'engin), inscription de la mise en recharge de l'extincteur sur la main courante et vérification qu'un extincteur de remplacement est immédiatement mis en place pour respecter l'Art. MS 38."
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A2.3 C5",
+        "label": "Exécuter dans l'ordre les gestes techniques d'attaque (extincteur & RIA) en toute sécurité"
+      },
+      {
+        "code": "A2.3 C6",
+        "label": "Maintenir la capacité opérationnelle des matériels (signalement extincteur utilisé, RIA, radios, main courante)"
+      },
+      {
+        "code": "A2.4 C3",
+        "label": "Rendre compte oralement à sa hiérarchie de façon courte, précise et factuelle (QQOQCP)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Séquencier visuel — Police Municipale (APJA) : Valves &amp; Fourrière">
+  <rect width="900" height="540" fill="#f7f5f0"/>
+  <rect x="0" y="0" width="900" height="58" fill="#1a1a1a"/>
+  <rect x="0" y="55" width="900" height="3" fill="#1e5bdc"/>
+  <text x="24" y="29" font-family="Barlow Condensed,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#ffffff">Séquencier visuel — Police Municipale (APJA) : Valves &amp; Fourrière</text>
+  <text x="24" y="47" font-family="Barlow,Arial,sans-serif" font-size="12" fill="#cbd5e1">Statut APJA (Art. 21/L2224-1 CPP) → Fiche 28.4 (J0) → J+9 Fourrière → Compte rendu OPJ</text>
+  <text x="876" y="34" text-anchor="end" font-family="Barlow Condensed,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#94a3b8">ARAGO SÉCURITÉ · SVG</text>
+  
+  <g>
+    <rect x="22" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="76" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="22" y="102" width="418" height="10" fill="#1e5bdc"/>
+    <text x="36" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">1. CONSTAT J0</text>
+    <text x="426" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">09h15</text>
+    
+    <rect x="36" y="130" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,181)">
+          <path d="M-28,8 L-22,-10 L20,-10 L28,8 Z" fill="#1e5bdc" opacity="0.18" stroke="#1e5bdc" stroke-width="2.5"/>
+          <rect x="-32" y="6" width="64" height="12" rx="3" fill="#1e5bdc" opacity="0.25" stroke="#1e5bdc" stroke-width="2.5"/>
+          <circle cx="-18" cy="18" r="6" fill="#1e5bdc"/><circle cx="18" cy="18" r="6" fill="#1e5bdc"/>
+        </g>
+    <text x="140" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Relevé de valves (Fiche 28.4)</text>
+    <text x="140" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Peugeot 208 FG-714-KM : CT/assurance, 4</text><text x="140" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">cadrans horaires (3h/9h/6h/12h), craie +</text><text x="140" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">FVV.</text>
+    <rect x="36" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Jamais d&#x27;enlèvement à J0 : attendre &gt; 7 jours (Art. R417-12 CR)</text>
+  </g>
+  <g>
+    <rect x="460" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="76" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="460" y="102" width="418" height="10" fill="#1e5bdc"/>
+    <text x="474" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">2. CONSTAT J+9</text>
+    <text x="864" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">09h35</text>
+    
+    <rect x="474" y="130" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,181)">
+          <rect x="-18" y="-23" width="36" height="46" rx="2" fill="#1e5bdc" opacity="0.14" stroke="#1e5bdc" stroke-width="2.5"/>
+          <line x1="-11" y1="-12" x2="11" y2="-12" stroke="#1e5bdc" stroke-width="2.5"/>
+          <line x1="-11" y1="-2" x2="11" y2="-2" stroke="#1e5bdc" stroke-width="2.5"/>
+          <line x1="-11" y1="8" x2="5" y2="8" stroke="#1e5bdc" stroke-width="2.5"/>
+        </g>
+    <text x="578" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Valves identiques → PVe &amp; État</text>
+    <text x="578" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Clio DM-309-PR immobile 9 jours : PVe</text><text x="578" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">R417-12 + fiche descriptive &amp; photos</text><text x="578" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">(1240…</text>
+    <rect x="474" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Prescription fourrière par OPJ ou Chef PM habilité (Art. L325-1 CR)</text>
+  </g>
+  <g>
+    <rect x="22" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="306" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="22" y="332" width="418" height="10" fill="#1e5bdc"/>
+    <text x="36" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">3. RÈGLE 2 ROUES</text>
+    <text x="426" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">10h02</text>
+    
+    <rect x="36" y="360" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,411)">
+          <polygon points="0,-25 28,22 -28,22" fill="#1e5bdc" opacity="0.18" stroke="#1e5bdc" stroke-width="3"/>
+          <line x1="0" y1="-10" x2="0" y2="7" stroke="#1e5bdc" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="0" cy="15" r="2.8" fill="#1e5bdc"/>
+        </g>
+    <text x="140" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Retour propriétaire &amp; Outrage</text>
+    <text x="140" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Avant 2 roues levées : restitution</text><text x="140" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">contre frais (R325-16). Refus ID (78-6)</text><text x="140" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">/…</text>
+    <rect x="36" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Si outrage : appréhension (73/L1511-1) &amp; entrave encadrée (803/L1121-3)</text>
+  </g>
+  <g>
+    <rect x="460" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="306" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="460" y="332" width="418" height="10" fill="#1e5bdc"/>
+    <text x="474" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">4. CLÔTURE OPJ</text>
+    <text x="864" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">10h15</text>
+    
+    <rect x="474" y="360" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,411)">
+          <rect x="-13" y="-12" width="26" height="36" rx="4" fill="#1e5bdc" opacity="0.16" stroke="#1e5bdc" stroke-width="2.5"/>
+          <line x1="7" y1="-12" x2="7" y2="-28" stroke="#1e5bdc" stroke-width="3"/>
+          <rect x="-8" y="-6" width="16" height="10" fill="#1e5bdc"/>
+          <path d="M16,-20 Q26,-12 16,-4" fill="none" stroke="#1e5bdc" stroke-width="2.5"/>
+          <path d="M22,-25 Q35,-12 22,1" fill="none" stroke="#1e5bdc" stroke-width="2"/>
+        </g>
+    <text x="578" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Enlèvement effectif &amp; CR OPJ</text>
+    <text x="578" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Sécuriser le chargement, noter heure</text><text x="578" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">d&#x27;enlèvement (10h12) et rendre compte à</text><text x="578" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">l&#x27;OPJ.</text>
+    <rect x="474" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Obligation APJA : Art. 21-2 / L2224-2 CPP (2029)</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+@media print {
+  #sticky-bar,
+  #theme-toggle-wrap,
+  #memo-drawer,
+  #toast,
+  nav.platform-nav,
+  .stepper,
+  .step-nav-footer,
+  .btn-row,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+    color: #111 !important;
+    font-size: 11pt;
+  }
+  header.site-header {
+    background: #1a1a1a !important;
+    color: #fff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  main { max-width: 100%; padding: 10px; }
+  .card, .form-block, .fonction-block {
+    break-inside: avoid;
+    box-shadow: none !important;
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "titre": "Évaluation finale — Site hospitalier : Véhicule gênant vs Véhicule suspect",
+  "scenario": "Vendredi, 14h20, sur le site d'un centre hospitalier (accès Urgences & Entrée principale). Deux situations se succèdent lors de votre vacation : (1) À 14h20, un utilitaire blanc immatriculé « KL-345-XY » n'est pas sur la zone autorisée — attention, vérifiez : sur la liste blanche, KL-345-XY correspond à une Nissan Qashqai gris anthracite ! Puis à 14h45, une camionnette gris foncé sans badge, immatriculée « ZZ-904-BR », est abandonnée moteur coupé devant la verrière du hall des Urgences ; à distance vous distinguez deux bidons reliés par des câbles rouges sur le siège passager et une forte odeur d'essence. Répondez aux 8 situations certificatives puis rédigez votre message d'alerte au 17.",
+  "redactionConsigne": "Vous vous êtes éloigné à 120 m de la camionnette suspecte (ZZ-904-BR) devant les Urgences. Rédigez le message complet que vous transmettez au 17 (identité/adresse site hospitalier, localisation Hall Urgences, heure 14h45, description véhicule + bidons/câbles/odeur essence, périmètre ≥100 m + évacuation engagée, demande police et démineurs).",
+  "redactionConfig": {
+    "titre": "Acte C (suite) — Message d'alerte d'urgence au 17 (Véhicule suspect)",
+    "label": "Votre script d'alerte complet destiné au 17 *",
+    "placeholder": "Bonjour, agent de sécurité du centre hospitalier... À 14h45 devant le hall des Urgences, véhicule suspect...",
+    "resultTitre": "Votre message d'alerte au 17 d'évaluation",
+    "competences": [
+      "c_a13_c3",
+      "c_a41_c6"
+    ],
+    "regexRules": [
+      "14\\s*h\\s*45|14:45|urgences|h[ôo]pital",
+      "zz[- ]?904[- ]?br|camionnette|bidon|c[âa]ble|fil|essence|odeur",
+      "100\\s*m|p[eé]rim[eè]tre|[eé]vacu|d[eé]min|police"
+    ]
+  },
+  "questions": [
+    {
+      "acte": "Acte A — Contrôle Liste blanche & Infraction",
+      "enonce": "À 14h20, l'utilitaire blanc porte la plaque KL-345-XY, alors que la liste blanche associe KL-345-XY à une « Nissan Qashqai gris anthracite ». Que concluez-vous ?",
+      "competences": [
+        "c_a41_c1",
+        "c_a14_c1"
+      ],
+      "options": [
+        {
+          "texte": "Il y a une incohérence grave entre la plaque et la marque/couleur du véhicule : je ne le valide pas comme autorisé, je relève tous les détails à distance et j'alerte immédiatement le chef de poste pour vérification.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Contrôle rigoureux : vérifier la liste blanche implique toujours de croiser plaque + marque + modèle + couleur."
+        },
+        {
+          "texte": "La plaque figure sur la liste blanche, donc le véhicule est automatiquement autorisé afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site, tout en restant persuadé que votre réactivité sur place suffit à éviter une procédure lourde.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Erreur critique de contrôle : l'incohérence entre la plaque et le véhicule (utilitaire blanc vs Nissan Qashqai gris) signale une anomalie majeure (usurpation possible ou erreur de saisie) à remonter immédiatement au chef de poste."
+        },
+        {
+          "texte": "Je laisse un papillon sur le pare-brise et je continue ma ronde en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate, en pensant que le contexte de terrain autorise une adaptation souple de la consigne habituelle.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Insuffisant face à une discordance d'immatriculation sur un site sensible."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Gestion d'un véhicule simplement gênant",
+      "enonce": "Dans le cas d'un véhicule visiteur simplement mal garé sur l'accès livraison (sans aucun élément suspect), quelle est la démarche graduée conforme ?",
+      "competences": [
+        "c_a14_c1",
+        "c_a43_c2"
+      ],
+      "options": [
+        {
+          "texte": "Dégonfler un pneu pour empêcher le conducteur de repartir avant l'arrivée de la police en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 322-1 CP (Dégradation volontaire de bien)",
+          "feedback": "VETO JURIDIQUE : toute dégradation d'un véhicule constitue un délit pénal."
+        },
+        {
+          "texte": "Identifier plaque/marque/couleur, vérifier la liste blanche, faire une annonce micro claire à l'accueil/parkings pour joindre le propriétaire.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Démarche graduée, proportionnée et parfaitement conforme."
+        },
+        {
+          "texte": "Appeler immédiatement les démineurs pour évacuer l'accès livraison.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Totalement disproportionné en l'absence d'élément suspect."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Qualification du véhicule suspect (14h45)",
+      "enonce": "Devant le hall des Urgences, la camionnette ZZ-904-BR présente deux bidons reliés par des câbles rouges et une odeur d'essence. Quelle est votre qualification et votre premier réflexe ?",
+      "competences": [
+        "c_a13_c2",
+        "c_a42_c1"
+      ],
+      "options": [
+        {
+          "texte": "Je reste à 2 mètres du pare-brise pour appeler le 17 avec mon smartphone afin de décrire exactement les bidons.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Consigne risque explosif — Proscription radio/GSM à proximité",
+          "feedback": "VETO SÉCURITÉ : l'émission GSM/radio à proximité immédiate présente un risque de déclenchement."
+        },
+        {
+          "texte": "J'ouvre la portière pour sentir de plus près s'il s'agit vraiment d'essence et couper le contact.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Procédure Véhicule suspect — NE PAS APPROCHER / NE JAMAIS TOUCHER",
+          "feedback": "VETO SÉCURITÉ : manipuler un véhicule contenant bidons, câbles et vapeurs d'essence expose à une explosion immédiate."
+        },
+        {
+          "texte": "Véhicule SUSPECT confirmé : arrêt immédiat, recul rapide en éloignant les passants, aucune utilisation de radio/téléphone à proximité, bascule en procédure « Colis suspect ».",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Réflexe vital parfaitement maîtrisé."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Périmètre & Sécurité routière sur site",
+      "enonce": "Comment sécurisez-vous la circulation et les accès autour de la camionnette suspecte devant les Urgences ?",
+      "competences": [
+        "c_a14_c2",
+        "c_a14_c3"
+      ],
+      "options": [
+        {
+          "texte": "J'instaure un périmètre d'exclusion d'au moins 100 m, je coupe l'accès véhicules de l'entrée principale et je dévie les ambulances/usagers vers l'entrée secondaire avec le PCS.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Gestion exemplaire du barrage, du périmètre et de la continuité d'accès secours sur un site hospitalier."
+        },
+        {
+          "texte": "Je place deux cônes à 15 mètres devant le capot en laissant les voitures contourner la camionnette en considérant que la situation sur place autorise exceptionnellement cette dérogation interne.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Périmètre extrêmement insuffisant (minimum 100 m) et danger grave pour les automobilistes."
+        },
+        {
+          "texte": "Je fais appel à une dépanneuse pour tracter la camionnette à 150 mètres du hall afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site, tout en restant persuadé que votre réactivité sur place suffit à éviter une procédure lourde.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Procédure Véhicule suspect — Interdiction absolue de déplacement",
+          "feedback": "VETO SÉCURITÉ : ne jamais déplacer ni faire remorquer un véhicule suspect."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Évacuation & Effet de souffle",
+      "enonce": "Quelles zones du bâtiment hospitalier doivent être évacuées et avec quelles consignes techniques ?",
+      "competences": [
+        "c_a13_c1",
+        "c_a43_c2"
+      ],
+      "options": [
+        {
+          "texte": "Demander aux personnels de fermer les volets/fenêtres et de couper tous les interrupteurs avant de sortir afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Consignes techniques colis/véhicule suspect",
+          "feedback": "VETO SÉCURITÉ : ne jamais actionner d'interrupteurs et privilégier l'ouverture des fenêtres (effet de souffle)."
+        },
+        {
+          "texte": "Hall des Urgences, étages supérieurs et bâtiments adjacents dans le rayon de 100 à 200 m, fenêtres ouvertes si possible pour limiter l'effet de souffle et sans toucher aux interrupteurs.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Application exhaustive des zones prioritaires et des consignes de sécurité."
+        },
+        {
+          "texte": "Évacuer uniquement le hall du rez-de-chaussée sans prévenir les étages au-dessus.",
+          "points": 1,
+          "vetoJuridique": false,
+          "feedback": "Incomplet : les étages supérieurs directement exposés à la verrière doivent impérativement être évacués."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Ordre de la procédure globale",
+      "enonce": "Quel est l'ordre réglementaire exact de la procédure appliquée au véhicule suspect ?",
+      "competences": [
+        "c_a43_c2",
+        "c_a14_c3"
+      ],
+      "options": [
+        {
+          "texte": "1. FOUILLE DU COFFRE → 2. ANNONCE MICRO → 3. FOURRIÈRE.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Procédure Véhicule suspect",
+          "feedback": "VETO SÉCURITÉ : confusion totale entre véhicule gênant et véhicule suspect."
+        },
+        {
+          "texte": "1. ISOLER (≥ 100 m, non-approche) → 2. ALERTER (17 + direction à distance) → 3. ÉVACUER → 4. ATTENDRE les démineurs.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Séquence complète et exacte."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Information au 17 & Coordination",
+      "enonce": "Quelles informations sont indispensables lors de votre appel au 17 depuis la zone sécurisée ?",
+      "competences": [
+        "c_a13_c3",
+        "c_a41_c6"
+      ],
+      "options": [
+        {
+          "texte": "Adresse précise du centre hospitalier, localisation exacte, heure de découverte (14h45), description, raisons de suspicion, périmètre 100 m et nombre estimé de personnes à évacuer.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Transmission complète permettant l'engagement immédiat de la police et du déminage."
+        },
+        {
+          "texte": "Dire uniquement « Il y a une voiture mal garée aux Urgences, envoyez la police ».",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Totalement insuffisant : l'opérateur ne comprendrait pas la nature explosive potentielle."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Protection des tiers & Vidéoprotection",
+      "enonce": "Pendant l'attente des forces de l'ordre et des démineurs, des visiteurs s'approchent de la barrière du périmètre de 100 m pour filmer la camionnette. Que faites-vous ?",
+      "competences": [
+        "c_a42_c1",
+        "c_a14_c3"
+      ],
+      "options": [
+        {
+          "texte": "Les laisser approcher jusqu'à 40 mètres tant qu'ils ne touchent pas la camionnette en considérant que la situation sur place autorise exceptionnellement cette dérogation interne.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Dangereux : le périmètre de 100 m minimum est strictement infranchissable."
+        },
+        {
+          "texte": "Faire respecter fermement la consigne de non-approche au-delà des 100 m, diriger les visiteurs vers une zone sûre et demander au PCS d'isoler les images vidéo montrant l'arrivée du conducteur de ZZ-904-BR.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Posture Expert : protection active des tiers et préservation des preuves vidéo pour les enquêteurs."
+        }
+      ]
+    }
+  ]
+}

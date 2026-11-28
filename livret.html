@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <script>(function(){var s=localStorage.getItem("pfmp-theme");var p=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(s==="dark"||(s!=="light"&&p)){document.documentElement.setAttribute("data-theme","dark");}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Livret d'évaluation — Bac Pro Métiers de la Sécurité</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;500;600;700&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/livret.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+  <div id="sticky-bar">
+    <div class="sticky-logo">ARAGO SÉCURITÉ</div>
+    <div class="sticky-section">
+      <span class="sticky-label">Progression</span>
+      <div class="sticky-bar-track"><div class="sticky-bar-fill" id="stickyBar"></div></div>
+      <span class="sticky-pct"><span id="stickyPct">0</span>%</span>
+    </div>
+    <div class="sticky-section">
+      <span class="sticky-label">Note proposée</span>
+      <span class="sticky-note" id="stickyNote">—</span>
+      <span class="sticky-label">/ 20</span>
+    </div>
+    <div class="sticky-section">
+      <span class="sticky-label">Mention</span>
+      <span class="sticky-mention" id="stickyMention">—</span>
+    </div>
+  </div>
+
+  <div id="file-protocol-warning"></div>
+<header class="site-header">
+  <div class="logo-badge">APS</div>
+  <div class="header-text">
+    <h1>ARAGO SÉCURITÉ — PLATEFORME BPMS</h1>
+    <p>Bac Pro Métiers de la Sécurité &nbsp;·&nbsp; Lycée François Arago &nbsp;·&nbsp; Promotion « Prévoir ou Subir »</p>
+  </div>
+  <div class="header-badge">Formation &amp; Livret</div>
+</header>
+<nav class="platform-nav">
+  <div class="nav-links">
+    <a class="nav-link " href="index.html">Tableau de bord &amp; Modules</a>
+    <a class="nav-link active" href="livret.html">Livret d'évaluation (46 comp.)</a>
+  </div>
+  <div class="nav-actions">
+    <button type="button" class="nav-btn" id="btn-export-json">💾 Sauvegarder dossier (.json)</button>
+    <button type="button" class="nav-btn" id="btn-import-json">📂 Charger dossier</button>
+    <button type="button" class="nav-btn nav-btn-danger" id="btn-reset-all" title="Effacer tous les modules effectués et la fiche de compétences">🔄 Remise à 0</button>
+    <button type="button" class="nav-btn" id="btn-logout-home" title="Revenir à la page d'accueil / changer d'élève">👤 Accueil</button>
+    <input type="file" id="input-import-json" accept="application/json" style="display:none;">
+  </div>
+</nav>
+
+
+  <main>
+    <div class="section-title">Identification</div>
+    <div class="identity-card">
+      <div class="field-group">
+        <label>Nom de l'élève évalué</label>
+        <input type="text" id="nom_eleve" placeholder="Nom et prénom de l'élève">
+      </div>
+      <div class="field-group">
+        <label>Classe</label>
+        <input type="text" id="classe_eleve" placeholder="1BPMS / TBPMS">
+      </div>
+      <div class="field-group">
+        <label>Entreprise / Service de sécurité · sûreté</label>
+        <input type="text" id="nom_entreprise" placeholder="Nom de l'entreprise ou du service">
+      </div>
+      <div class="field-group">
+        <label>Nom du tuteur / enseignant évaluateur</label>
+        <input type="text" id="nom_tuteur" placeholder="Nom et prénom de l'évaluateur">
+      </div>
+      <div class="field-group">
+        <label>Numéro de téléphone du tuteur</label>
+        <input type="tel" id="tel_tuteur" placeholder="06 XX XX XX XX">
+      </div>
+    </div>
+
+    <div class="legend">
+      <div class="legend-item"><div class="legend-dot" style="background:var(--red)"></div><span style="color:var(--red)">- - &nbsp;<strong>Débutant</strong> &nbsp;<em>(4 pts)</em></span></div>
+      <div class="legend-item"><div class="legend-dot" style="background:var(--orange)"></div><span style="color:var(--orange)">- + &nbsp;<strong>Fonctionnel</strong> &nbsp;<em>(8 pts)</em></span></div>
+      <div class="legend-item"><div class="legend-dot" style="background:var(--green)"></div><span style="color:var(--green)">+ &nbsp;&nbsp;<strong>Maîtrise</strong> &nbsp;<em>(15 pts)</em></span></div>
+      <div class="legend-item"><div class="legend-dot" style="background:var(--green2)"></div><span style="color:var(--green2)">++ &nbsp;<strong>Expert</strong> &nbsp;<em>(20 pts)</em></span></div>
+      <div class="legend-item"><div class="legend-dot" style="background:#b0ada8;clip-path:none;border-radius:2px;"></div><span style="color:var(--text-muted)">N/E &nbsp;<strong>Non Évalué</strong></span></div>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-label">Progression globale du livret (synchronisée avec les modules de formation)</div>
+      <div class="progress-bar-outer"><div class="progress-bar-inner" id="progressBar"></div></div>
+      <div class="progress-pct"><span id="progressPct">0</span>%</div>
+    </div>
+
+    <div id="livret-fonctions-root"></div>
+
+    <div class="proc-panel-block" id="livret-procedures-block">
+      <div class="proc-panel-header">
+        <span>📋 Fiches de procédure réalisées par l'élève (Consultation enseignant)</span>
+        <span style="font-family:var(--font-cond);font-size:11px;letter-spacing:1.5px;opacity:0.85;" id="proc-count-badge">0 fiche(s)</span>
+      </div>
+      <div class="proc-cards-wrap" id="livret-procedures-root">
+        <div style="font-size:13px;color:var(--text-muted);font-style:italic;">Aucune fiche de procédure réalisée pour le moment. Les parcours « Livre dont vous êtes le Héros » et les écrits de l'élève apparaîtront automatiquement ici.</div>
+      </div>
+    </div>
+
+    <div class="appre-block">
+      <div class="appre-header">Compilation des appréciations et validations modules</div>
+      <div class="appre-grid">
+        <div class="appre-item">
+          <div class="appre-item-label">Fonction 1 — Sécurité espaces publics/privés<span class="appre-note-badge" id="appBadge_f1">—</span></div>
+          <div class="appre-text empty" id="appText_f1">Aucun commentaire saisi.</div>
+        </div>
+        <div class="appre-item">
+          <div class="appre-item-label">Fonction 2 — Sécurité incendie<span class="appre-note-badge" id="appBadge_f2">—</span></div>
+          <div class="appre-text empty" id="appText_f2">Aucun commentaire saisi.</div>
+        </div>
+        <div class="appre-item">
+          <div class="appre-item-label">Fonction 3 — Secours à personne<span class="appre-note-badge" id="appBadge_f3">—</span></div>
+          <div class="appre-text empty" id="appText_f3">Aucun commentaire saisi.</div>
+        </div>
+        <div class="appre-item">
+          <div class="appre-item-label">Fonction 4 — Prévention &amp; protection<span class="appre-note-badge" id="appBadge_f4">—</span></div>
+          <div class="appre-text empty" id="appText_f4">Aucun commentaire saisi.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-title">Synthèse de l'évaluation</div>
+    <div class="note-panel">
+      <div class="note-box">
+        <div class="note-label">Note proposée par le livret</div>
+        <div class="note-value" id="noteCalc">—</div>
+        <div class="note-sub">sur 20 · <span id="nbEval">0</span> critère(s) évalué(s)</div>
+      </div>
+      <div class="note-box">
+        <div class="note-label">Mention correspondante</div>
+        <div class="mention-box" id="mentionCalc">—</div>
+        <div class="note-sub" id="mentionDetail">Évaluez les critères ou validez un module</div>
+      </div>
+      <div class="note-tuteur-wrap">
+        <label>Note attribuée par le tuteur / enseignant (/ 20)</label>
+        <input type="number" id="noteTuteur" min="0" max="20" step="0.5" placeholder="—">
+        <div style="font-family:var(--font-cond);font-size:12px;color:var(--text-muted);">
+          L'évaluateur peut ajuster manuellement la note finale
+        </div>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" onclick="window.Arago.LivretView.triggerExport('pdf')">📄 Télécharger le Livret en PDF</button>
+      <button type="button" class="btn btn-secondary" onclick="window.Arago.LivretView.triggerExport('mail')">✉ Compte rendu HTML &amp; Envoi mail</button>
+    </div>
+
+    <div id="modal-ne" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-box">
+        <div class="modal-title" id="modal-title">⚠ Évaluation incomplète</div>
+        <div class="modal-body">
+          Certaines compétences n'ont pas encore été positionnées. Vous pouvez les passer automatiquement en <strong>N/E — Non Évalué</strong> avant d'exporter le livret.
+        </div>
+        <div class="modal-count">
+          <strong id="modal-ne-count">0</strong>
+          <span>compétence(s) sans positionnement</span>
+        </div>
+        <div class="modal-btns">
+          <button type="button" class="btn btn-primary" onclick="window.Arago.LivretView.completerNE()">Compléter en N/E et exporter</button>
+          <button type="button" class="btn btn-secondary" onclick="window.Arago.LivretView.envoyerDirectement()">Exporter tel quel</button>
+          <button type="button" class="btn btn-secondary" onclick="window.Arago.LivretView.fermerModal()">Annuler</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+  Arago Sécurité · Lycée François Arago · Bac Pro Métiers de la Sécurité · Promotion « Prévoir ou Subir »
+</footer>
+<div id="theme-toggle-wrap">
+  <div id="theme-toggle" onclick="toggleTheme()" role="switch" aria-checked="false" aria-label="Basculer mode sombre/clair" title="Mode sombre / Mode clair"></div>
+  <span class="toggle-label" id="toggle-label">Mode clair</span>
+</div>
+<div id="toast"></div>
+
+
+  <script src="js/core/config.js"></script>
+  <script src="js/core/auth.js"></script>
+  <script src="js/core/theme.js"></script>
+  <script src="js/core/store.js"></script>
+  <script src="js/core/livret-sync.js"></script>
+  <script src="js/core/procedure-sheet.js"></script>
+  <script src="js/core/module-pdf-export.js"></script>
+  <script src="js/views/pdf-export.js"></script>
+  <script src="js/views/livret-view.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function(){ window.Arago.LivretView.init(); });</script>
+</body>
+</html>

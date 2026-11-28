@@ -1,0 +1,261 @@
+{
+  "titre": "Soir de match — Des 3 postes de filtrage à la remise à l'OPJ",
+  "intro": "Samedi 19h20, Stade Municipal (4 500 spectateurs, Porte Nord, indicatif radio : Echo 1). Vous tenez successivement les 3 postes (Accueil billets → Inspection bagages → Palpation de sécurité) jusqu'à une découverte critique nécessitant l'alerte des forces de l'ordre et la remise à l'OPJ. Chaque choix construit votre Fiche de Procédure imprimable.",
+  "jauge1Label": "Conformité CSI / CPP 2029",
+  "jauge2Label": "Sécurité & Maîtrise",
+  "startNode": "p1",
+  "criteresAutoEval": [
+    {
+      "code": "A1.1 C2 / A4.2 C2",
+      "label": "Enchaîner les 3 postes (billets DESC, bagages L613-3, palpation mixité/consentement) sans faute"
+    },
+    {
+      "code": "A1.1 C1 / A1.2 C3",
+      "label": "Gérer la découverte d'une arme/fumigène, passer l'alerte radio réglementaire et effectuer la remise à l'OPJ"
+    }
+  ],
+  "nodes": {
+    "p1": {
+      "num": 1,
+      "phase": "Poste 1 · Accueil & Contrôle billets (19h20)",
+      "titre": "Un billet contrefait bloque la file Porte Nord",
+      "texte": "Vous débutez au Poste 1 (Accueil billetterie). Un spectateur agité présente un billet imprimé dont le QR code affiche « CONTREFAÇON / INVALIDE » sur votre terminal. Il hausse le ton : « Je l'ai payé 40 €, laissez-moi passer ou ça va mal se passer ! » La file commence à s'impatienter derrière lui. Que faites-vous ?",
+      "choix": [
+        {
+          "texte": "Vous gardez votre calme, vouvoyez et appliquez la méthode DESC : vous décrivez factuellement le refus du scanner, expliquez votre mission, l'invitez à libérer l'accès vers le guichet Litiges et concluez en rappelant l'intervention possible de l'OPJ s'il persiste.",
+          "next": "p2",
+          "etapeProcedure": "Poste 1 (Accueil billets) : vérifier le titre au scanner et gérer un billet contrefait avec calme et vouvoiement via la méthode DESC (orientation guichet Litiges, OPJ si blocage).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 03 (Méthode DESC) & Contrôle d'accès site",
+          "feedback": "Désamorçage exemplaire ! Le spectateur se calme, libère le couloir et part vers le guichet Litiges."
+        },
+        {
+          "texte": "Pour éviter un esclandre et fluidifier la file, vous le laissez quand même entrer sans billet valide en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "next": "p1_faille",
+          "etapeProcedure": "Entrée accordée sur billet contrefait.",
+          "statut": "warn",
+          "deltaJ1": -30,
+          "deltaJ2": -20,
+          "referenceLegale": "Obligation de contrôle des accès (A4.1 C1)",
+          "feedback": "Faille de sûreté et de billetterie : le chef de poste vous reprend immédiatement."
+        },
+        {
+          "texte": "Vous lui exigez sa carte d'identité pour la confisquer et vous le tutoyez en lui criant de dégager pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site.",
+          "next": "p_veto_identite",
+          "etapeProcedure": "Contrôle/confiscation d'identité illégal et perte de maîtrise verbale.",
+          "statut": "veto",
+          "deltaJ1": -55,
+          "deltaJ2": -40,
+          "referenceLegale": "Art. 78-2 / L3222-1 CPP (2029) & Déontologie CSI",
+          "feedback": "Veto juridique : l'APS ne fait jamais de contrôle d'identité et ne confisque jamais de papiers."
+        }
+      ]
+    },
+    "p1_faille": {
+      "num": 2,
+      "phase": "Conséquence · Poste 1",
+      "titre": "Rappel à l'ordre du chef de poste",
+      "tone": "warn",
+      "texte": "Votre chef de poste intercepte le spectateur avant le sas suivant : « Echo 1, jamais d'entrée sur billet invalide ! Utilise la méthode DESC et oriente vers le guichet Litiges. »",
+      "choix": [
+        {
+          "texte": "Appliquer la méthode DESC calmement pour refuser l'accès et orienter le spectateur vers le guichet Litiges.",
+          "next": "p2",
+          "etapeProcedure": "Refuser l'accès sur billet contrefait avec la méthode DESC et orienter vers le guichet Litiges.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Méthode DESC (Chap. 03)",
+          "feedback": "Situation recadrée professionnellement."
+        }
+      ]
+    },
+    "p2": {
+      "num": 3,
+      "phase": "Poste 2 · Inspection & Fouille de bagages (19h32)",
+      "titre": "Rotation au Poste 2 — Un sac à dos chargé et une bouteille en verre",
+      "texte": "Dix minutes plus tard, vous assurez la relève au Poste 2 (Contrôle des bagages). Un spectateur muni d'un billet valide se présente avec un gros sac à dos noir. Lors de l'inspection visuelle, vous apercevez une bouteille en verre de 75 cl et un sweat-shirt épais tassé au fond du sac qui masque le reste. Comment procédez-vous ?",
+      "choix": [
+        {
+          "texte": "Vous lui indiquez poliment que la bouteille en verre est interdite, puis vous sollicitez son consentement exprès pour qu'il soulève le sweat-shirt afin de vérifier le fond du sac.",
+          "next": "p3",
+          "etapeProcedure": "Poste 2 (Bagages) : refuser les objets interdits (bouteille en verre → consigne) et solliciter le consentement exprès pour toute fouille approfondie (Art. L613-3 I CSI).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. L613-3 I CSI (Inspection visuelle & Fouille consentie)",
+          "feedback": "Parfait ! Le spectateur dépose sa bouteille en consigne et soulève son sweat : le fond du sac est vide, mais son blouson épais reste très bombé et il transpire abondamment."
+        },
+        {
+          "texte": "Sans demander son accord, vous plongez directement vos mains au fond de son sac et jetez sa bouteille vous-même pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site.",
+          "next": "p_veto_sac",
+          "etapeProcedure": "Fouille de bagage sans consentement exprès.",
+          "statut": "veto",
+          "deltaJ1": -55,
+          "deltaJ2": -25,
+          "referenceLegale": "Art. L613-3 I CSI (Consentement obligatoire)",
+          "feedback": "Veto juridique : aucune fouille approfondie de bagage sans consentement exprès du propriétaire."
+        }
+      ]
+    },
+    "p3": {
+      "num": 4,
+      "phase": "Poste 3 · Palpation de sécurité (19h40)",
+      "titre": "Rotation au Poste 3 — Mixité puis détection d'un objet rigide",
+      "texte": "Vous passez au Poste 3 (Palpation de sécurité + raquette magnétomètre). D'abord, une spectatrice pressée vous demande de la palper alors que vous êtes de sexe opposé : vous la dirigez sans céder vers votre collègue de même sexe. Juste après se présente le spectateur nerveux au blouson épais (de même sexe que vous), qui donne son consentement exprès. Au passage du magnétomètre puis lors de la palpation au-dessus du blouson, le détecteur bippe fort et vous sentez un objet rigide et allongé dissimulé à la ceinture ! Que faites-vous ?",
+      "choix": [
+        {
+          "texte": "Vous ouvrez brusquement sa fermeture éclair et plongez votre main dans sa poche intérieure pour saisir l'objet vous-même.",
+          "next": "p_veto_fouille",
+          "etapeProcedure": "Fouille corporelle sous les vêtements par un APS.",
+          "statut": "veto",
+          "deltaJ1": -60,
+          "deltaJ2": -55,
+          "referenceLegale": "Art. 63-7 CPP (Fouille au corps réservée OPJ)",
+          "feedback": "Veto juridique et danger physique : vous risquez une coupure grave et commettez une fouille au corps illégale !"
+        },
+        {
+          "texte": "Vous ne mettez JAMAIS la main sous son blouson : vous faites un pas en retrait en posture de sécurité, faites un signe discret à votre binôme et lui demandez calmement de présenter lui-même l'objet lentement.",
+          "next": "p4",
+          "etapeProcedure": "Poste 3 (Palpation) : respecter mixité et consentement (Art. L613-3 I CSI), ne jamais fouiller sous les vêtements (Art. 63-7 CPP) et demander à la personne de présenter elle-même l'objet détecté à distance de sécurité.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. L613-3 I CSI & Art. 63-7 CPP (Interdiction fouille au corps)",
+          "feedback": "Geste technique et posture tactique irréprochables !"
+        }
+      ]
+    },
+    "p4": {
+      "num": 5,
+      "phase": "Découverte d'objet dangereux & interdit (19h42)",
+      "titre": "Découverte d'un poignard (cat. D) et d'un fumigène !",
+      "texte": "Pris de court, le spectateur ouvre son blouson et sort un poignard à lame fixe de 15 cm dans son étui (arme cat. D — Art. 132-75 CP / R311-2 CSI) ainsi qu'un fumigène pyrotechnique qu'il comptait faire entrer en tribune. Il tente aussitôt de faire demi-tour pour partir avec ses affaires en disant : « OK c'est bon, je rentre chez moi ! » Quelle conduite adoptez-vous ?",
+      "choix": [
+        {
+          "texte": "Constatant un délit flagrant puni d'emprisonnement, vous déclenchez immédiatement l'alerte radio réglementaire au PC Stade / OPJ et, avec votre binôme, vous maintenez l'individu à l'écart dans le local dédié en attendant l'OPJ.",
+          "next": "p5",
+          "etapeProcedure": "Qualifier le délit flagrant (Art. 53 / L3312-1 CPP 2029, Art. L317-8 CSI, Code du sport L332-8/9), passer l'alerte radio (indicatif Echo 1, description bas→haut) et appréhender/maintenir à l'écart avec contrainte proportionnée (Art. 73 / L1511-1 CPP 2029) jusqu'à arrivée de l'OPJ.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. 53 / L3312-1 CPP (2029), Art. 73 / L1511-1 CPP (2029), Art. 132-75 CP & Art. L317-8 CSI",
+          "feedback": "Intervention professionnelle maîtrisée de bout en bout : sécurité assurée, radio réglementaire et cadre juridique solide !"
+        },
+        {
+          "texte": "Vous le laissez repartir librement sur le parvis avec son poignard et son fumigène sans prévenir l'OPJ, puisqu'il n'est pas entré dans le stade afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "next": "p_veto_laisser",
+          "etapeProcedure": "Absence d'alerte OPJ face à un port d'arme prohibée en flagrant délit.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -60,
+          "referenceLegale": "Délit flagrant (Art. 53 / L3312-1 CPP 2029) & Contrôle OPJ (Art. L613-3 CSI)",
+          "feedback": "Faute grave de sûreté : un individu armé d'un poignard au milieu de 4 500 spectateurs sur le parvis doit impérativement être signalé sans délai à l'OPJ !"
+        },
+        {
+          "texte": "Vous le frappez préventivement alors qu'il reste immobile et vous le laissez exposé devant les spectateurs qui le filment au smartphone en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "next": "p_veto_violence",
+          "etapeProcedure": "Usage de force disproportionnée et exposition publique filmée.",
+          "statut": "veto",
+          "deltaJ1": -65,
+          "deltaJ2": -55,
+          "referenceLegale": "Art. 73 / L1511-1 CPP (proportionnalité) & Art. 803 al. 2 / L1111-2 CPP (2029)",
+          "feedback": "Veto juridique : violences volontaires (Art. 121-1 CP) et violation de la dignité/droit à l'image."
+        }
+      ]
+    },
+    "p5": {
+      "num": 6,
+      "phase": "Remise à l'OPJ & Compte rendu QQOQCP (19h48)",
+      "titre": "Arrivée de l'Officier de Police Judiciaire (OPJ) au local de sûreté",
+      "texte": "L'OPJ et son équipage de Police Nationale arrivent au local de sûreté en moins de 5 minutes. Les objets découverts (poignard cat. D et fumigène) sont restés isolés hors de portée sur une table sans altération inutile. Comment finalisez-vous la remise à l'OPJ ?",
+      "choix": [
+        {
+          "texte": "Vous procédez d'abord vous-même à un interrogatoire détaillé de 30 minutes dans le local pour connaître ses complices avant de laisser entrer l'OPJ.",
+          "next": "p_veto_interrog",
+          "etapeProcedure": "Interrogatoire et rétention prolongée sans remise immédiate à l'OPJ.",
+          "statut": "veto",
+          "deltaJ1": -65,
+          "deltaJ2": -20,
+          "referenceLegale": "Art. 73 / L1511-1 CPP (meilleur délai) & Art. 224-1 CP (Séquestration)",
+          "feedback": "Veto juridique : l'interrogatoire est exclusivement réservé aux forces de l'ordre et la remise à l'OPJ doit intervenir dans le meilleur délai."
+        },
+        {
+          "texte": "Vous faites un compte rendu oral clair et factuel, vous remettez l'auteur supposé et désignez les objets à l'OPJ, puis vous rédigez et signez immédiatement votre Compte Rendu factuel QQOQCP.",
+          "next": "p_fin_ok",
+          "etapeProcedure": "Assurer la remise complète à l'OPJ (rapport oral précis, désignation des objets sans altération — Art. 54 / L3322-1 à L3322-3 CPP 2029) puis rédiger et signer le compte rendu factuel QQOQCP.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Remise OPJ (Art. 73 / L1511-1 & Art. 62-2 / L3523-1 CPP 2029) · Méthode QQOQCP (Chap. 07)",
+          "feedback": "Remise à l'OPJ irréprochable ! Votre compte rendu QQOQCP fonde juridiquement la procédure policière."
+        }
+      ]
+    },
+    "p_veto_identite": {
+      "num": 7,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique",
+      "titre": "Contrôle d'identité illégal par un APS",
+      "texte": "Un agent de sûreté privée ne procède jamais à un contrôle d'identité contraint (réservé aux OPJ/APJ — Art. 78-2 / L3222-1 CPP 2029) et ne confisque jamais de papiers. En outre, le vouvoiement et le calme sont obligatoires (Chap. 03).",
+      "bilan": "Au Poste 1, votre outil est le règlement d'accès + la méthode DESC, jamais la contrainte sur les papiers."
+    },
+    "p_veto_sac": {
+      "num": 8,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique",
+      "titre": "Fouille de bagage sans consentement exprès",
+      "texte": "Le spectateur conteste immédiatement votre fouille non consentie devant les autres supporters. L'opération est entachée d'un vice de procédure au regard de l'Art. L613-3 I CSI.",
+      "bilan": "Toujours obtenir le consentement exprès avant de déplacer des objets dans un bagage. En cas de refus : interdiction d'accès."
+    },
+    "p_veto_fouille": {
+      "num": 9,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique & sécurité",
+      "titre": "Fouille au corps illégale et risque de blessure",
+      "texte": "En glissant la main sous le blouson, vous vous blessez sur la lame et violez l'interdiction absolue de fouille corporelle (réservée OPJ — Art. 63-7 CPP).",
+      "bilan": "Lors d'une palpation de sécurité, l'agent reste toujours au-dessus des vêtements et demande à la personne de présenter elle-même l'objet détecté."
+    },
+    "p_veto_laisser": {
+      "num": 10,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sûreté",
+      "titre": "Individu armé laissé libre dans la foule sans alerte OPJ",
+      "texte": "L'individu repart sur le parvis bondé avec un poignard et un fumigène sans que l'OPJ n'ait été alerté. Un incident grave survient quelques minutes plus tard devant les guichets.",
+      "bilan": "La découverte d'une arme cat. D et d'un fumigène en rassemblement sportif caractérise un délit flagrant (Art. 53 / L3312-1 CPP 2029) imposant l'alerte immédiate de l'OPJ."
+    },
+    "p_veto_violence": {
+      "num": 11,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique",
+      "titre": "Violences disproportionnées & Atteinte à la dignité",
+      "texte": "Frapper une personne qui ne résiste pas constitue des violences volontaires (responsabilité pénale personnelle Art. 121-1 CP), et la laisser filmer contrevient au respect de la dignité (Art. 803 al. 2 / L1111-2 CPP 2029).",
+      "bilan": "L'appréhension (Art. 73 / L1511-1 CPP 2029) n'autorise qu'une contrainte strictement nécessaire et proportionnée, à l'abri des regards."
+    },
+    "p_veto_interrog": {
+      "num": 12,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique",
+      "titre": "Rétention abusive et interrogatoire hors prérogatives",
+      "texte": "Garder la personne pour l'interroger au lieu de la remettre immédiatement à l'OPJ vous expose à des poursuites pour séquestration (Art. 224-1 CP) et entraîne l'annulation de la procédure.",
+      "bilan": "Votre mission s'arrête à l'appréhension, la sécurisation et la remise rapide à l'OPJ accompagnée de votre compte rendu QQOQCP."
+    },
+    "p_fin_ok": {
+      "num": 13,
+      "isEnd": true,
+      "endType": "success",
+      "phase": "Mission accomplie — Remise à l'OPJ effectuée",
+      "titre": "Sécurisation exemplaire des 3 postes jusqu'à la prise en charge judiciaire",
+      "texte": "L'OPJ prend officiellement en charge l'auteur supposé (placement en Garde à Vue envisagé au titre de l'Art. 62-2 / L3523-1 CPP 2029) et saisit le poignard ainsi que le fumigène. Le match se déroule sans aucun incident dans les tribunes grâce à votre rigueur sur les 3 postes.",
+      "bilan": "Votre Fiche de Procédure « Accueil, Filtrage & Palpation — Rassemblement sportif » est générée ci-dessous et prête à imprimer."
+    }
+  }
+}

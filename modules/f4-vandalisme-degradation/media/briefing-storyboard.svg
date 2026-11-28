@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Séquencier visuel — Acte de vandalisme / Dégradation nocturne">
+  <rect width="900" height="540" fill="#f7f5f0"/>
+  <rect x="0" y="0" width="900" height="58" fill="#1a1a1a"/>
+  <rect x="0" y="55" width="900" height="3" fill="#8a3020"/>
+  <text x="24" y="29" font-family="Barlow Condensed,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#ffffff">Séquencier visuel — Acte de vandalisme / Dégradation nocturne</text>
+  <text x="24" y="47" font-family="Barlow,Arial,sans-serif" font-size="12" fill="#cbd5e1">Constat multi-angles → Zone verre brisé → Vidéo arrière → Croisement témoin &amp; Plainte</text>
+  <text x="876" y="34" text-anchor="end" font-family="Barlow Condensed,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#94a3b8">ARAGO SÉCURITÉ · SVG</text>
+  
+  <g>
+    <rect x="22" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="76" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="22" y="102" width="418" height="10" fill="#8a3020"/>
+    <text x="36" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">1. CONSTAT MATINAL</text>
+    <text x="426" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">06h50</text>
+    
+    <rect x="36" y="130" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,181)">
+          <polygon points="0,-25 28,22 -28,22" fill="#8a3020" opacity="0.18" stroke="#8a3020" stroke-width="3"/>
+          <line x1="0" y1="-10" x2="0" y2="7" stroke="#8a3020" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="0" cy="15" r="2.8" fill="#8a3020"/>
+        </g>
+    <text x="140" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Façade vitrée éventrée</text>
+    <text x="140" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Bris de deux panneaux vitrés incurvés,</text><text x="140" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">verre instable en hauteur et éclats au</text><text x="140" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">sol.</text>
+    <rect x="36" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ Baliser la zone dangereuse et alerter la maintenance AVANT nettoyage</text>
+  </g>
+  <g>
+    <rect x="460" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="76" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="460" y="102" width="418" height="10" fill="#8a3020"/>
+    <text x="474" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">2. PHOTOS &amp; TRACES</text>
+    <text x="864" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">06h55</text>
+    
+    <rect x="474" y="130" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,181)">
+          <path d="M-34,0 Q0,-24 34,0 Q0,24 -34,0 Z" fill="none" stroke="#8a3020" stroke-width="3"/>
+          <circle cx="0" cy="0" r="11" fill="#8a3020"/>
+          <circle cx="-3" cy="-3" r="3" fill="#fff"/>
+        </g>
+    <text x="578" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Clichés multi-angles sans déplacer</text>
+    <text x="578" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Plans larges/serrés, caméra dôme</text><text x="578" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">repérée, tentative d&#x27;effraction porte</text><text x="578" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">arrière.</text>
+    <rect x="474" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ Gel des indices (Art. 54/L3322-1 CPP 2029 &amp; Art. 434-4 CP)</text>
+  </g>
+  <g>
+    <rect x="22" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="306" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="22" y="332" width="418" height="10" fill="#8a3020"/>
+    <text x="36" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">3. VIDÉO PCS</text>
+    <text x="426" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">07h05</text>
+    
+    <rect x="36" y="360" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,411)">
+          <rect x="-28" y="-20" width="56" height="40" rx="3" fill="#1e293b" stroke="#8a3020" stroke-width="2.5"/>
+          <rect x="-20" y="-13" width="40" height="12" fill="#0f172a"/>
+          <circle cx="-14" cy="9" r="4" fill="#ef4444"/><circle cx="0" cy="9" r="4" fill="#f59e0b"/><circle cx="14" cy="9" r="4" fill="#22c55e"/>
+        </g>
+    <text x="140" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Séquence arrière (~02h30)</text>
+    <text x="140" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Silhouette capuche sombre filmée en</text><text x="140" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">tentative d&#x27;effraction arrière. Export</text><text x="140" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">natif…</text>
+    <rect x="36" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ RGPD &amp; Art. L251-2 CSI : aucune copie sur smartphone personnel</text>
+  </g>
+  <g>
+    <rect x="460" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="306" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="460" y="332" width="418" height="10" fill="#8a3020"/>
+    <text x="474" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">4. RAPPORT &amp; PLAINTE</text>
+    <text x="864" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">07h20</text>
+    
+    <rect x="474" y="360" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,411)">
+          <rect x="-18" y="-23" width="36" height="46" rx="2" fill="#8a3020" opacity="0.14" stroke="#8a3020" stroke-width="2.5"/>
+          <line x1="-11" y1="-12" x2="11" y2="-12" stroke="#8a3020" stroke-width="2.5"/>
+          <line x1="-11" y1="-2" x2="11" y2="-2" stroke="#8a3020" stroke-width="2.5"/>
+          <line x1="-11" y1="8" x2="5" y2="8" stroke="#8a3020" stroke-width="2.5"/>
+        </g>
+    <text x="578" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Recoupement Témoin (Serge) &amp; CR</text>
+    <text x="578" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Croisement photos + vidéo + Serge</text><text x="578" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">(02h30, cour arrière) → dossier plainte</text><text x="578" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">direction.</text>
+    <rect x="474" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ Art. 322-1 CP (3D) &amp; Art. 1240 Code Civil (indemnisation)</text>
+  </g>
+</svg>

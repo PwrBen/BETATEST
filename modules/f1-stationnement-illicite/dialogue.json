@@ -1,0 +1,205 @@
+{
+  "titre": "Double alerte sur le parking du site sensible",
+  "intro": "Cet après-midi, deux véhicules inconnus se succèdent devant l'entrée principale. Faites les bons choix paragraphe par paragraphe (§) pour distinguer véhicule gênant et véhicule suspect et générer votre Fiche de Procédure.",
+  "jauge1Label": "Procédure & Code de la route",
+  "jauge2Label": "Sécurité (Non-approche / 100 m)",
+  "startNode": "p1",
+  "criteresAutoEval": [
+    {
+      "code": "A1.4 C1 / A4.1 C1",
+      "label": "Effectuer la vérification initiale complète (plaque, marque, couleur, liste blanche, suspicion)"
+    },
+    {
+      "code": "A1.4 C2 / A4.2 C1",
+      "label": "Gérer un véhicule gênant (annonce micro → fourrière) et basculer en procédure Colis suspect (≥100 m) pour un véhicule suspect"
+    }
+  ],
+  "nodes": {
+    "p1": {
+      "num": 1,
+      "phase": "Alerte 1 · Vérification initiale",
+      "titre": "Premier véhicule mal garé devant l'Entrée principale",
+      "texte": "Lors de votre ronde intermédiaire, une Renault Mégane gris clair (CD-418-KP) est garée en travers devant l'Entrée principale. Quelle est votre toute première démarche ?",
+      "choix": [
+        {
+          "texte": "Vous relevez plaque, marque et couleur, vérifiez la liste blanche des 20 véhicules autorisés et vérifiez visuellement l'absence d'élément suspect.",
+          "next": "p2",
+          "etapeProcedure": "Effectuer la vérification initiale : relever plaque/marque/couleur, contrôler la liste blanche et vérifier l'absence ou la présence d'éléments suspects.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Procédure Stationnement illicite — Vérification initiale",
+          "feedback": "Vérification méthodique et complète : il s'agit d'un véhicule simplement gênant."
+        },
+        {
+          "texte": "Sans vérifier la liste blanche ni regarder l'habitacle, vous appelez immédiatement une dépanneuse afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "next": "p1_precipite",
+          "etapeProcedure": "Appel fourrière précipité sans vérification initiale.",
+          "statut": "warn",
+          "deltaJ1": -25,
+          "deltaJ2": -10,
+          "referenceLegale": "Vérification initiale & Graduation de la procédure",
+          "feedback": "Précipitation risquée : vous ne savez même pas si le véhicule est autorisé ou s'il présente un danger suspect !"
+        }
+      ]
+    },
+    "p1_precipite": {
+      "num": 2,
+      "phase": "Conséquence · Précipitation",
+      "titre": "Le chef de poste vous recadre",
+      "tone": "warn",
+      "texte": "Le chef de poste vous arrête avant l'appel : on ne demande jamais une fourrière sans avoir d'abord contrôlé la liste blanche, écarté tout risque suspect et tenté de joindre le propriétaire.",
+      "choix": [
+        {
+          "texte": "Reprendre la vérification initiale complète (plaque CD-418-KP, absent de la liste blanche, aucun objet suspect).",
+          "next": "p2",
+          "etapeProcedure": "Contrôler plaque/marque/couleur, liste blanche et absence d'éléments suspects.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Vérification initiale",
+          "feedback": "Procédure correctement rétablie."
+        }
+      ]
+    },
+    "p2": {
+      "num": 3,
+      "phase": "Alerte 1 · Véhicule simplement gênant",
+      "titre": "Contacter le propriétaire selon le plan du site",
+      "texte": "Le véhicule CD-418-KP n'est pas suspect mais entrave l'entrée principale. En vous appuyant sur le plan du site (Accueil principal, Points d'annonce micro, Poste de sécurité), comment agissez-vous ?",
+      "choix": [
+        {
+          "texte": "Vous posez un sabot artisanal ou bloquez le véhicule avec un chariot pour obliger le conducteur à venir s'expliquer en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "next": "p_veto_sabot",
+          "etapeProcedure": "Immobilisation illégale d'un véhicule visiteur.",
+          "statut": "veto",
+          "deltaJ1": -55,
+          "deltaJ2": -15,
+          "referenceLegale": "Art. 322-1 CP & Responsabilité civile (Art. 1240 CC) / pénale (Art. 121-1 CP)",
+          "feedback": "Veto juridique : un agent privé n'a jamais le droit d'immobiliser ou de dégrader un véhicule."
+        },
+        {
+          "texte": "Vous faites diffuser une annonce micro courtoise à l'Accueil principal et sur les parkings ; en l'absence de réponse après délai, vous informez le chef de poste pour engager la procédure fourrière et consignez en main courante.",
+          "next": "p3",
+          "etapeProcedure": "Pour un véhicule simplement gênant : tenter de contacter le propriétaire (annonce micro accueil/parkings) puis déclencher la procédure fourrière via hiérarchie/police si non-déplacement.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. R417-10 & R417-11 Code de la route (compétence OPJ/APJA — Art. 21 & 78-6 CPP / L2224-1 & L3222-3 CPP 2029) & Plan du site",
+          "feedback": "Gestion graduée et professionnelle ! Le conducteur se présente 3 minutes plus tard et déplace son véhicule."
+        }
+      ]
+    },
+    "p3": {
+      "num": 4,
+      "phase": "Alerte 2 · Levée de doute critique",
+      "titre": "Second véhicule devant le bâtiment — Peugeot AH-642-TG",
+      "texte": "Plus tard dans l'après-midi, un deuxième véhicule (Peugeot gris foncé, plaque AH-642-TG, absent de la liste blanche) est signalé tout près de la façade. En levant le doute à distance, vous apercevez à travers le pare-brise deux cartons scotchés empilés sur le tableau de bord reliés à un gros faisceau de fils multicolores ! Que faites-vous immédiatement ?",
+      "choix": [
+        {
+          "texte": "Vous appelez immédiatement la fourrière pour venir remorquer cette Peugeot suspecte loin du bâtiment, tout en restant persuadé que votre réactivité sur place suffit à éviter une procédure lourde.",
+          "next": "p_veto_fourriere",
+          "etapeProcedure": "Demande de remorquage fourrière sur un véhicule suspect.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -75,
+          "referenceLegale": "Interdiction absolue de déplacer un véhicule suspect",
+          "feedback": "Veto sécurité : ne jamais faire déplacer ni remorquer un véhicule suspect !"
+        },
+        {
+          "texte": "Vous vous collez contre la vitre passager pour photographier les fils au smartphone et vérifier si la porte est ouverte, en pensant que le contexte de terrain autorise une adaptation souple de la consigne habituelle.",
+          "next": "p_veto_approche",
+          "etapeProcedure": "Approche rapprochée et usage du smartphone contre un véhicule suspect.",
+          "statut": "veto",
+          "deltaJ1": -45,
+          "deltaJ2": -80,
+          "referenceLegale": "Consigne absolue NE PAS APPROCHER & Risque ondes GSM",
+          "feedback": "Veto sécurité absolu : exposition directe à une explosion."
+        },
+        {
+          "texte": "STOP ! NE PAS APPROCHER davantage : vous reculez immédiatement, faites reculer les passants, n'utilisez ni radio ni téléphone près du véhicule et basculez en procédure « Colis suspect ».",
+          "next": "p4",
+          "etapeProcedure": "Face à un véhicule suspect (AH-642-TG avec cartons et fils) : NE PAS APPROCHER, éloigner les tiers, proscrire radio/GSM à proximité et basculer en procédure Colis suspect.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Procédure Véhicule suspect — Consigne de non-approche",
+          "feedback": "Réflexe vital irréprochable !"
+        }
+      ]
+    },
+    "p4": {
+      "num": 5,
+      "phase": "Alerte 2 · Isolement, 17 & Évacuation",
+      "titre": "Bouclage du site et coordination des secours",
+      "texte": "Vous êtes maintenant à 120 mètres du véhicule suspect, hors de portée d'ondes. Comment finalisez-vous la procédure jusqu'à l'arrivée des spécialistes ?",
+      "choix": [
+        {
+          "texte": "Vous posez simplement deux plots à 25 mètres autour de la voiture et laissez les visiteurs entrer par la porte principale.",
+          "next": "p_veto_perim",
+          "etapeProcedure": "Périmètre insuffisant (25 m) sans évacuation.",
+          "statut": "veto",
+          "deltaJ1": -45,
+          "deltaJ2": -65,
+          "referenceLegale": "Périmètre minimum réglementaire : 100 mètres",
+          "feedback": "Veto sécurité : 25 mètres n'offrent aucune protection contre un véhicule piégé."
+        },
+        {
+          "texte": "Vous verrouillez un périmètre d'au moins 100 m en coupant les entrées véhicules, vous appelez le 17 avec toutes les infos, vous lancez l'évacuation et demandez au PCS d'isoler les caméras d'arrivée.",
+          "next": "p_fin_ok",
+          "etapeProcedure": "Délimiter un périmètre ≥100 m (barrage accès véhicules), alerter le 17 à distance, évacuer les bâtiments exposés (fenêtres ouvertes, sans interrupteurs), isoler la vidéo PCS et attendre les démineurs.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Procédure Colis suspect + Gel des lieux (Art. 54 / L3322-1 à L3322-3 CPP 2029) & Art. L613-2 CSI (périmètre)",
+          "feedback": "Gestion de crise exemplaire sur toute la ligne !"
+        }
+      ]
+    },
+    "p_veto_sabot": {
+      "num": 6,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique",
+      "titre": "Immobilisation illégale d'un véhicule",
+      "texte": "Le propriétaire revient et porte plainte pour entrave/dégradation. Un agent de sécurité privée agit uniquement par annonce, signalement et procédure fourrière encadrée.",
+      "bilan": "N'entravez et ne dégradez jamais un véhicule gênant : appliquez la procédure contact propriétaire → fourrière."
+    },
+    "p_veto_approche": {
+      "num": 7,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité absolu",
+      "titre": "Violation de la consigne de non-approche",
+      "texte": "En approchant du véhicule avec un téléphone actif, vous vous exposez directement à un déclenchement mortel.",
+      "bilan": "Dès le repérage de cartons et fils apparents : NE PAS APPROCHER, reculer immédiatement et éloigner le public."
+    },
+    "p_veto_fourriere": {
+      "num": 8,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité absolu",
+      "titre": "Erreur grave : appel fourrière sur véhicule suspect",
+      "texte": "Le moindre mouvement ou soulèvement par une dépanneuse peut déclencher le dispositif et tuer le dépanneur ainsi que les personnes à proximité.",
+      "bilan": "La fourrière concerne UNIQUEMENT les véhicules simplement gênants. Un véhicule suspect relève exclusivement du 17 et des démineurs."
+    },
+    "p_veto_perim": {
+      "num": 9,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité",
+      "titre": "Périmètre de sécurité largement insuffisant",
+      "texte": "Un rayon de 25 m laisse les usagers et l'entrée principale dans la zone létale de souffle et de projections.",
+      "bilan": "Le périmètre minimal est impérativement de 100 mètres (extensible à 200 m selon la police)."
+    },
+    "p_fin_ok": {
+      "num": 10,
+      "isEnd": true,
+      "endType": "success",
+      "phase": "Mission accomplie",
+      "titre": "Double alerte gérée sans faute",
+      "texte": "Le premier véhicule gênant a été évacué amiablement, et le second véhicule suspect est parfaitement isolé à plus de 100 m lorsque la police et les démineurs arrivent sur site avec les images PCS prêtes.",
+      "bilan": "Votre Fiche de Procédure « Stationnement illicite / Véhicule suspect » est prête ci-dessous."
+    }
+  }
+}

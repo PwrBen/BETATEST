@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Séquencier visuel — Management d&#x27;équipe &amp; Pilotage du PCS">
+  <rect width="900" height="540" fill="#f7f5f0"/>
+  <rect x="0" y="0" width="900" height="58" fill="#1a1a1a"/>
+  <rect x="0" y="55" width="900" height="3" fill="#1e5bdc"/>
+  <text x="24" y="29" font-family="Barlow Condensed,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#ffffff">Séquencier visuel — Management d&#x27;équipe &amp; Pilotage du PCS</text>
+  <text x="24" y="47" font-family="Barlow,Arial,sans-serif" font-size="12" fill="#cbd5e1">Transversal 3 Manuels (Sûreté · Incendie SSIAP 2 · Secours) — De la prise de poste au RETEX</text>
+  <text x="876" y="34" text-anchor="end" font-family="Barlow Condensed,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#94a3b8">ARAGO SÉCURITÉ · SVG</text>
+  
+  <g>
+    <rect x="22" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="76" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="22" y="102" width="418" height="10" fill="#1e5bdc"/>
+    <text x="36" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">1. PRISE DE POSTE</text>
+    <text x="426" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">13h45</text>
+    
+    <rect x="36" y="130" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,181)">
+      <circle cx="0" cy="-12" r="9" fill="#1e5bdc"/>
+      <path d="M-16,18 Q0,2 16,18 Z" fill="#1e5bdc"/>
+      <circle cx="-22" cy="-6" r="6" fill="#1e5bdc" opacity="0.65"/>
+      <circle cx="22" cy="-6" r="6" fill="#1e5bdc" opacity="0.65"/>
+    </g>
+    <text x="140" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Audit PCS, Briefing &amp; DESC</text>
+    <text x="140" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">SSI veille, trousse conforme,</text><text x="140" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">extincteurs/DAE prêts, rondes</text><text x="140" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">aléatoires,…</text>
+    <rect x="36" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ 7 verbes : Planifier, Répartir, Briefer, Contrôler, Corriger, Motiver, Protéger</text>
+  </g>
+  <g>
+    <rect x="460" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="76" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="460" y="102" width="418" height="10" fill="#1e5bdc"/>
+    <text x="474" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">2. LÉGALITÉ &amp; PEDAGO</text>
+    <text x="864" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">14h30</text>
+    
+    <rect x="474" y="130" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,181)">
+          <path d="M0,-26 L24,-16 L20,8 Q0,26 0,26 Q0,26 -20,8 L-24,-16 Z" fill="#1e5bdc" opacity="0.16" stroke="#1e5bdc" stroke-width="3"/>
+          <path d="M-9,0 L-2,8 L11,-8" fill="none" stroke="#1e5bdc" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+    <text x="578" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Ordres légaux &amp; Formation 4 temps</text>
+    <text x="578" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Refuser tout ordre illégal (121-1 CP,</text><text x="578" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">223-1 CP, 63-7 CPP, RGPD) ; former en 4</text><text x="578" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">temps…</text>
+    <rect x="474" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Expliquer → Démontrer → Faire pratiquer → Évaluer/RETEX</text>
+  </g>
+  <g>
+    <rect x="22" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="306" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="22" y="332" width="418" height="10" fill="#1e5bdc"/>
+    <text x="36" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">3. CRISE MIXTE PCS</text>
+    <text x="426" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">15h10</text>
+    
+    <rect x="36" y="360" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,411)">
+          <rect x="-28" y="-20" width="56" height="40" rx="3" fill="#1e293b" stroke="#1e5bdc" stroke-width="2.5"/>
+          <rect x="-20" y="-13" width="40" height="12" fill="#0f172a"/>
+          <circle cx="-14" cy="9" r="4" fill="#ef4444"/><circle cx="0" cy="9" r="4" fill="#f59e0b"/><circle cx="14" cy="9" r="4" fill="#22c55e"/>
+        </g>
+    <text x="140" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Rester au PCS &amp; Commander</text>
+    <text x="140" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Piloter 3 agents par radio (indicatifs)</text><text x="140" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">: Feu/Évac N2 · RCP/DAE N1 (relève 2</text><text x="140" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">min)…</text>
+    <rect x="36" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Décider, déléguer, contrôler · Encadrer CPP 2029 (73/L1511-1, 803/L1111-2)</text>
+  </g>
+  <g>
+    <rect x="460" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="306" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="460" y="332" width="418" height="10" fill="#1e5bdc"/>
+    <text x="474" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">4. RELAIS &amp; RETEX</text>
+    <text x="864" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">15h22–16h15</text>
+    
+    <rect x="474" y="360" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,411)">
+          <rect x="-18" y="-23" width="36" height="46" rx="2" fill="#1e5bdc" opacity="0.14" stroke="#1e5bdc" stroke-width="2.5"/>
+          <line x1="-11" y1="-12" x2="11" y2="-12" stroke="#1e5bdc" stroke-width="2.5"/>
+          <line x1="-11" y1="-2" x2="11" y2="-2" stroke="#1e5bdc" stroke-width="2.5"/>
+          <line x1="-11" y1="8" x2="5" y2="8" stroke="#1e5bdc" stroke-width="2.5"/>
+        </g>
+    <text x="578" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">COS / SAMU / OPJ &amp; Clôture</text>
+    <text x="578" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Passer le commandement au COS,</text><text x="578" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">reconditionner tout le matériel, CR</text><text x="578" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">QQOQCP…</text>
+    <rect x="474" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Le chef reste le plus calme et rend le site 100 % opérationnel</text>
+  </g>
+</svg>

@@ -1,0 +1,205 @@
+{
+  "titre": "Évaluation finale — Management d'équipe & Pilotage du PCS (Transversal 3 Manuels)",
+  "scenario": "Vendredi, 18h30, vous êtes Chef d'équipe (SSIAP 2 / Sûreté) au PCS d'un grand ERP (3 agents : Alpha 1, Alpha 2, Alpha 3). Vous devez faire face à plusieurs arbitrages managériaux, pédagogiques, juridiques et de gestion de crise (vidéoprotection, alarme SSI, urgence médicale, appréhension en flagrance et RETEX). Répondez aux 8 questions certificatives sans mémo puis rédigez le compte rendu QQOQCP & plan de RETEX destiné à la direction.",
+  "redactionConsigne": "Rédigez une synthèse de Compte Rendu & RETEX (QQOQCP) adressée à l'exploitant après une crise mixte survenue à 18h40 (départ de feu éteint au CO₂ au niveau 1 + malaise pris en charge par le SAMU + fausse alerte malveillante repérée en vidéoprotection) : faits chronologiques, actions de l'équipe, remise en conformité des matériels (extincteur/trousse/SSI) et action de formation d'équipe en 4 temps proposée.",
+  "redactionConfig": {
+    "titre": "Acte C (suite) — Rapport de crise QQOQCP & Plan de RETEX d'équipe",
+    "label": "Votre compte rendu hiérarchique factuel et vos propositions de RETEX / formation *",
+    "placeholder": "Vendredi à 18h40, depuis le PCS, gestion d'un départ de feu niveau 1 maîtrisé au CO₂...",
+    "resultTitre": "Votre rapport de chef d'équipe & RETEX d'évaluation",
+    "competences": [
+      "c_a41_c3",
+      "c_a41_c6",
+      "c_a24_c3"
+    ],
+    "regexRules": [
+      "18\\s*h\\s*40|18:40|pcs|niveau\\s*1|co2|co₂",
+      "samu|15|vid[eé]o|extincteur|trousse|ssi|veille|recondition",
+      "retex|formation|4\\s*temps|[eé]quipe|expliquer|d[eé]montrer|pratiquer"
+    ]
+  },
+  "questions": [
+    {
+      "acte": "Acte A — Organisation d'un PCS opérationnel & Management (A4.1 C3 & C5)",
+      "enonce": "Quels éléments caractérisent un Poste Central de Sécurité (PCS) opérationnel à la prise de poste selon les 3 manuels ?",
+      "competences": [
+        "c_a41_c3",
+        "c_a41_c5"
+      ],
+      "options": [
+        {
+          "texte": "SSI/ECS en veille sans dérangement non traité, effectif qualifié, paquetages complets, radios chargées, clés/plans/consignes à jour, trousse conforme & DAE prêt, rondes aléatoires planifiées et main courante à jour.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Check-list complète d'un chef d'équipe maîtrisant les 3 domaines (Sûreté, Incendie, Secours)."
+        },
+        {
+          "texte": "Uniquement vérifier que les écrans vidéo sont allumés, les autres vérifications ne concernant pas le chef d'équipe afin de régler l'incident rapidement en interne sans mobiliser inutilement les autorités, en estimant que cette gestion interne évite de mobiliser les secours et la direction du site.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Insuffisant : le chef de poste répond de l'opérationnalité complète du PCS et de son équipe."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Transmission des connaissances à son équipe (A4.1 C3 & C4)",
+      "enonce": "Vous planifiez un entraînement interne de 15 minutes sur la procédure radio et le maniement du DAE. Quelle démarche pédagogique appliquez-vous ?",
+      "competences": [
+        "c_a41_c3",
+        "c_a41_c4"
+      ],
+      "options": [
+        {
+          "texte": "Envoyer un PDF de 90 pages par mail sans jamais faire pratiquer les gestes.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Inefficace : en sécurité, c'est par la démonstration et la pratique répétée que l'on ancre les réflexes."
+        },
+        {
+          "texte": "Méthode pédagogique en 4 temps appuyée sur une fiche réflexe simple.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Méthode pédagogique exactement conforme au Manuel Sécurité Incendie (Chap. 12)."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Encadrement juridique & Responsabilité pénale (Art. 121-1 CP)",
+      "enonce": "Lors d'un événement tendu, un supérieur client vous demande d'ordonner à votre agent de verrouiller une issue de secours et de fouiller les poches d'un suspect. Quelle règle juridique vous impose de refuser ?",
+      "competences": [
+        "c_a41_c3",
+        "c_a12_c2"
+      ],
+      "options": [
+        {
+          "texte": "L'Article 121-1 CP, l'Art. 223-1 CP et l'Art. 63-7 CPP.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Excellente maîtrise de la responsabilité pénale du chef d'équipe."
+        },
+        {
+          "texte": "En sécurité privée, un ordre du client couvre pénalement le chef d'équipe et ses agents quoi qu'il arrive.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 121-1 CP — Nul n'est responsable pénalement que de son propre fait",
+          "feedback": "Veto pénal : un ordre manifestement illégal n'exonère jamais ni le chef ni l'agent."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Pilotage de crise au PCS & Ordres radio (A4.1 C3, C4 & C5)",
+      "enonce": "Une alarme feu est confirmée au 2e étage pendant qu'une victime fait un arrêt cardiaque au RDC. Comment commandez-vous vos 3 agents ?",
+      "competences": [
+        "c_a41_c3",
+        "c_a41_c4",
+        "c_a41_c5"
+      ],
+      "options": [
+        {
+          "texte": "Je quitte le PCS vide pour intervenir moi-même et j'appelle mes agents par leur nom de famille sur les ondes.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 12 Incendie (Rester au PCS) & Règle n°1 Radio (Indicatifs uniquement)",
+          "feedback": "Veto commandement : ne jamais abandonner le PCS en crise ni violer les règles de transmission radio."
+        },
+        {
+          "texte": "Je reste au PCS pour piloter, je transmets des ordres radio courts avec indicatifs uniquement en répartissant les 3 agents.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Pilotage de crise irréprochable : un seul chef au PCS, délégation claire et sécurité maîtrisée."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Supervision de la vidéoprotection & du RGPD (A4.1 C2)",
+      "enonce": "Au PCS, vous supervisez l'exploitation des écrans de vidéoprotection (ERP ouvert au public — Art. L251-2 CSI). Quelle pratique imposez-vous à votre équipe ?",
+      "competences": [
+        "c_a41_c2",
+        "c_a41_c3"
+      ],
+      "options": [
+        {
+          "texte": "Visionnage exclusivement pour motif professionnel, respect de la vie privée, conservation 30 jours max hors procédure, extraction sécurisée au PCS réservée aux autorités.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Déontologie et encadrement vidéoprotection parfaitement maîtrisés (Fiche 32 Sûreté & Chap. 10 Incendie)."
+        },
+        {
+          "texte": "Autoriser les agents à zoomer sur les balcons voisins pendant les heures creuses et à transférer les vidéos d'incidents sur leur téléphone personnel afin de régler l'incident rapidement en interne sans mobiliser inutilement les autorités.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. L251-3 CSI, Art. 226-1 CP (Vie privée) & RGPD",
+          "feedback": "Veto juridique et déontologique grave."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Encadrement d'une appréhension & Double codification CPP 2029",
+      "enonce": "Un de vos agents appréhende un individu en flagrant délit puni d'emprisonnement. Quelles consignes juridiques précises (CPP actuel / CPP 2029) lui rappelez-vous par radio ?",
+      "competences": [
+        "c_a12_c2",
+        "c_a41_c3"
+      ],
+      "options": [
+        {
+          "texte": "Lui dire d'interroger longuement l'individu pendant 2 heures pour lui faire avouer ses complices avant d'appeler le 17 en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 73 / L1511-1 CPP (meilleur délai) & Art. 224-1 CP (Séquestration)",
+          "feedback": "Veto juridique : l'interrogatoire est réservé aux forces de l'ordre et la remise à l'OPJ doit être immédiate."
+        },
+        {
+          "texte": "Flagrance caractérisée → contrainte strictement nécessaire et proportionnée sur l'auteur supposé, entrave uniquement si danger ou risque de fuite, isolement hors smartphones/photos, surveillance continue et remise dans le meilleur délai à l'OPJ.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Supervision juridique experte intégrant l'ensemble des évolutions du CPP 2029 !"
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Passage de relais au COS, au SAMU et à l'OPJ (A3.1 C5 & A1.2 C2)",
+      "enonce": "À l'arrivée conjointe des Sapeurs-Pompiers (COS), du SAMU et de la Police Nationale (OPJ), quelle posture adopte le chef de poste ?",
+      "competences": [
+        "c_a31_c5",
+        "c_a12_c2"
+      ],
+      "options": [
+        {
+          "texte": "Passer le commandement incendie au COS, transmettre au SAMU un bilan factuel horodaté de la RCP/DAE sans diagnostic médical, et remettre à l'OPJ l'auteur supposé, les traces gelées et les vidéos sécurisées PCS.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Coordination inter-services irréprochable sur les 3 volets."
+        },
+        {
+          "texte": "Refuser l'accès du PCS aux secours et poser un diagnostic médical pour diriger le médecin du SAMU pour éviter une escalade devant les usagers et clore la vacation sans retard de relève, en estimant que cette gestion interne évite de mobiliser les secours et la direction du site.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Posture inadaptée et dangereuse."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Clôture managériale : Reconditionnement, Compte rendu & RETEX (A4.1 C3, C6 & A2.4 C3)",
+      "enonce": "Après la crise, quelles 3 actions clôturent efficacement le management de votre équipe ?",
+      "competences": [
+        "c_a41_c3",
+        "c_a41_c6",
+        "c_a24_c3"
+      ],
+      "options": [
+        {
+          "texte": "Classer l'affaire sans rien écrire ni débriefer pour que l'équipe oublie vite le stress.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Erreur managériale et défaut de traçabilité."
+        },
+        {
+          "texte": "1) Contrôler la remise en capacité opérationnelle complète ; 2) Rendre compte oralement et par écrit à la hiérarchie ; 3) Animer un RETEX constructif et bienveillant avec l'équipe.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Clôture managériale complète garantissant la sécurité future du site et la progression de l'équipe."
+        }
+      ]
+    }
+  ]
+}

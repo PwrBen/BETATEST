@@ -1,0 +1,217 @@
+{
+  "titre": "Évaluation finale — Tournoi de rugby (6 000 spectateurs, Porte Sud)",
+  "scenario": "Dimanche, 14h45, Stade Régional (6 000 spectateurs attendus pour la finale régionale de rugby). Vous êtes affecté en rotation sur les 3 postes du sas Porte Sud (indicatif radio : Bravo 2) sous le contrôle d'un OPJ présent au PC Stade. Au cours de votre vacation, vous êtes confronté à un billet contrefait, un refus d'imagerie millimétrique, une demande de palpation non mixte et la découverte d'un couteau pliant (cat. D) et d'un fumigène sur un spectateur. Répondez aux 8 questions certificatives puis rédigez le compte rendu QQOQCP remis à l'OPJ.",
+  "redactionConsigne": "À 15h05, suite à la découverte consentie d'un couteau (arme cat. D) et d'un fumigène sur un spectateur (M. X) au Poste 3 (Porte Sud), l'OPJ (Brigadier-Chef Martin) a pris en charge l'auteur supposé à 15h12. Rédigez un compte rendu bref, factuel (méthode QQOQCP : Qui, Quoi, Quand, Où, Comment, Actions menées) et prêt à être signé pour la procédure judiciaire.",
+  "redactionConfig": {
+    "titre": "Acte C (suite) — Compte rendu factuel (Méthode QQOQCP) pour remise à l'OPJ",
+    "label": "Votre compte rendu factuel (temps du passé, aucune supposition, mention de la flagrance / remise OPJ) *",
+    "placeholder": "Dimanche à 15h05, Porte Sud (Poste 3 Palpation), lors du contrôle consenti...",
+    "resultTitre": "Votre compte rendu QQOQCP d'évaluation (Remise OPJ)",
+    "competences": [
+      "c_a11_c1",
+      "c_a41_c6"
+    ],
+    "regexRules": [
+      "15\\s*h\\s*05|15:05|porte\\s*sud|poste\\s*3",
+      "couteau|arme|fumig[eè]ne|consent",
+      "opj|15\\s*h\\s*12|15:12|martin|remis|police|l613-3|53|73"
+    ]
+  },
+  "questions": [
+    {
+      "acte": "Acte A — Cadre juridique (Art. L613-3 vs L613-2 CSI)",
+      "enonce": "Sur quel fondement légal précis repose la palpation de sécurité réalisée lors de ce match de rugby rassemblant 6 000 spectateurs ?",
+      "competences": [
+        "c_a11_c2",
+        "c_a41_c1"
+      ],
+      "options": [
+        {
+          "texte": "L'Article 78-2 / L3222-1 du CPP autorisant tout agent à pratiquer un contrôle d'identité et une fouille corporelle.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 78-2 / L3222-1 CPP (2029) & Art. 63-7 CPP",
+          "feedback": "Veto juridique : confusion grave entre contrôle/fouille policière et palpation de sécurité APS."
+        },
+        {
+          "texte": "Uniquement le règlement intérieur du club de rugby, sans besoin d'agrément CNAPS ni d'OPJ.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. L613-3 I CSI",
+          "feedback": "Veto juridique : la palpation de sécurité est strictement encadrée par la loi (agrément CNAPS + contrôle OPJ)."
+        },
+        {
+          "texte": "L'Article L613-3 I du CSI (manifestation sportive, récréative ou culturelle de plus de 300 spectateurs, agents agréés CNAPS sous contrôle d'un OPJ).",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Exact ! Le seuil légal de l'Art. L613-3 CSI est de plus de 300 spectateurs (contre un arrêté préfectoral de menace grave pour l'Art. L613-2 CSI)."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Poste 1 : Billet contrefait & Méthode DESC",
+      "enonce": "Au Poste 1, le terminal signale un billet contrefait et le spectateur s'emporte en bloquant le passage. Quelle démarche verbale appliquez-vous ?",
+      "competences": [
+        "c_a42_c2",
+        "c_a41_c1"
+      ],
+      "options": [
+        {
+          "texte": "Vouvoiement, calme et méthode DESC : décrire le refus du scanner sans jugement, exprimer l'impact sur la mission/le flux, spécifier la solution et conclure par l'appel possible à l'OPJ en cas de blocage.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Maîtrise complète de la méthode DESC (Manuel Chap. 03)."
+        },
+        {
+          "texte": "Lui dire « Vous êtes un fraudeur, donnez-moi votre carte d'identité immédiatement ! »",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Déontologie (jugement) & Art. 78-2 / L3222-1 CPP (2029)",
+          "feedback": "Veto juridique : accusation personnelle aggravant le conflit et contrôle d'identité illégal par un APS."
+        },
+        {
+          "texte": "Le laisser passer pour éviter qu'il ne crie devant les familles pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site, tout en restant persuadé que votre réactivité sur place suffit à éviter une procédure lourde.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Manquement grave au contrôle d'accès."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Poste 2 : Inspection visuelle vs Fouille de bagage",
+      "enonce": "Au Poste 2, quelle est la différence juridique exacte entre l'inspection visuelle et la fouille d'un bagage (Art. L613-3 I CSI), et que faites-vous en cas de refus ?",
+      "competences": [
+        "c_a11_c2"
+      ],
+      "options": [
+        {
+          "texte": "L'inspection visuelle consiste à regarder dans le sac sans déplacer les objets ; la fouille exige le consentement exprès du propriétaire. En cas de refus, aucune contrainte : interdiction d'accès au stade.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Distinction juridique parfaitement exacte."
+        },
+        {
+          "texte": "Si le spectateur refuse la fouille de son sac, je peux l'appréhender pour délit de refus de contrôle pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site, tout en restant persuadé que votre réactivité sur place suffit à éviter une procédure lourde.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. L613-3 CSI (Refus ≠ délit)",
+          "feedback": "Veto juridique : le refus de contrôle n'est pas un délit en soi ; il entraîne uniquement le refus d'entrée."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Poste 3 : Règle de mixité & Imagerie millimétrique",
+      "enonce": "Un spectateur refuse le portique à ondes millimétriques (L613-3 II) et, à côté, une spectatrice pressée propose à un agent masculin de la palper pour gagner du temps. Quelle double réponse est exacte ?",
+      "competences": [
+        "c_a11_c2",
+        "c_a12_c3"
+      ],
+      "options": [
+        {
+          "texte": "1) Obliger le passage au portique millimétrique ; 2) Accepter de palper la spectatrice puisqu'elle est consentante.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. L613-3 I & II CSI (Consentement & Mixité d'ordre public)",
+          "feedback": "Double veto juridique : ni contrainte sur l'imagerie millimétrique, ni dérogation possible à la règle de même sexe."
+        },
+        {
+          "texte": "1) Soumettre le spectateur à un autre contrôle affiché à l'entrée ; 2) Refuser impérativement la palpation non mixte et orienter la spectatrice vers une agente féminine.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Double conformité légale irréprochable sur l'Art. L613-3 I et II CSI."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Poste 3 : Objet rigide détecté lors de la palpation",
+      "enonce": "Lors de la palpation (au-dessus des vêtements, gants portés) d'un spectateur de même sexe, vous sentez un objet rigide sous son blouson et la raquette bippe. Quel geste appliquez-vous ?",
+      "competences": [
+        "c_a12_c4",
+        "c_a11_c2"
+      ],
+      "options": [
+        {
+          "texte": "Je maintiens ma distance de sécurité sans jamais mettre la main dans ses poches ni sous son blouson, j'alerte discrètement mon binôme et je demande à la personne de présenter elle-même l'objet.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Geste technique exemplaire conforme au manuel et à l'Art. 63-7 CPP."
+        },
+        {
+          "texte": "Je fouille directement à l'intérieur de son blouson pour confisquer l'objet afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site, tout en restant persuadé que votre réactivité sur place suffit à éviter une procédure lourde.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 63-7 CPP (Fouille corporelle réservée OPJ)",
+          "feedback": "Veto juridique & sécurité : fouille au corps illégale et risque de blessure par lame."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Communication radio réglementaire (Alerte PC / OPJ)",
+      "enonce": "Le spectateur exhibe un couteau pliant (arme cat. D — Art. 132-75 CP / R311-2 CSI) et un fumigène. Quel message radio au PC Stade respecte strictement les 3 règles d'or du manuel (Chap. 04) ?",
+      "competences": [
+        "c_a11_c1",
+        "c_a41_c4"
+      ],
+      "options": [
+        {
+          "texte": "« Allô Monsieur Dupont au PC, c'est Lucas Martin ! Il y a un fou avec un couteau à ma porte ! »",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Non conforme : violation de la Règle n°1 (noms patronymiques sur les ondes), absence de localisation précise et jugement (« un fou »)."
+        },
+        {
+          "texte": "« PC Stade de Bravo 2, je suis Porte Sud Poste 3, je vois un individu venant de présenter un couteau et un fumigène, je le maintiens à l'écart avec mon binôme et demande l'intervention immédiate de l'OPJ, parlez ! »",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Parfait : indicatif uniquement (pas de nom patronymique), structure Je suis / Je vois (bas→haut) / Je fais-Je demande, terme de procédure « Parlez »."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Qualification & Cadre légal d'appréhension (CPP Actuel / CPP 2029)",
+      "enonce": "Quel enchaînement juridique exact autorise votre maintien à disposition de l'auteur supposé jusqu'à l'arrivée de l'OPJ ?",
+      "competences": [
+        "c_a12_c1",
+        "c_a12_c3"
+      ],
+      "options": [
+        {
+          "texte": "Flagrance d'un délit puni d'emprisonnement → Droit d'appréhension avec contrainte nécessaire et proportionnée jusqu'à remise dans le meilleur délai à l'OPJ.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Maîtrise experte des « trois frères » (Flagrance → Appréhension → Entrave) dans leur double codification CPP actuel / CPP 2029 !"
+        },
+        {
+          "texte": "L'agent peut placer lui-même le spectateur en Garde à Vue pendant 24 heures dans le local du stade pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 62-2 / L3523-1 CPP (2029 — GAV réservée OPJ) & Art. 224-1 CP",
+          "feedback": "Veto juridique : seule une autorité OPJ peut décider d'une Garde à Vue."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Rôle des acteurs & Remise à l'OPJ",
+      "enonce": "À l'arrivée de l'OPJ à 15h12, où s'arrête votre rôle d'agent de sûreté et comment garantissez-vous la validité de la procédure ?",
+      "competences": [
+        "c_a12_c2",
+        "c_a41_c6"
+      ],
+      "options": [
+        {
+          "texte": "Je participe à l'audition officielle de garde à vue et je rédige le procès-verbal d'interpellation à la place de l'OPJ.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Prérogatives exclusives OPJ (CPP)",
+          "feedback": "Veto juridique : l'audition judiciaire et le PV de GAV relèvent exclusivement de l'OPJ."
+        },
+        {
+          "texte": "Ma mission s'arrête à la remise de l'auteur supposé et à la désignation des objets sans altération ; je fais un rapport oral clair puis rédige et signe un compte rendu factuel QQOQCP.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Distinction parfaite des prérogatives APS / OPJ et traçabilité judiciaire irréprochable."
+        }
+      ]
+    }
+  ]
+}

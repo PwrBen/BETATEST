@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <script>(function(){var s=localStorage.getItem("pfmp-theme");var p=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(s==="dark"||(s!=="light"&&p)){document.documentElement.setAttribute("data-theme","dark");}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil &amp; Formation — Bac Pro Métiers de la Sécurité</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;500;600;700&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+  <div id="file-protocol-warning"></div>
+  <header class="site-header">
+    <div class="logo-badge">APS</div>
+    <div class="header-text">
+      <h1>ARAGO SÉCURITÉ — PLATEFORME BPMS <span class="beta-pill">BÊTA TESTABLE</span></h1>
+      <p>Bac Pro Métiers de la Sécurité &nbsp;·&nbsp; Lycée François Arago &nbsp;·&nbsp; Promotion « Prévoir ou Subir »</p>
+    </div>
+    <div class="header-badge">Formation &amp; Livret</div>
+  </header>
+
+  <!-- ══ PAGE D'ACCUEIL / PORTAIL D'IDENTIFICATION ÉLÈVE ══ -->
+  <section id="welcome-portal" class="welcome-portal" style="display:none;">
+    <div class="welcome-card">
+      <div class="welcome-hero">
+        <h2>BIENVENUE SUR LA PLATEFORME ARAGO SÉCURITÉ</h2>
+        <p>Identifiez-vous pour démarrer votre parcours progressif (Seconde → Première → Terminale) ou déverrouillez votre fichier de sauvegarde personnel (<code>.json</code>).</p>
+      </div>
+
+      <div class="welcome-tabs">
+        <button type="button" class="welcome-tab active" data-wtab="new">🆕 Nouvelle session élève</button>
+        <button type="button" class="welcome-tab" data-wtab="load">📂 Charger ma sauvegarde (.json)</button>
+      </div>
+
+      <div class="welcome-body">
+        <!-- Onglet 1 : Création de session élève -->
+        <form id="welcome-form-new" autocomplete="off">
+          <div class="form-grid">
+            <div class="field-group">
+              <label>Nom de famille *</label>
+              <input type="text" id="w_nom" placeholder="Ex : DUPONT" required>
+            </div>
+            <div class="field-group">
+              <label>Prénom *</label>
+              <input type="text" id="w_prenom" placeholder="Ex : Lucas" required>
+            </div>
+            <div class="field-group">
+              <label>Classe *</label>
+              <select id="w_classe" required>
+                <option value="">Sélectionnez votre classe…</option>
+                <option value="2BPMS">Seconde · 2BPMS</option>
+                <option value="1BPMS">Première · 1BPMS</option>
+                <option value="TBPMS">Terminale · TBPMS</option>
+                <option value="BTS MOS">BTS MOS</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label>E-mail de votre enseignant (optionnel)</label>
+              <input type="email" id="w_mail_prof" placeholder="Ex : prenom.nom@ac-creteil.fr">
+            </div>
+            <div class="field-group">
+              <label>Mot de passe personnel (4 car. min.) *</label>
+              <div class="pwd-wrap">
+                <input type="password" id="w_pwd" placeholder="Choisissez un mot de passe" required>
+                <button type="button" class="pwd-eye" data-toggle-pwd="w_pwd" title="Afficher / masquer">👁</button>
+              </div>
+            </div>
+            <div class="field-group">
+              <label>Confirmer le mot de passe *</label>
+              <div class="pwd-wrap">
+                <input type="password" id="w_pwd2" placeholder="Retapez votre mot de passe" required>
+                <button type="button" class="pwd-eye" data-toggle-pwd="w_pwd2" title="Afficher / masquer">👁</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="w_new_err" style="margin:10px 0;"></div>
+
+          <div style="margin-top:14px;display:flex;justify-content:flex-end;">
+            <button type="submit" class="btn btn-primary">Ouvrir ma session &amp; accéder aux modules →</button>
+          </div>
+
+          <div class="welcome-security-note">
+            <strong>🔒 Protection anti-vol de sauvegarde :</strong> votre <strong>Nom</strong>, votre <strong>Prénom</strong> et votre <strong>Mot de passe</strong> servent à chiffrer et sceller votre fichier de sauvegarde (<code>.json</code>). Personne ne pourra charger ni usurper votre dossier sans connaître ces 3 identifiants exacts. Retenez bien votre mot de passe !
+          </div>
+        </form>
+
+        <!-- Onglet 2 : Chargement protégé d'une sauvegarde existante -->
+        <form id="welcome-form-load" style="display:none;" autocomplete="off">
+          <div class="form-grid">
+            <div class="field-group" style="grid-column:1/-1;">
+              <label>Fichier de sauvegarde élève (.json) *</label>
+              <input type="file" id="w_load_file" accept="application/json" required>
+            </div>
+            <div class="field-group">
+              <label>Nom de famille *</label>
+              <input type="text" id="w_load_nom" placeholder="Ex : DUPONT" required>
+            </div>
+            <div class="field-group">
+              <label>Prénom *</label>
+              <input type="text" id="w_load_prenom" placeholder="Ex : Lucas" required>
+            </div>
+            <div class="field-group" style="grid-column:1/-1;">
+              <label>Mot de passe de la sauvegarde *</label>
+              <div class="pwd-wrap">
+                <input type="password" id="w_load_pwd" placeholder="Saisissez le mot de passe défini lors de votre session" required>
+                <button type="button" class="pwd-eye" data-toggle-pwd="w_load_pwd" title="Afficher / masquer">👁</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="w_load_err" style="margin:10px 0;"></div>
+
+          <div style="margin-top:14px;display:flex;justify-content:flex-end;">
+            <button type="submit" class="btn btn-success">🔓 Déverrouiller et charger mon dossier →</button>
+          </div>
+
+          <div class="welcome-security-note">
+            <strong>🛡 Vérification d'intégrité :</strong> le fichier est déchiffré uniquement si le <strong>Nom</strong>, le <strong>Prénom</strong> et le <strong>Mot de passe</strong> correspondent exactement au propriétaire de la sauvegarde.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ TABLEAU DE BORD & CATALOGUE DES 13 MODULES (APRÈS IDENTIFICATION) ══ -->
+  <div id="dashboard-app" style="display:none;">
+    <nav class="platform-nav">
+      <div class="nav-links">
+        <a class="nav-link active" href="index.html">Tableau de bord &amp; Modules</a>
+        <a class="nav-link" href="livret.html">Livret d'évaluation (46 comp.)</a>
+      </div>
+      <div class="nav-actions">
+        <button type="button" class="nav-btn" id="btn-export-json">💾 Sauvegarder dossier (.json)</button>
+        <button type="button" class="nav-btn" id="btn-import-json">📂 Charger dossier</button>
+        <button type="button" class="nav-btn nav-btn-danger" id="btn-reset-all" title="Effacer tous les modules effectués et la fiche de compétences">🔄 Remise à 0</button>
+        <button type="button" class="nav-btn" id="btn-logout-home" title="Revenir à la page d'accueil / changer d'élève">👤 Accueil</button>
+        <input type="file" id="input-import-json" accept="application/json" style="display:none;">
+      </div>
+    </nav>
+
+    <main>
+      <div class="section-title">Profil de l'élève connecté</div>
+      <div class="identity-card">
+        <div class="field-group">
+          <label>Nom &amp; Prénom (session protégée)</label>
+          <input type="text" id="hub_nom" class="readonly-input" readonly>
+        </div>
+        <div class="field-group">
+          <label>Classe</label>
+          <input type="text" id="hub_classe" class="readonly-input" readonly>
+        </div>
+        <div class="field-group">
+          <label>N° Carte professionnelle (exercice)</label>
+          <input type="text" id="hub_carte" placeholder="Ex : CAR-077-2026-0042">
+        </div>
+        <div class="field-group">
+          <label>E-mail de votre enseignant (envoi PDF)</label>
+          <input type="email" id="hub_mail_prof" placeholder="Ex : prenom.nom@ac-creteil.fr">
+        </div>
+      </div>
+
+      <div class="section-title">Pilotage du Livret de compétences</div>
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">Avancement du livret</div>
+          <div class="kpi-val" id="kpi-progress">0%</div>
+          <div class="kpi-sub" id="kpi-comp-count">0 / 46 compétences évaluées</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Note estimée</div>
+          <div class="kpi-val" id="kpi-note">—</div>
+          <div class="kpi-sub">Barème officiel (4 / 8 / 15 / 20)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Niveau global</div>
+          <div class="kpi-val" id="kpi-mention" style="font-size:30px;">En attente</div>
+          <div class="kpi-sub"><a href="livret.html" style="text-decoration:underline;">Ouvrir le livret complet →</a></div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Modules validés</div>
+          <div class="kpi-val" id="kpi-modules">0 / 13</div>
+          <div class="kpi-sub" id="kpi-modules-sub">Catalogue de formation</div>
+        </div>
+      </div>
+
+      <div class="fonctions-grid" id="fonctions-grid"></div>
+
+      <div class="section-title">Parcours progressif sur 3 ans (Seconde → Première → Terminale)</div>
+      <div class="parcours-stepper" id="parcours-stepper"></div>
+
+      <div class="section-title">Catalogue progressif des 13 modules</div>
+      <div class="filter-bar" id="parcours-filter-bar" style="margin-bottom:8px;">
+        <button type="button" class="filter-chip active" data-tier="all">Tous les paliers (13)</button>
+        <button type="button" class="filter-chip" data-tier="seconde">Palier 1 · Seconde (APS / SSIAP 1 / PSC)</button>
+        <button type="button" class="filter-chip" data-tier="premiere">Palier 2 · Première (Confirmé / SSI / SST)</button>
+        <button type="button" class="filter-chip" data-tier="terminale">Palier 3 · Terminale (Concours / PSE2 / SSIAP 2)</button>
+      </div>
+      <div class="filter-bar" id="fonction-filter-bar">
+        <button type="button" class="filter-chip active" data-filter="all">Toutes les fonctions</button>
+        <button type="button" class="filter-chip" data-filter="f1">F1 · Espaces publics/privés</button>
+        <button type="button" class="filter-chip" data-filter="f2">F2 · Sécurité incendie</button>
+        <button type="button" class="filter-chip" data-filter="f3">F3 · Secours à personne</button>
+        <button type="button" class="filter-chip" data-filter="f4">F4 · Prévention &amp; protection</button>
+      </div>
+      <div id="modules-grid"></div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Arago Sécurité · Lycée François Arago · Bac Pro Métiers de la Sécurité · Promotion « Prévoir ou Subir »
+  </footer>
+  <div id="theme-toggle-wrap">
+    <div id="theme-toggle" onclick="toggleTheme()" role="switch" aria-checked="false" aria-label="Basculer mode sombre/clair" title="Mode sombre / Mode clair"></div>
+    <span class="toggle-label" id="toggle-label">Mode clair</span>
+  </div>
+  <div id="toast"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="js/core/config.js"></script>
+  <script src="js/core/auth.js"></script>
+  <script src="js/core/theme.js"></script>
+  <script src="js/core/store.js"></script>
+  <script src="js/core/livret-sync.js"></script>
+  <script src="js/core/procedure-sheet.js"></script>
+  <script src="js/core/module-pdf-export.js"></script>
+  <script src="js/views/dashboard.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function(){ window.Arago.Dashboard.init(); });</script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+{
+  "id": "f1-pm-stationnement-abusif",
+  "fonction": "f1",
+  "fonctionLabel": "Fonction 1 · Police Municipale / APJA — Sécurité routière (A1.4)",
+  "titre": "Police Municipale (APJA) — Relevé de valves & Enlèvement fourrière",
+  "duree": "4 heures",
+  "niveau": "Terminale BPMS · Concours Police / Gendarmerie",
+  "competencesCibles": [
+    "c_a14_c1",
+    "c_a14_c2",
+    "c_a14_c3",
+    "c_a12_c1",
+    "c_a12_c2",
+    "c_a12_c3",
+    "c_a13_c3",
+    "c_a41_c6",
+    "c_a42_c2"
+  ],
+  "etapes": [
+    {
+      "id": "briefing",
+      "type": "briefing",
+      "titre": "Cadre APJA & Art. R417-12"
+    },
+    {
+      "id": "pm_releve_valve",
+      "type": "pm_releve_valve",
+      "titre": "1ère constatation : Relevé de valves"
+    },
+    {
+      "id": "pm_enlevement_fourriere",
+      "type": "pm_enlevement_fourriere",
+      "titre": "2ème constatation & Fourrière"
+    },
+    {
+      "id": "ldvelh",
+      "type": "ldvelh",
+      "titre": "Aventure (LDVELH) : Patrouille PM"
+    },
+    {
+      "id": "evaluation",
+      "type": "evaluation",
+      "titre": "Évaluation finale certificative"
+    },
+    {
+      "id": "fiche_e32",
+      "type": "fiche_activite_e32",
+      "titre": "Fiche d'activité (E32)"
+    }
+  ],
+  "ordre": 12,
+  "parcours": "terminale",
+  "parcoursLabel": "Palier 3 · Terminale — Maîtrise & Prépa Concours",
+  "objectifMetier": "Prépa Police Municipale (APJA) & CPP 2029"
+}
