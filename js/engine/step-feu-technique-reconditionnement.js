@@ -73,7 +73,7 @@ window.Arago.Engine.StepFeuTechniqueRecond = {
         '<p style="font-size:13px;color:var(--text-muted);margin-bottom:8px;">Vous venez d\'éteindre un départ de feu de multiprise surchargée dans le local de stockage du niveau 1 à 14h20 avec un extincteur CO₂ (courant coupé, niveau évacué, 18 alerté, aucun blessé). Rédigez votre compte rendu oral court (Quand, Où, Quoi, Comment, Pourquoi, Et maintenant ?) :</p>' +
         '<div class="field-group">' +
           '<label>Votre compte rendu oral QQOQCP à la hiérarchie *</label>' +
-          '<textarea id="ft_cr" rows="3" placeholder="Ex : Chef, il est 14h20. Départ de feu dans le local de stockage du niveau 1 causé par une multiprise surchargée. J\'ai coupé le courant, éteint au CO₂, évacué le niveau et alerté le 18...">' + (draft.crOral || "") + '</textarea>' +
+          '<textarea id="ft_cr" rows="3" placeholder="Formulez votre compte rendu oral structuré (QQOQCP : Quand, Où, Quoi, Comment, bilan victimes/matériel et proposition)...">' + (draft.crOral || "") + '</textarea>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-ft" style="margin-top:12px;">Valider la technique &amp; le maintien en état</button>' +
         '<div id="ft-global-fb" style="margin-top:12px;"></div>' +

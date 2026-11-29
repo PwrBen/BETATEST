@@ -369,80 +369,97 @@ window.Arago.ProcedureSheet = {
    * Récupère toutes les fiches de procédure existantes (tous modules confondus)
    */
 
+  buildE32BlueTableHTML: function (sheet) {
+    var esc = this.escapeHtml;
+    var e = sheet.ficheE32 || {};
+    var titre = e.titreActivite || sheet.titre || "Titre de l'activité";
+    var fonc = e.fonctionLabel || sheet.fonctionLabel || "—";
+    var act = e.activiteLabel || "—";
+    var comp = e.competenceLabel || "—";
+
+    function fmtParas(list, fallback) {
+      var nonEmpty = list.filter(function (p) { return (p || "").trim().length > 0; });
+      if (nonEmpty.length === 0) return "<p class='e32-p' style='font-style:italic;color:#666;'>" + esc(fallback || "(Non renseigné)") + "</p>";
+      return nonEmpty.map(function (p) {
+        return "<p class='e32-p'>" + esc(p.trim()) + "</p>";
+      }).join("");
+    }
+
+    var h = "<table class='e32-tbl'>";
+    h += "<tr><td class='e32-t-hdr'>FICHE « " + esc(titre) + " »</td></tr>";
+    h += "<tr><td class='e32-t-meta'>"
+      + "<div>Fonction : " + esc(fonc) + "</div>"
+      + "<div>Activité : " + esc(act) + "</div>"
+      + "<div>Compétence : " + esc(comp) + "</div>"
+      + "</td></tr>";
+
+    h += "<tr><td class='e32-t-sec'>Présentation de la structure (Méthode I.M.M. — 8 à 12 lignes)</td></tr>";
+    h += "<tr><td class='e32-t-body'>" + fmtParas([e.structureIMM]) + "</td></tr>";
+
+    h += "<tr><td class='e32-t-sec'>Description du contexte (Méthode Q.Q.O.Q.C. — 5 à 8 lignes)</td></tr>";
+    h += "<tr><td class='e32-t-body'>" + fmtParas([e.contexteQQOQC]) + "</td></tr>";
+
+    h += "<tr><td class='e32-t-sec'>Ma place et mon rôle (Méthode S.P.R. — 6 à 10 lignes)</td></tr>";
+    h += "<tr><td class='e32-t-body'>" + fmtParas([e.placeRoleSPR]) + "</td></tr>";
+
+    h += "<tr><td class='e32-t-sec'>Déroulement de l'activité. (4 paragraphes chronologiques)</td></tr>";
+    h += "<tr><td class='e32-t-body'>" + fmtParas([e.deroulAvant, e.deroulPendantGestes, e.deroulPendantComAlea, e.deroulApres]) + "</td></tr>";
+
+    h += "<tr><td class='e32-t-sec'>Les résultats liés à l'activité et l'analyse des incidents engendrés (6 à 10 lignes)</td></tr>";
+    h += "<tr><td class='e32-t-body'>" + fmtParas([e.resultats, e.analyseIncidents]) + "</td></tr>";
+
+    h += "<tr><td class='e32-t-sec'>Difficultés rencontrées et compétence acquise (6 à 10 lignes)</td></tr>";
+    h += "<tr><td class='e32-t-body'>" + fmtParas([e.difficultes, e.competenceAcquise]) + "</td></tr>";
+    h += "</table>";
+    return h;
+  },
+
   /**
-   * Génère la page A4 officielle imprimable pour la Fiche d'Activité (Épreuve E32)
-   * Adaptée à l'ensemble du référentiel Bac Pro Métiers de la Sécurité (F1 à F4)
+   * Génère la page A4 officielle imprimable pour la Fiche d'Activité (modèle bleu exact)
    */
   generatePrintableE32HTML: function (sheet) {
     var esc = this.escapeHtml;
     var e = sheet.ficheE32 || {};
     var html = "<!DOCTYPE html><html lang='fr'><head><meta charset='UTF-8'>";
-    html += "<title>Fiche d'Activité E32 — " + esc(e.titreActivite || sheet.titre) + " — " + esc(sheet.eleve.nom || "Candidat") + "</title>";
+    html += "<title>FICHE « " + esc(e.titreActivite || sheet.titre) + " » — " + esc(sheet.eleve.nom || "Candidat") + "</title>";
     html += "<style>";
-    html += "body{font-family:Arial,sans-serif;font-size:10.5px;color:#111;margin:0;padding:20px;background:#fff;line-height:1.5;}";
-    html += ".e32-top{border:2px solid #1a1a1a;margin-bottom:14px;}";
-    html += ".e32-top-band{background:#1a1a1a;color:#fff;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;}";
-    html += ".e32-top-band h1{font-size:13.5px;margin:0;letter-spacing:1.2px;text-transform:uppercase;}";
-    html += ".e32-top-band span{font-size:9px;color:#cbd5e1;text-transform:uppercase;letter-spacing:1px;}";
-    html += ".e32-meta-tbl{width:100%;border-collapse:collapse;}";
-    html += ".e32-meta-tbl td{padding:6px 10px;border-top:1px solid #cbd5e1;font-size:9.5px;vertical-align:top;}";
-    html += ".e32-meta-tbl td.lbl{width:24%;background:#f3f1ec;font-weight:bold;text-transform:uppercase;font-size:8.5px;letter-spacing:0.8px;color:#333;border-right:1px solid #cbd5e1;}";
-    html += ".e32-sec{border:1px solid #bbb;margin-bottom:11px;break-inside:avoid;}";
-    html += ".e32-sec-hdr{background:#1a1a1a;color:#fff;padding:5px 10px;font-weight:bold;font-size:9.5px;letter-spacing:0.8px;text-transform:uppercase;}";
-    html += ".e32-sec-body{padding:9px 12px;white-space:pre-wrap;font-size:9.8px;}";
-    html += ".e32-sub-hdr{font-weight:bold;color:#1a1a1a;font-size:9px;text-transform:uppercase;margin:6px 0 2px;border-bottom:0.5px solid #ddd;padding-bottom:2px;}";
-    html += ".e32-sub-hdr:first-child{margin-top:0;}";
-    html += ".e32-foot{font-size:8px;color:#666;border-top:1px solid #ccc;padding-top:6px;margin-top:14px;display:flex;justify-content:space-between;}";
-    html += ".toolbar{text-align:center;margin:18px 0;}";
-    html += "@media print{.no-print{display:none!important;} body{padding:6px;}}";
+    html += "body{font-family:Calibri,Arial,sans-serif;font-size:10.5px;color:#111;margin:0;padding:18px 22px;background:#fff;line-height:1.48;}";
+    html += ".e32-page-info{display:flex;justify-content:space-between;font-size:8.5px;color:#475569;margin-bottom:8px;}";
+    html += ".e32-tbl{width:100%;border-collapse:collapse;}";
+    html += ".e32-tbl td{border:1px solid #b4c6e7;padding:7px 11px;vertical-align:top;}";
+    html += ".e32-t-hdr{background:#1b365d;color:#fff;font-weight:bold;font-size:12px;letter-spacing:0.4px;}";
+    html += ".e32-t-meta{background:#edf2f8;color:#1a1a1a;font-weight:bold;font-size:10px;line-height:1.65;}";
+    html += ".e32-t-sec{background:#2b547e;color:#fff;font-weight:bold;font-size:10.5px;}";
+    html += ".e32-t-body{background:#fff;color:#1a1a1a;font-size:10px;white-space:pre-wrap;}";
+    html += ".e32-p{margin:0 0 8px;}.e32-p:last-child{margin-bottom:0;}";
+    html += ".e32-foot{font-size:8px;color:#64748b;border-top:1px solid #cbd5e1;padding-top:6px;margin-top:12px;display:flex;justify-content:space-between;}";
+    html += ".toolbar{text-align:center;margin:16px 0;}";
+    html += "@media print{.no-print{display:none!important;} body{padding:4px;} *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}}";
     html += "</style></head><body>";
 
-    html += "<div class='e32-top'>";
-    html += "<div class='e32-top-band'><div><h1>FICHE D'ACTIVITÉ PROFESSIONNELLE — ÉPREUVE E32</h1><span>Baccalauréat Professionnel Métiers de la Sécurité · Académie de Créteil</span></div><span>Session " + esc(e.session || "2027") + "</span></div>";
-    html += "<table class='e32-meta-tbl'>";
-    html += "<tr><td class='lbl'>Candidat</td><td><strong>" + esc(sheet.eleve.nom || "Non renseigné") + (sheet.eleve.classe ? " (" + esc(sheet.eleve.classe) + ")" : "") + "</strong> — " + esc(e.etablissement || "Lycée François Arago") + "</td></tr>";
-    html += "<tr><td class='lbl'>Activité / Module</td><td><strong>" + esc(e.titreActivite || sheet.titre) + "</strong></td></tr>";
-    html += "<tr><td class='lbl'>Fonction</td><td>" + esc(e.fonctionLabel || sheet.fonctionLabel || "—") + "</td></tr>";
-    html += "<tr><td class='lbl'>Activité du référentiel</td><td>" + esc(e.activiteLabel || "—") + "</td></tr>";
-    html += "<tr><td class='lbl'>Compétence visée</td><td><strong>" + esc(e.competenceLabel || "—") + "</strong></td></tr>";
-    html += "</table></div>";
-
-    html += "<div class='e32-sec'><div class='e32-sec-hdr'>1. Présentation de la structure (I.M.M.)</div><div class='e32-sec-body'>" + esc(e.structureIMM || "(Non renseigné)") + "</div></div>";
-    html += "<div class='e32-sec'><div class='e32-sec-hdr'>2. Description du contexte (Q.Q.O.Q.C.)</div><div class='e32-sec-body'>" + esc(e.contexteQQOQC || "(Non renseigné)") + "</div></div>";
-    html += "<div class='e32-sec'><div class='e32-sec-hdr'>3. Ma place et mon rôle (S.P.R.)</div><div class='e32-sec-body'>" + esc(e.placeRoleSPR || "(Non renseigné)") + "</div></div>";
-
-    html += "<div class='e32-sec'><div class='e32-sec-hdr'>4. Déroulement de l'activité</div><div class='e32-sec-body'>";
-    html += "<div class='e32-sub-hdr'>AVANT — Préparation &amp; Prise de poste</div>" + esc(e.deroulAvant || "(Non renseigné)");
-    html += "<div class='e32-sub-hdr'>PENDANT — Déclenchement &amp; Gestes techniques</div>" + esc(e.deroulPendantGestes || "(Non renseigné)");
-    html += "<div class='e32-sub-hdr'>PENDANT — Communication, Gestion &amp; Aléa</div>" + esc(e.deroulPendantComAlea || "(Non renseigné)");
-    html += "<div class='e32-sub-hdr'>APRÈS — Clôture, Traçabilité &amp; RETEX</div>" + esc(e.deroulApres || "(Non renseigné)");
-    html += "</div></div>";
-
-    html += "<div class='e32-sec'><div class='e32-sec-hdr'>5. Résultats liés à l'activité et analyse des incidents engendrés</div><div class='e32-sec-body'>";
-    html += "<div class='e32-sub-hdr'>Résultats obtenus</div>" + esc(e.resultats || "(Non renseigné)");
-    html += "<div class='e32-sub-hdr'>Analyse des incidents / aléas</div>" + esc(e.analyseIncidents || "(Non renseigné)");
-    html += "</div></div>";
-
-    html += "<div class='e32-sec'><div class='e32-sec-hdr'>6. Difficultés rencontrées et compétence acquise</div><div class='e32-sec-body'>";
-    html += "<div class='e32-sub-hdr'>Difficulté rencontrée</div>" + esc(e.difficultes || "(Non renseigné)");
-    html += "<div class='e32-sub-hdr'>Compétence acquise / consolidée</div>" + esc(e.competenceAcquise || "(Non renseigné)");
-    html += "</div></div>";
-
+    html += "<div class='e32-page-info'><span>Candidat : <strong>" + esc(sheet.eleve.nom || "Non renseigné") + (sheet.eleve.classe ? " (" + esc(sheet.eleve.classe) + ")" : "") + "</strong> · Session " + esc(e.session || "2027") + "</span><span>" + esc(e.etablissement || "Lycée François Arago — Bac Pro Métiers de la Sécurité") + "</span></div>";
+    html += this.buildE32BlueTableHTML(sheet);
     html += "<div class='e32-foot'><span>" + esc(sheet.eleve.nom || "Candidat") + " · Fiche d'Activité E32</span><span>Éditée le " + new Date().toLocaleDateString("fr-FR") + " · Arago Sécurité</span></div>";
-    html += "<div class='toolbar no-print'><button onclick='window.print()' style='background:#1a1a1a;color:#fff;padding:10px 24px;border:none;cursor:pointer;font-weight:bold;letter-spacing:1px;'>🖨 IMPRIMER / EXPORTER EN PDF (A4)</button></div>";
+    html += "<div class='toolbar no-print'><button onclick='window.print()' style='background:#1b365d;color:#fff;padding:10px 24px;border:none;cursor:pointer;font-weight:bold;letter-spacing:1px;'>🖨 IMPRIMER / ENREGISTRER EN PDF (A4)</button></div>";
     html += "</body></html>";
     return html;
   },
 
   openPrintableE32Sheet: function (moduleId, moduleMeta) {
     var sheet = this.buildSheetData(moduleId, moduleMeta);
-    if (!sheet || !sheet.ficheE32) {
-      window.Arago.Config.showToast("Rédigez d'abord au moins une rubrique de votre Fiche d'Activité E32.");
-      return;
+    if (!sheet) {
+      var st = window.Arago.Store.load();
+      sheet = {
+        moduleId: moduleId,
+        titre: (moduleMeta && moduleMeta.titre) || moduleId,
+        fonctionLabel: (moduleMeta && moduleMeta.fonctionLabel) || "",
+        eleve: st.eleve || {},
+        ficheE32: (st.modules[moduleId] && st.modules[moduleId].brouillons && st.modules[moduleId].brouillons.ficheE32) || {}
+      };
     }
     var w = window.open("", "_blank");
     if (!w) {
-      window.Arago.Config.showToast("Veuillez autoriser l'ouverture des fenêtres pop-up pour imprimer la Fiche E32.");
+      window.Arago.Config.showToast("Veuillez autoriser l'ouverture des fenêtres pop-up pour afficher l'aperçu.");
       return;
     }
     w.document.open();

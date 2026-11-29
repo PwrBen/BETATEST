@@ -46,7 +46,7 @@ window.Arago.Engine.StepEvaluation = {
         '<p style="font-size:13px;color:var(--text-muted);margin-bottom:10px;">' + ev.redactionConsigne + '</p>' +
         '<div class="field-group">' +
           '<label>' + ((ev.redactionConfig && ev.redactionConfig.label) || "Votre paragraphe de main courante (chronologique, neutre, sans jugement de valeur) *") + '</label>' +
-          '<textarea id="eval_redaction" rows="5" placeholder="' + ((ev.redactionConfig && ev.redactionConfig.placeholder) || "À 17h42, lors de ma surveillance...") + '"></textarea>' +
+          '<textarea id="eval_redaction" rows="5" placeholder="' + ((ev.redactionConfig && ev.redactionConfig.placeholder) || "Rédigez votre écrit professionnel factuel, chronologique et structuré...") + '"></textarea>' +
         '</div>' +
       '</div>' +
 
@@ -244,6 +244,7 @@ window.Arago.Engine.StepEvaluation = {
         '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
           '<button type="button" class="btn btn-secondary" id="btn-retry-eval">↺ Repasser l\'évaluation</button>' +
           '<button type="button" class="btn btn-secondary" onclick="window.print()">🖨 Imprimer l\'attestation</button>' +
+          '<button type="button" class="btn btn-secondary" id="btn-eval-pdf-comp" title="Fiche de compétences au format Livret (compétences travaillées uniquement)">📊 PDF Compétences (Format Livret)</button>' +
           '<button type="button" class="btn btn-secondary" id="btn-print-eval-sheet">📋 Imprimer ma Fiche de Procédure</button>' +
         '</div>' +
         '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
@@ -258,6 +259,15 @@ window.Arago.Engine.StepEvaluation = {
     if (btnGoE32) {
       btnGoE32.addEventListener("click", function () {
         ctx.runner.goToStep(ctx.stepIdx + 1);
+      });
+    }
+
+    var btnCompPdf = document.getElementById("btn-eval-pdf-comp");
+    if (btnCompPdf) {
+      btnCompPdf.addEventListener("click", function () {
+        if (window.Arago.ModulePdfExport && window.Arago.ModulePdfExport.generateCompetenciesOnlyPdf) {
+          window.Arago.ModulePdfExport.generateCompetenciesOnlyPdf(ctx.runner.moduleId, ctx.runner.config, ctx.runner.referentiel);
+        }
       });
     }
 

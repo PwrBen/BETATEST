@@ -114,10 +114,10 @@ window.Arago.Engine.StepPmReleveValve = {
         '<div class="form-grid">' +
           '<div class="field-group"><label>Date de 1ère constatation *</label><input type="date" id="rv_date1" value="' + (draft.date1 || "") + '"></div>' +
           '<div class="field-group"><label>Heure *</label><input type="time" id="rv_heure1" value="' + (draft.heure1 || "") + '"></div>' +
-          '<div class="field-group"><label>Adresse précise du stationnement *</label><input type="text" id="rv_adr" value="' + (draft.adresse || "").replace(/"/g, "&quot;") + '" placeholder="Ex : 14 rue de la République"></div>' +
-          '<div class="field-group"><label>Marque *</label><input type="text" id="rv_marque" value="' + (draft.marque || "").replace(/"/g, "&quot;") + '" placeholder="Ex : Peugeot"></div>' +
-          '<div class="field-group"><label>Modèle *</label><input type="text" id="rv_modele" value="' + (draft.modele || "").replace(/"/g, "&quot;") + '" placeholder="Ex : 208"></div>' +
-          '<div class="field-group"><label>Immatriculation *</label><input type="text" id="rv_plaque" value="' + (draft.plaque || "").replace(/"/g, "&quot;") + '" placeholder="Ex : FG-714-KM"></div>' +
+          '<div class="field-group"><label>Adresse précise du stationnement *</label><input type="text" id="rv_adr" value="' + (draft.adresse || "").replace(/"/g, "&quot;") + '" placeholder="Saisissez le numéro et le nom de la rue..."></div>' +
+          '<div class="field-group"><label>Marque *</label><input type="text" id="rv_marque" value="' + (draft.marque || "").replace(/"/g, "&quot;") + '" placeholder="Saisissez la marque du véhicule..."></div>' +
+          '<div class="field-group"><label>Modèle *</label><input type="text" id="rv_modele" value="' + (draft.modele || "").replace(/"/g, "&quot;") + '" placeholder="Saisissez le modèle du véhicule..."></div>' +
+          '<div class="field-group"><label>Immatriculation *</label><input type="text" id="rv_plaque" value="' + (draft.plaque || "").replace(/"/g, "&quot;") + '" placeholder="Format : AA-123-BB"></div>' +
           '<div class="field-group"><label>Contrôle technique *</label><select id="rv_ct"><option value="">Sélectionner…</option><option value="valide"' + (draft.ct === "valide" ? " selected" : "") + '>Présent / Valide</option><option value="perime"' + (draft.ct === "perime" ? " selected" : "") + '>Périmé / Absent</option></select></div>' +
           '<div class="field-group"><label>Assurance (FVA) *</label><select id="rv_ass"><option value="">Sélectionner…</option><option value="valide"' + (draft.assurance === "valide" ? " selected" : "") + '>Valide</option><option value="non_valide"' + (draft.assurance === "non_valide" ? " selected" : "") + '>Non valide</option></select></div>' +
         '</div>' +
@@ -133,7 +133,7 @@ window.Arago.Engine.StepPmReleveValve = {
 
         '<div class="field-group" style="margin-top:12px;">' +
           '<label>Observations &amp; date de retour prévue pour la 2ème constatation (Art. R417-12 Code de la route) *</label>' +
-          '<textarea id="rv_obs" rows="2" placeholder="Ex : Marquage craie effectué, aucun élément suspect. Retour programmé à J+7 minimum (soit à partir du 05/12/2026 à 09h15) pour 2e constatation...">' + (draft.obs || "") + '</textarea>' +
+          '<textarea id="rv_obs" rows="2" placeholder="Consignez vos observations de terrain et le délai réglementaire avant la 2ème constatation...">' + (draft.obs || "") + '</textarea>' +
         '</div>' +
 
         '<button type="button" class="btn btn-primary" id="btn-check-rv" style="margin-top:12px;">Valider ma Fiche de relevé de valves</button>' +

@@ -56,7 +56,7 @@ window.Arago.Engine.StepVehiculeGenant = {
         methOpts +
         '<div class="field-group" style="margin-top:14px;">' +
           '<label>Rédigez votre annonce micro exacte (courtoise, claire, mentionnant marque, couleur, plaque et demande de déplacement immédiat) *</label>' +
-          '<textarea id="vg_micro" rows="3" placeholder="Mesdames, Messieurs, votre attention s\'il vous plaît. Le propriétaire du véhicule...">' + (draft.annonceMicro || "") + '</textarea>' +
+          '<textarea id="vg_micro" rows="3" placeholder="Rédigez votre annonce micro courtoise et complète (appel au calme, caractéristiques du véhicule, emplacement, demande de déplacement)...">' + (draft.annonceMicro || "") + '</textarea>' +
         '</div>' +
       '</div>' +
 
@@ -66,7 +66,7 @@ window.Arago.Engine.StepVehiculeGenant = {
         orderRows +
         '<div class="field-group" style="margin-top:12px;">' +
           '<label>Justifiez votre démarche globale et les précautions juridiques avant enlèvement *</label>' +
-          '<textarea id="vg_demarche" rows="3" placeholder="Ex : Le véhicule est absent de la liste blanche et gêne l\'entrée principale sans élément suspect. Je tente d\'abord un contact amiable via le micro de l\'accueil...">' + (draft.demarche || "") + '</textarea>' +
+          '<textarea id="vg_demarche" rows="3" placeholder="Expliquez la gradation de votre démarche entre contact amiable et éventuelle procédure fourrière...">' + (draft.demarche || "") + '</textarea>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-vg" style="margin-top:12px;">Valider ma démarche &amp; comparer aux corrigés</button>' +
         '<div id="vg-fb" style="margin-top:12px;"></div>' +

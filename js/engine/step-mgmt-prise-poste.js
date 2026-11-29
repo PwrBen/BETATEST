@@ -90,16 +90,16 @@ window.Arago.Engine.StepMgmtPrisePoste = {
         '<p style="font-size:13px;color:var(--text-muted);margin-bottom:10px;">Votre agent <strong>Alpha 2</strong> est arrivé avec 15 minutes de retard, n\'a pas pris ses gants EPI dans son paquetage et a effectué ses 3 dernières rondes à horaires fixes (21h00, 00h00, 03h00). Rédigez votre entretien individuel de recadrage (calme, respectueux, sans humiliation) selon la méthode <strong>DESC</strong> :</p>' +
         '<div class="je-block"><div class="je-block-head">D — Décrire les faits observés (sans jugement personnel)</div>' +
           '<div class="field-group"><label>Faits précis et objectifs *</label>' +
-          '<textarea id="mg_d" rows="2" placeholder="Ex : Alpha 2, je constate ce soir un retard de 15 minutes à la prise de poste, l\'absence de gants EPI et trois rondes réalisées à horaires fixes (21h, 00h, 03h)...">' + (draft.descD || "") + '</textarea></div></div>' +
+          '<textarea id="mg_d" rows="2" placeholder="Énoncez uniquement les faits objectifs observés, sans jugement ni reproche personnel...">' + (draft.descD || "") + '</textarea></div></div>' +
         '<div class="je-block"><div class="je-block-head">E — Exprimer les conséquences (Sécurité de l\'équipe &amp; du site)</div>' +
           '<div class="field-group"><label>Impacts opérationnels (prévisibilité des rondes, risque infectieux/coupure, passation) *</label>' +
-          '<textarea id="mg_e" rows="2" placeholder="Ex : Des rondes à horaires fixes nous rendent prévisibles pour un malfaiteur, l\'absence de gants vous expose en secours ou palpation et le retard pénalise la relève...">' + (draft.descE || "") + '</textarea></div></div>' +
+          '<textarea id="mg_e" rows="2" placeholder="Expliquez les conséquences opérationnelles sur la sécurité du site, de l\'agent et de l\'équipe...">' + (draft.descE || "") + '</textarea></div></div>' +
         '<div class="je-block"><div class="je-block-head">S — Spécifier la solution attendue (Action concrète)</div>' +
           '<div class="field-group"><label>Mesures immédiates attendues *</label>' +
-          '<textarea id="mg_s" rows="2" placeholder="Ex : Je vous remets immédiatement une paire de gants du PCS, nous planifions ensemble des horaires de rondes aléatoires dès ce soir et je vous demande d\'être présent 10 min avant la passation...">' + (draft.descS || "") + '</textarea></div></div>' +
+          '<textarea id="mg_s" rows="2" placeholder="Définissez les actions correctives concrètes et immédiates attendues de votre agent...">' + (draft.descS || "") + '</textarea></div></div>' +
         '<div class="je-block"><div class="je-block-head">C — Conclure (Suivi constructif et cadre disciplinaire si récidive)</div>' +
           '<div class="field-group"><label>Issue positive et cadre hiérarchique *</label>' +
-          '<textarea id="mg_c" rows="2" placeholder="Ex : Si ces points sont corrigés dès cette vacation, nous en restons à cet échange oral et je vous accompagne. En cas de récidive, je devrai rédiger un compte rendu à la hiérarchie...">' + (draft.descC || "") + '</textarea></div></div>' +
+          '<textarea id="mg_c" rows="2" placeholder="Concluez de façon constructive (suivi positif si correction, cadre hiérarchique en cas de récidive)...">' + (draft.descC || "") + '</textarea></div></div>' +
 
         '<button type="button" class="btn btn-primary" id="btn-check-mg1" style="margin-top:10px;">Valider la prise de poste &amp; le recadrage DESC</button>' +
         '<div id="mg1-fb" style="margin-top:12px;"></div>' +

@@ -31,25 +31,25 @@ window.Arago.Engine.StepAlerte17 = {
         '<div class="je-block">' +
           '<div class="je-block-head">1. JE SUIS</div>' +
           '<div class="field-group"><label>Identité, fonction, établissement, adresse exacte et position sécurisée (120 m) *</label>' +
-          '<textarea id="a17_suis" rows="2" placeholder="Bonjour, je suis [Nom], agent de sûreté au Lycée François Arago, 36 avenue de l\'Europe, 94190 Villeneuve-Saint-Georges, positionné en sécurité à 120 m dans la cour centrale...">' + (draft.jeSuis || "") + '</textarea></div>' +
+          '<textarea id="a17_suis" rows="2" placeholder="Rédigez votre présentation : identité, fonction, établissement, adresse complète et votre position sécurisée...">' + (draft.jeSuis || "") + '</textarea></div>' +
         '</div>' +
 
         '<div class="je-block">' +
           '<div class="je-block-head">2. JE VOIS</div>' +
           '<div class="field-group"><label>Nature (colis suspect), localisation précise (CDI salle 104 RDC), heure (10h17), description (40x30x30 marron), raisons de suspicion, absence d\'odeur/son *</label>' +
-          '<textarea id="a17_vois" rows="4" placeholder="À 10h17, j\'ai découvert un colis suspect devant le CDI (salle 104, RDC) : carton marron 40x30x30 cm fermé par plusieurs couches de ruban adhésif...">' + (draft.jeVois || "") + '</textarea></div>' +
+          '<textarea id="a17_vois" rows="4" placeholder="Décrivez factuellement la découverte : heure, localisation précise, aspect de l\'objet, critères de suspicion, son/odeur...">' + (draft.jeVois || "") + '</textarea></div>' +
         '</div>' +
 
         '<div class="je-block">' +
           '<div class="je-block-head">3. JE FAIS</div>' +
           '<div class="field-group"><label>Périmètre 100 m isolé, aucune manipulation, évacuation en cours (détail et nombre de personnes évacuées) *</label>' +
-          '<textarea id="a17_fais" rows="3" placeholder="Personne n\'a touché le colis. Périmètre de sécurité de 100 m mis en place, évacuation en cours d\'environ 50 personnes (CDI, couloir, salle des professeurs)...">' + (draft.jeFais || "") + '</textarea></div>' +
+          '<textarea id="a17_fais" rows="3" placeholder="Indiquez les mesures déjà appliquées : non-manipulation, rayon du périmètre, zones et effectif en cours d\'évacuation...">' + (draft.jeFais || "") + '</textarea></div>' +
         '</div>' +
 
         '<div class="je-block">' +
           '<div class="je-block-head">4. JE DEMANDE</div>' +
           '<div class="field-group"><label>Demande d\'intervention police + démineurs, consignes périmètre (100–200 m), point d\'accueil au portail et numéro de rappel *</label>' +
-          '<textarea id="a17_demande" rows="2" placeholder="Je demande l\'intervention urgente de la police et du service de déminage. Un agent vous accueille au portail principal...">' + (draft.jeDemande || "") + '</textarea></div>' +
+          '<textarea id="a17_demande" rows="2" placeholder="Précisez les secours demandés, le point d\'accueil des forces de l\'ordre et votre disponibilité en ligne...">' + (draft.jeDemande || "") + '</textarea></div>' +
         '</div>' +
 
         '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">' +

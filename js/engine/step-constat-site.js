@@ -55,15 +55,15 @@ window.Arago.Engine.StepConstatSite = {
         '<div class="form-grid">' +
           '<div class="field-group" style="grid-column:1/-1;">' +
             '<label>A. Description précise des dégâts constatés (nature, étendue, matériaux, risques) *</label>' +
-            '<textarea id="cs_degats" rows="3" placeholder="Ex : Bris important sur deux panneaux vitrés incurvés de la façade près de la porte d\'entrée, ouverture béante, nombreux éclats de verre trempé au sol...">' + (draft.degats || "") + '</textarea>' +
+            '<textarea id="cs_degats" rows="3" placeholder="Décrivez factuellement et précisément les dégradations observées sur les clichés...">' + (draft.degats || "") + '</textarea>' +
           '</div>' +
           '<div class="field-group" style="grid-column:1/-1;">' +
             '<label>B. Délimitation de la zone dangereuse &amp; justification de vos choix *</label>' +
-            '<textarea id="cs_zone" rows="3" placeholder="Ex : Mise en place d\'un balisage (rubalise/poteaux) incluant toute la zone de projection d\'éclats de verre et condamnation provisoire de l\'accès voisin...">' + (draft.zone || "") + '</textarea>' +
+            '<textarea id="cs_zone" rows="3" placeholder="Décrivez votre dispositif de sécurisation de la zone et de protection des usagers...">' + (draft.zone || "") + '</textarea>' +
           '</div>' +
           '<div class="field-group" style="grid-column:1/-1;">' +
             '<label>C. Liste prioritaire des prises de vue à réaliser (plan large, plans rapprochés, angles) *</label>' +
-            '<textarea id="cs_photos" rows="2" placeholder="Ex : 1) Plan large façade + accès, 2) Gros plan brèche et point d\'impact, 3) Projection verre au sol et objets proches, 4) Caméra dôme au-dessus...">' + (draft.listePhotos || "") + '</textarea>' +
+            '<textarea id="cs_photos" rows="2" placeholder="Listez les différents angles et types de plans photographiques à réaliser pour un constat exploitable...">' + (draft.listePhotos || "") + '</textarea>' +
           '</div>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-cs">Contrôler mon constat &amp; comparer aux corrigés</button>' +

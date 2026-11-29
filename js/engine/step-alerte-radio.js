@@ -47,15 +47,15 @@ window.Arago.Engine.StepAlerteRadio = {
         '<div class="form-grid">' +
           '<div class="field-group" style="grid-column:1/-1;">' +
             '<label>A. Phrases directives d\'éloignement du public &amp; périmètre de sécurité *</label>' +
-            '<textarea id="ar_action1" rows="2" placeholder="Ex : Mesdames, Messieurs, reculez immédiatement à plus de 5 mètres vers la galerie principale...">' + (draft.action1Detail || "") + '</textarea>' +
+            '<textarea id="ar_action1" rows="2" placeholder="Rédigez vos consignes verbales courtes et directives pour éloigner le public vers une zone sûre...">' + (draft.action1Detail || "") + '</textarea>' +
           '</div>' +
           '<div class="field-group" style="grid-column:1/-1;">' +
             '<label>B. Simulation d\'appel RADIO au PCS / renforts (indicatif, code urgence, localisation, nombre, arme, accusé réception) *</label>' +
-            '<textarea id="ar_radio" rows="3" placeholder="Ex : PCS de Delta 2, urgence bagarre en cours niveau 2 espace restauration, 2 protagonistes, pas d\'arme visible, parlez ! (Règle n°1 : indicatifs uniquement, jamais de nom de famille)">' + (draft.appelRadio || "") + '</textarea>' +
+            '<textarea id="ar_radio" rows="3" placeholder="Rédigez votre appel radio réglementaire (destinataire, votre indicatif, localisation, situation, nombre, arme, formule de fin)...">' + (draft.appelRadio || "") + '</textarea>' +
           '</div>' +
           '<div class="field-group" style="grid-column:1/-1;">' +
             '<label>C. Simulation d\'appel POLICE (17 / 112 : adresse exacte, nature, nombre, blessés/armes, point d\'accueil) *</label>' +
-            '<textarea id="ar_police" rows="3" placeholder="Ex : Bonjour, agent de sécurité du centre commercial [Nom], [Adresse]...">' + (draft.appelPolice || "") + '</textarea>' +
+            '<textarea id="ar_police" rows="3" placeholder="Rédigez votre appel au 17 / 112 (identité, adresse exacte, nature des faits, nombre, blessés/armes, point d\'accueil)...">' + (draft.appelPolice || "") + '</textarea>' +
           '</div>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-calls">Contrôler mes messages &amp; comparer aux corrigés</button>' +

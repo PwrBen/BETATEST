@@ -100,7 +100,7 @@ window.Arago.Engine.StepSecoursMalaisePls = {
         '</div>' +
         '<div class="field-group" style="margin-top:12px;">' +
           '<label>Consignes exactes données au témoin présent pour passer l\'alerte au 15 (bilan, ne pas raccrocher le premier, revenir confirmer, préparer l\'accueil) *</label>' +
-          '<textarea id="mp_temoin" rows="3" placeholder="Ex : Monsieur, appelez immédiatement le 15 (SAMU). Dites que nous sommes au hall d\'accueil du [site], qu\'un homme de 58 ans présente une forte douleur thoracique depuis 10 min... Ne raccrochez pas le premier et revenez me confirmer !">' + (draft.consignesTemoin || "") + '</textarea>' +
+          '<textarea id="mp_temoin" rows="3" placeholder="Rédigez les consignes précises données au témoin (numéro, lieu, bilan à transmettre, règle de fin d\'appel et retour de confirmation)...">' + (draft.consignesTemoin || "") + '</textarea>' +
         '</div>' +
       '</div>' +
 

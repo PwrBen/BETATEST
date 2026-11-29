@@ -357,3 +357,28 @@ input[type=radio]:checked + .radio-btn-na { background: #6e6b66; color: #fff; }
   background: var(--surface); border-left: 3px solid var(--accent);
   padding: 8px 12px; margin-top: 8px; white-space: pre-wrap; font-size: 12.5px;
 }
+
+/* ── VERROUILLAGE POSITIONNEMENT MANUEL (LECTURE SEULE ÉLÈVE) ── */
+.lock-info-banner {
+  background: var(--surface2);
+  border: 1px solid var(--border-med);
+  border-left: 4px solid var(--blue);
+  padding: 11px 14px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+}
+.radio-scale.is-locked label {
+  cursor: default !important;
+  pointer-events: none;
+}
+.radio-scale.is-locked .radio-btn {
+  opacity: 0.32;
+}
+.radio-scale.is-locked input[type=radio]:checked + .radio-btn {
+  opacity: 1;
+}
+.radio-scale.is-locked label:hover .radio-btn {
+  filter: none;
+}

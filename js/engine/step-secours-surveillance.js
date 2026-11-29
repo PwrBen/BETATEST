@@ -93,7 +93,7 @@ window.Arago.Engine.StepSecoursSurveillance = {
         '<p style="font-size:13px;color:var(--text-muted);margin-bottom:8px;">Vous venez de dégager en urgence un technicien (M. Martin, 42 ans) d\'un atelier enfumé à 10h12 (traction par les poignets), de vérifier qu\'il était inconscient mais respirait normalement après LVA, de le couvrir (face dorée dehors), d\'alerter le 15 à 10h14 et d\'envoyer un collègue accueillir les pompiers au portail Nord. Rédigez votre compte rendu factuel (Fiche 13 — <strong>jamais de diagnostic médical</strong>) :</p>' +
         '<div class="field-group">' +
           '<label>Votre Compte Rendu Secours QQOQCP (factuel, horodaté, sans diagnostic médical) *</label>' +
-          '<textarea id="ss_cr" rows="4" placeholder="Ex : Le [Date] à 10h12, dans l\'atelier technique, découverte de M. Martin (42 ans) inconscient face à un départ de feu non contrôlable...">' + (draft.crSecours || "") + '</textarea>' +
+          '<textarea id="ss_cr" rows="4" placeholder="Rédigez votre compte rendu factuel et horodaté selon QQOQCP (circonstances, gestes réalisés, alerte, relève — sans diagnostic médical)...">' + (draft.crSecours || "") + '</textarea>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-ss" style="margin-top:12px;">Valider la surveillance, l\'hygiène &amp; le compte rendu</button>' +
         '<div id="ss-global-fb" style="margin-top:12px;"></div>' +

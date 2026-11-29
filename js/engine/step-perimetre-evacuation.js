@@ -77,7 +77,7 @@ window.Arago.Engine.StepPerimetreEvacuation = {
         attHtml +
         '<div class="field-group" style="margin-top:14px;">' +
           '<label>Votre synthèse opérationnelle (ordre des actions + effectif estimé à évacuer) *</label>' +
-          '<textarea id="pe_plan_action" rows="3" placeholder="Ex : 1) J\'isole sans toucher le colis, je fais reculer les 3 élèves du couloir, 2) Je m\'éloigne à >100m pour alerter le 17 et la direction, 3) Évacuation CDI (29 pers.), salle des profs (5)...">' + (draft.planAction || "") + '</textarea>' +
+          '<textarea id="pe_plan_action" rows="3" placeholder="Rédigez votre plan d\'action chronologique : isolement, distance de sécurité, alerte et ordre d\'évacuation des locaux...">' + (draft.planAction || "") + '</textarea>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-pe" style="margin-top:12px;">Valider mon dispositif de mise en sécurité</button>' +
         '<div id="pe-fb" style="margin-top:12px;"></div>' +

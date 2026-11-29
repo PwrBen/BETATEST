@@ -323,7 +323,7 @@ window.Arago.Engine.Runner = {
         rows +
         '<div class="field-group" style="margin-top:12px;">' +
           '<label>Mes points à améliorer sur cette étape</label>' +
-          '<input type="text" id="self-eval-note-' + stepId + '" value="' + (saved.note || "").replace(/"/g, "&quot;") + '" placeholder="Ex : Penser à préciser le caractère volontaire de la vérification..." />' +
+          '<input type="text" id="self-eval-note-' + stepId + '" value="' + (saved.note || "").replace(/"/g, "&quot;") + '" placeholder="Notez librement votre point de vigilance ou axe d\'amélioration personnel..." />' +
         '</div>' +
       '</div>'
     );

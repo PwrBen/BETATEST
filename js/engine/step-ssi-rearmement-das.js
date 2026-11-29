@@ -67,7 +67,7 @@ window.Arago.Engine.StepSsiRearmementDas = {
         '<h3>3. Traçabilité au PCS — Entrée de main courante (QQOQCP)</h3>' +
         '<div class="field-group">' +
           '<label>Rédigez la consignation complète sur la main courante du PCS (heures, Zone 04 / DM 12, levée de doute par Alpha 2, cause chariot, réarmement DM/ECS/CMSI, remise en attente de tous les DAS, retour en veille) *</label>' +
-          '<textarea id="sr_mc" rows="4" placeholder="Ex : 14h05 : Alarme feu Zone 04 (DM n° 12, niveau 1 couloir Est). Acquittement 14h05, envoi Alpha 2 en levée de doute. 14h08 : Levée de doute négative (chariot de livraison ayant heurté le DM 12). Réarmement physique du DM 12 à la clé, réarmement ECS puis CMSI, remise en position d\'attente des portes coupe-feu et de tous les DAS (désenfumage, clapets, CTA, ascenseurs, accès). 14h15 : SSI en veille (0 dérangement).">' + (draft.mainCourante || "") + '</textarea>' +
+          '<textarea id="sr_mc" rows="4" placeholder="Rédigez votre entrée de main courante PCS chronologique et factuelle (QQOQCP : alarme, levée de doute, cause, réarmements, remise en attente DAS et état final)...">' + (draft.mainCourante || "") + '</textarea>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-sr" style="margin-top:12px;">Contrôler la remise en sécurité &amp; voir les corrigés</button>' +
         '<div id="sr-fb" style="margin-top:12px;"></div>' +

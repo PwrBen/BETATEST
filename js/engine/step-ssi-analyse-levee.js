@@ -68,7 +68,7 @@ window.Arago.Engine.StepSsiAnalyseLevee = {
               '<option value="intrusion"' + (draft.diagOrigine === "intrusion" ? " selected" : "") + '>Contact d\'alarme intrusion</option>' +
             '</select></div>' +
           '<div class="field-group"><label>Localisation à partir du plan des zones *</label>' +
-            '<input type="text" id="sa_zone" value="' + (draft.diagZone || "").replace(/"/g, "&quot;") + '" placeholder="Ex : Zone 04 — Niveau 1, Couloir Est près Issue B"></div>' +
+            '<input type="text" id="sa_zone" value="' + (draft.diagZone || "").replace(/"/g, "&quot;") + '" placeholder="Indiquez le numéro de zone, le niveau et le secteur relevés sur le tableau ECS..."></div>' +
           '<div class="field-group"><label>Signification tactique d\'un DM (Chap. 08) *</label>' +
             '<select id="sa_risque" class="fire-select">' +
               '<option value="">Sélectionner…</option>' +
@@ -84,7 +84,7 @@ window.Arago.Engine.StepSsiAnalyseLevee = {
         '<div class="check-grid">' + eqHtml + '</div>' +
         '<div class="field-group" style="margin-top:14px;">' +
           '<label>Rédigez votre ordre radio depuis le PCS à Alpha 2 (Règle n°1 : indicatifs uniquement, localisation précise, origine DM 12, consigne porte chaude + retour radio) *</label>' +
-          '<textarea id="sa_radio" rows="3" placeholder="Ex : Alpha 2 de PCS, alarme feu Zone 04 sur déclencheur manuel n° 12, niveau 1 couloir Est près issue B. Partez immédiatement en levée de doute avec extincteur et clé de réarmement DM, vérifiez l\'absence de feu/fumée et rendez compte, parlez !">' + (draft.ordreRadio || "") + '</textarea>' +
+          '<textarea id="sa_radio" rows="3" placeholder="Rédigez votre ordre radio réglementaire (indicatifs uniquement, zone/origine de l\'alarme, consignes de sécurité et demande de retour)...">' + (draft.ordreRadio || "") + '</textarea>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-sa" style="margin-top:12px;">Valider l\'analyse &amp; l\'envoi en levée de doute</button>' +
         '<div id="sa-fb" style="margin-top:12px;"></div>' +

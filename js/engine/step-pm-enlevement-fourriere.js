@@ -77,7 +77,7 @@ window.Arago.Engine.StepPmEnlevementFourriere = {
           '<div class="field-group"><label>Heure de demande de mise en fourrière *</label><input type="time" id="ef_hdem" value="' + (draft.heureDemande || "") + '"></div>' +
           '<div class="field-group"><label>Heure d\'enlèvement effectif par la dépanneuse *</label><input type="time" id="ef_henl" value="' + (draft.heureEnlevement || "") + '"></div>' +
           '<div class="field-group" style="grid-column:1/-1;"><label>Fiche descriptive d\'état du véhicule B avant chargement (rayures, rétroviseur, pneu, photos — prévention litiges Art. 1240 CC) *</label>' +
-          '<textarea id="ef_etat" rows="3" placeholder="Ex : Renault Clio bleue DM-309-PR, carrosserie globalement intacte sauf rayure aile avant droite (20 cm) et enjoliveur arrière gauche manquant, pneu arrière droit sous-gonflé, vitres fermées. 4 photos horodatées réalisées avant chargement...">' + (draft.ficheEtat || "") + '</textarea></div>' +
+          '<textarea id="ef_etat" rows="3" placeholder="Décrivez précisément l\'état extérieur du véhicule avant chargement (identification, carrosserie, vitres, pneus, anomalies préexistantes et photos réalisées)...">' + (draft.ficheEtat || "") + '</textarea></div>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-ef" style="margin-top:10px;">Valider la procédure d\'enlèvement &amp; voir les corrigés</button>' +
         '<div id="ef-fb" style="margin-top:12px;"></div>' +

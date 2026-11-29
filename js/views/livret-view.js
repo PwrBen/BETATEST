@@ -42,12 +42,12 @@ window.Arago.LivretView = {
               '</td>' +
               '<td class="td-critere">' + c.critere + '</td>' +
               '<td class="td-note" colspan="5">' +
-                '<div class="radio-scale">' +
-                  '<label><input type="radio" name="' + c.name + '" value="0"><span class="radio-btn radio-btn-mm">- -</span></label>' +
-                  '<label><input type="radio" name="' + c.name + '" value="1"><span class="radio-btn radio-btn-mp">- +</span></label>' +
-                  '<label><input type="radio" name="' + c.name + '" value="2"><span class="radio-btn radio-btn-p">+</span></label>' +
-                  '<label><input type="radio" name="' + c.name + '" value="3"><span class="radio-btn radio-btn-pp">++</span></label>' +
-                  '<label><input type="radio" name="' + c.name + '" value="na"><span class="radio-btn radio-btn-na">N/E</span></label>' +
+                '<div class="radio-scale is-locked" title="Positionnement automatique via les évaluations de modules">' +
+                  '<label><input type="radio" name="' + c.name + '" value="0" disabled><span class="radio-btn radio-btn-mm">- -</span></label>' +
+                  '<label><input type="radio" name="' + c.name + '" value="1" disabled><span class="radio-btn radio-btn-mp">- +</span></label>' +
+                  '<label><input type="radio" name="' + c.name + '" value="2" disabled><span class="radio-btn radio-btn-p">+</span></label>' +
+                  '<label><input type="radio" name="' + c.name + '" value="3" disabled><span class="radio-btn radio-btn-pp">++</span></label>' +
+                  '<label><input type="radio" name="' + c.name + '" value="na" disabled><span class="radio-btn radio-btn-na">N/E</span></label>' +
                 '</div>' +
               '</td>' +
             '</tr>'
@@ -88,10 +88,7 @@ window.Arago.LivretView = {
     // Identité
     var idFields = [
       ["nom_eleve", "nom"],
-      ["classe_eleve", "classe"],
-      ["nom_entreprise", "entreprise"],
-      ["nom_tuteur", "tuteur"],
-      ["tel_tuteur", "tel_tuteur"]
+      ["classe_eleve", "classe"]
     ];
     idFields.forEach(function (pair) {
       var el = document.getElementById(pair[0]);
@@ -104,7 +101,7 @@ window.Arago.LivretView = {
       if (ta) ta.value = st.livret.commentaires[fid] || "";
     });
     var nt = document.getElementById("noteTuteur");
-    if (nt) nt.value = st.livret.noteTuteur || "";
+    if (nt) nt.value = st.livret.noteTuteur || "Réservée à l'enseignant";
 
     // Radios et provenances
     this.syncRadiosAndProvenance(st);
@@ -126,28 +123,10 @@ window.Arago.LivretView = {
             var vetoHtml = res.autoEntry.veto ? '<span class="prov-badge prov-veto">⚠ Veto légal</span>' : "";
             provEl.innerHTML =
               '<span class="prov-badge prov-auto">Validé via : ' + res.autoEntry.moduleTitre + ' (' + pts + '/20 · ' + res.autoEntry.date + ')</span>' + vetoHtml;
-          } else if (res.source === "manual") {
-            var resetBtn = res.autoEntry
-              ? '<button type="button" class="prov-reset" data-reset="' + c.name + '">Rétablir auto</button>'
-              : "";
-            provEl.innerHTML = '<span class="prov-badge prov-manual">Positionné manuellement</span>' + resetBtn;
           } else {
-            provEl.innerHTML = "";
+            provEl.innerHTML = '<span class="prov-badge" style="background:var(--surface3);color:var(--text-muted);">En attente de validation module</span>';
           }
         });
-      });
-    });
-
-    // Bind reset buttons
-    document.querySelectorAll(".prov-reset").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var key = btn.getAttribute("data-reset");
-        var st = window.Arago.Store.load();
-        delete st.livret.surchargesManuelles[key];
-        window.Arago.Store.save(st);
-        self.syncRadiosAndProvenance(st);
-        self.recalc();
-        window.Arago.Config.showToast("Note automatique du module rétablie.");
       });
     });
   },
@@ -158,10 +137,7 @@ window.Arago.LivretView = {
     // Identité -> Store
     var idFields = [
       ["nom_eleve", "nom"],
-      ["classe_eleve", "classe"],
-      ["nom_entreprise", "entreprise"],
-      ["nom_tuteur", "tuteur"],
-      ["tel_tuteur", "tel_tuteur"]
+      ["classe_eleve", "classe"]
     ];
     idFields.forEach(function (pair) {
       var el = document.getElementById(pair[0]);
@@ -185,28 +161,7 @@ window.Arago.LivretView = {
       });
     });
 
-    // Note tuteur -> Store
-    var nt = document.getElementById("noteTuteur");
-    if (nt) {
-      nt.addEventListener("input", function () {
-        var st = window.Arago.Store.load();
-        st.livret.noteTuteur = nt.value;
-        window.Arago.Store.save(st);
-      });
-    }
-
-    // Radios -> Surcharge manuelle
-    document.getElementById("livret-fonctions-root").addEventListener("change", function (e) {
-      if (e.target && e.target.type === "radio") {
-        var key = e.target.name;
-        var val = e.target.value;
-        var st = window.Arago.Store.load();
-        st.livret.surchargesManuelles[key] = val;
-        window.Arago.Store.save(st);
-        self.syncRadiosAndProvenance(st);
-        self.recalc();
-      }
-    });
+    // Positionnement manuel verrouillé : les niveaux sont alimentés uniquement par les évaluations de modules.
 
     // Sticky bar au scroll
     window.addEventListener("scroll", function () {
@@ -247,7 +202,7 @@ window.Arago.LivretView = {
     } else {
       mentEl.textContent = "—";
       mentEl.style.color = "var(--text-muted)";
-      mentDet.textContent = "Évaluez des critères ou validez un module pour obtenir la proposition";
+      mentDet.textContent = "Validez des modules de formation pour obtenir la proposition";
     }
 
     ["f1", "f2", "f3", "f4"].forEach(function (fid) {
@@ -311,7 +266,8 @@ window.Arago.LivretView = {
             '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
               '<button type="button" class="nav-btn" data-toggle-proc="' + idx + '">👁 Consulter la fiche</button>' +
               '<button type="button" class="nav-btn nav-btn-primary" data-print-proc="' + sh.moduleId + '">🖨 Fiche Procédure</button>' +
-              (sh.ficheE32 ? '<button type="button" class="nav-btn" data-print-e32="' + sh.moduleId + '">📑 Fiche E32</button>' : '') +
+              (sh.ficheE32 ? '<button type="button" class="nav-btn" data-docx-e32="' + sh.moduleId + '" title="Télécharger la Fiche d\'Activité en Word (.docx)">📝 Word</button>' : '') +
+              (sh.ficheE32 ? '<button type="button" class="nav-btn" data-print-e32="' + sh.moduleId + '">📑 Aperçu E32</button>' : '') +
               '<button type="button" class="nav-btn" data-pdf-module="' + sh.moduleId + '" title="Télécharger le dossier PDF complet du module pour validation enseignant">📥 PDF Dossier</button>' +
             '</div>' +
           '</div>' +
@@ -340,6 +296,16 @@ window.Arago.LivretView = {
       });
     });
 
+    root.querySelectorAll("[data-docx-e32]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var mid = btn.getAttribute("data-docx-e32");
+        var meta = self.registry.filter(function (m) { return m.id === mid; })[0];
+        if (window.Arago.E32DocxExport) {
+          window.Arago.E32DocxExport.downloadDocx(mid, meta);
+        }
+      });
+    });
+
     root.querySelectorAll("[data-print-e32]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         var mid = btn.getAttribute("data-print-e32");
@@ -359,19 +325,17 @@ window.Arago.LivretView = {
     });
   },
 
-  collectExportData: function () {
+  collectExportData: function (fillMissingWithNA) {
     var st = window.Arago.Store.load();
     var stats = window.Arago.Sync.computeStats(this.referentiel, st);
     var valMap = {};
     Object.keys(stats.resolvedMap).forEach(function (k) {
-      valMap[k] = stats.resolvedMap[k].valeur;
+      var v = stats.resolvedMap[k].valeur;
+      valMap[k] = (v === null && fillMissingWithNA) ? "na" : v;
     });
     return {
       eleve: st.eleve.nom || "",
       classe: st.eleve.classe || "",
-      entreprise: st.eleve.entreprise || "",
-      tuteur: st.eleve.tuteur || "",
-      tel: st.eleve.tel_tuteur || "",
       comment_f1: st.livret.commentaires.f1 || "",
       comment_f2: st.livret.commentaires.f2 || "",
       comment_f3: st.livret.commentaires.f3 || "",
@@ -415,31 +379,21 @@ window.Arago.LivretView = {
   },
 
   completerNE: function () {
-    var st = window.Arago.Store.load();
-    var stats = window.Arago.Sync.computeStats(this.referentiel, st);
-    Object.keys(stats.resolvedMap).forEach(function (k) {
-      if (stats.resolvedMap[k].valeur === null) {
-        st.livret.surchargesManuelles[k] = "na";
-      }
-    });
-    window.Arago.Store.save(st);
-    this.syncRadiosAndProvenance(st);
-    this.recalc();
     this.fermerModal();
-    this._executeAction(this._pendingAction);
+    this._executeAction(this._pendingAction, true);
   },
 
   envoyerDirectement: function () {
     this.fermerModal();
-    this._executeAction(this._pendingAction);
+    this._executeAction(this._pendingAction, false);
   },
 
   fermerModal: function () {
     document.getElementById("modal-ne").classList.remove("open");
   },
 
-  _executeAction: function (action) {
-    var d = this.collectExportData();
+  _executeAction: function (action, fillMissingWithNA) {
+    var d = this.collectExportData(Boolean(fillMissingWithNA));
     if (action === "pdf") {
       window.Arago.PdfExport.exportPDF(this.referentiel, d);
     } else {

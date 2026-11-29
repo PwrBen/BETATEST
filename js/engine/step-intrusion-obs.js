@@ -52,11 +52,11 @@ window.Arago.Engine.StepIntrusionObs = {
         '<div class="form-grid">' +
           '<div class="field-group" style="grid-column:1/-1;">' +
             '<label>A. Message d\'alerte au responsable de sécurité du site *</label>' +
-            '<textarea id="io_msg_resp" rows="3" placeholder="Bonjour, agent de sûreté en poste sur l\'entrepôt. Déclenchement d\'alarme périmétrique, présence confirmée sur caméra...">' + (draft.msgResp || "") + '</textarea>' +
+            '<textarea id="io_msg_resp" rows="3" placeholder="Rédigez votre message d\'alerte au responsable du site (identification, faits observés, zone, actions engagées)...">' + (draft.msgResp || "") + '</textarea>' +
           '</div>' +
           '<div class="field-group" style="grid-column:1/-1;">' +
             '<label>B. Message d\'alerte aux forces de l\'ordre (17 / 112) *</label>' +
-            '<textarea id="io_msg_police" rows="3" placeholder="Bonjour, agent de sécurité de l\'entrepôt industriel [Nom / Adresse]. Intrusion confirmée par alarme et vidéoprotection...">' + (draft.msgPolice || "") + '</textarea>' +
+            '<textarea id="io_msg_police" rows="3" placeholder="Rédigez votre appel au 17 (identité, adresse, nature de l\'intrusion, nombre/tenues, localisation, accueil prévu)...">' + (draft.msgPolice || "") + '</textarea>' +
           '</div>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-io">Contrôler mon analyse &amp; comparer aux corrigés</button>' +

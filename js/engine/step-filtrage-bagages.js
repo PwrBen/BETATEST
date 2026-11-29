@@ -84,7 +84,7 @@ window.Arago.Engine.StepFiltrageBagages = {
         refusOpts +
         '<div class="field-group" style="margin-top:14px;">' +
           '<label>Formule professionnelle pour passer de l\'inspection visuelle à la fouille du fond du sac (consentement exprès obligatoire) *</label>' +
-          '<textarea id="bag_phrase" rows="2" placeholder="Ex : Bonjour Monsieur, dans le cadre de la sécurisation du match (Art. L613-3 CSI), m\'autorisez-vous à déplacer votre sweat-shirt pour vérifier le fond de votre sac à dos, s\'il vous plaît ?">' + (draft.phraseConsent || "") + '</textarea>' +
+          '<textarea id="bag_phrase" rows="2" placeholder="Rédigez votre formule courtoise (vouvoiement) demandant explicitement l\'accord du spectateur pour contrôler le fond du sac...">' + (draft.phraseConsent || "") + '</textarea>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-bag" style="margin-top:12px;">Valider le Poste 2 &amp; comparer aux corrigés</button>' +
         '<div id="bag-global-fb" style="margin-top:12px;"></div>' +

@@ -5,7 +5,7 @@
   "redactionConfig": {
     "titre": "Acte C (suite) — Message d'alerte d'urgence au 17 (Véhicule suspect)",
     "label": "Votre script d'alerte complet destiné au 17 *",
-    "placeholder": "Bonjour, agent de sécurité du centre hospitalier... À 14h45 devant le hall des Urgences, véhicule suspect...",
+    "placeholder": "Rédigez votre appel au 17 depuis la zone sécurisée (identité, lieu, véhicule suspect, suspicion, périmètre, évacuation)...",
     "resultTitre": "Votre message d'alerte au 17 d'évaluation",
     "competences": [
       "c_a13_c3",

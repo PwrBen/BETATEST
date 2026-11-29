@@ -69,12 +69,9 @@ window.Arago.Sync = {
 
   /**
    * Calcule la valeur effective d'une compétence pour le livret
-   * en tenant compte des modules validés et d'une éventuelle surcharge manuelle.
+   * EXCLUSIVEMENT à partir des évaluations de modules validées (aucun positionnement manuel élève).
    */
   resolveCompetency: function (state, compKey) {
-    var manual = state.livret && state.livret.surchargesManuelles
-      ? state.livret.surchargesManuelles[compKey]
-      : undefined;
     var history = (state.historiqueCompetences && state.historiqueCompetences[compKey]) || [];
 
     var autoEntry = null;
@@ -106,15 +103,6 @@ window.Arago.Sync = {
           return Number(cur.valeur) >= Number(best.valeur) ? cur : best;
         }, null);
       }
-    }
-
-    if (manual !== undefined && manual !== null) {
-      return {
-        valeur: manual,
-        source: "manual",
-        autoEntry: autoEntry,
-        historyCount: history.length
-      };
     }
 
     if (autoEntry) {

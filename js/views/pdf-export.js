@@ -32,10 +32,8 @@ window.Arago.PdfExport = {
     html += "<p>" + window.Arago.Config.SCHOOL + " · " + window.Arago.Config.PROMO + "</p></div>";
 
     html += "<div class='section-hdr'>IDENTIFICATION</div><div class='id-grid'>";
-    html += "<div><span>Élève : </span><strong>" + (d.eleve || "—") + (d.classe ? " (" + d.classe + ")" : "") + "</strong></div>";
-    html += "<div><span>Entreprise / Service : </span><strong>" + (d.entreprise || "—") + "</strong></div>";
-    html += "<div><span>Tuteur / Évaluateur : </span><strong>" + (d.tuteur || "—") + "</strong></div>";
-    html += "<div><span>Téléphone tuteur : </span><strong>" + (d.tel || "—") + "</strong></div></div>";
+    html += "<div><span>Élève : </span><strong>" + (d.eleve || "—") + "</strong></div>";
+    html += "<div><span>Classe : </span><strong>" + (d.classe || "—") + "</strong></div></div>";
 
     var scaleConfig = [
       { v: "0", label: "- -<br>Débutant", bg: "#8a3020" },
@@ -196,14 +194,10 @@ window.Arago.PdfExport = {
     doc.setTextColor(0, 0, 0); doc.setFontSize(8);
     var hw = (W - 2 * M) / 2;
     doc.setFont("helvetica", "bold"); doc.text("Eleve :", M, y + 4);
-    doc.setFont("helvetica", "normal"); doc.text((d.eleve || "—") + (d.classe ? " (" + d.classe + ")" : ""), M + 22, y + 4);
-    doc.setFont("helvetica", "bold"); doc.text("Entreprise :", M + hw, y + 4);
-    doc.setFont("helvetica", "normal"); doc.text(d.entreprise || "—", M + hw + 24, y + 4);
-    doc.setFont("helvetica", "bold"); doc.text("Tuteur :", M, y + 9);
-    doc.setFont("helvetica", "normal"); doc.text(d.tuteur || "—", M + 22, y + 9);
-    doc.setFont("helvetica", "bold"); doc.text("Telephone :", M + hw, y + 9);
-    doc.setFont("helvetica", "normal"); doc.text(d.tel || "—", M + hw + 24, y + 9);
-    y += 14;
+    doc.setFont("helvetica", "normal"); doc.text(d.eleve || "-", M + 18, y + 4);
+    doc.setFont("helvetica", "bold"); doc.text("Classe :", M + hw, y + 4);
+    doc.setFont("helvetica", "normal"); doc.text(d.classe || "-", M + hw + 18, y + 4);
+    y += 9;
 
     referentiel.fonctions.forEach(function (fonc) {
       y = checkY(y, 12);

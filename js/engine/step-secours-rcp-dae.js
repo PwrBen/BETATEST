@@ -137,7 +137,7 @@ window.Arago.Engine.StepSecoursRcpDae = {
         '<h3>3. Nouvel appel au 15 (Aggravation) &amp; Mission du témoin (DAE + Accueil secours)</h3>' +
         '<div class="field-group">' +
           '<label>Rédigez le message du NOUVEL appel au 15 (ou consigne au témoin en haut-parleur) pour signaler que la victime en PLS ne respire plus, que vous débutez la RCP 30/2, qu\'un DAE est en cours d\'acheminement et que l\'accueil des secours est assuré *</label>' +
-          '<textarea id="rd_msg15" rows="3" placeholder="Ex : Bonjour, je vous rappelle concernant M. Bernard (58 ans) au hall d\'accueil du [site]. Son état vient de s\'aggraver à 14h16 : il ne respire plus (arrêt cardiaque). Je l\'ai remis sur le dos sur plan dur, je débute immédiatement la RCP 30/2 et le témoin va chercher le DAE puis ira accueillir votre équipe à l\'entrée principale...">' + (draft.messageRappel15 || "") + '</textarea>' +
+          '<textarea id="rd_msg15" rows="3" placeholder="Rédigez votre message de rappel au 15 pour signaler l\'aggravation, les nouveaux gestes en cours, le DAE et l\'accueil des secours...">' + (draft.messageRappel15 || "") + '</textarea>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-rd" style="margin-top:12px;">Valider la RCP, le DAE &amp; le rappel au 15</button>' +
         '<div id="rd-global-fb" style="margin-top:12px;"></div>' +

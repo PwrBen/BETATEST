@@ -126,7 +126,7 @@ window.Arago.Engine.StepLdvelh = {
           '<ol class="proc-step-list">' + stepsHtml + '</ol>' +
           '<div class="field-group" style="margin-top:12px;">' +
             '<label>Ma synthèse personnelle / règle d\'or à retenir (imprimée sur ma fiche de procédure)</label>' +
-            '<textarea id="ld-notes-eleve" rows="2" placeholder="Ex : Je m\'assure toujours de respecter le cadre légal et ma propre sécurité avant toute action...">' + (draft.notesEleve || "") + '</textarea>' +
+            '<textarea id="ld-notes-eleve" rows="2" placeholder="Notez librement le point clé ou le réflexe professionnel que vous retenez de cette simulation...">' + (draft.notesEleve || "") + '</textarea>' +
           '</div>' +
           (guideMeta.syntheseHtml ? '<div class="compare-panel" style="margin-top:14px;">' + guideMeta.syntheseHtml + '</div>' : '') +
         '</div>';

@@ -74,16 +74,16 @@ window.Arago.Engine.StepFiltrageAccueil = {
         '<p style="font-size:13px;color:var(--text-muted);margin-bottom:12px;">Le spectateur du Billet C (contrefaçon) s\'énerve et bloque la file d\'attente en affirmant avoir payé sa place. Rédigez votre réponse verbale (vouvoiement obligatoire, calme, sans jugement) selon la méthode <strong>DESC</strong> du manuel (Chap. 03) :</p>' +
         '<div class="je-block"><div class="je-block-head">D — Décrire les faits (Objectivité, sans jugement)</div>' +
           '<div class="field-group"><label>Phrase factuelle sur le résultat du scanner *</label>' +
-          '<textarea id="fa_d" rows="2" placeholder="Ex : Monsieur, je viens de scanner votre billet et le terminal indique qu\'il s\'agit d\'une contrefaçon non reconnue par le système officiel...">' + (draft.descD || "") + '</textarea></div></div>' +
+          '<textarea id="fa_d" rows="2" placeholder="Formulez un constat objectif et factuel de la situation, sans jugement ni accusation personnelle...">' + (draft.descD || "") + '</textarea></div></div>' +
         '<div class="je-block"><div class="je-block-head">E — Exprimer les conséquences (Impact sur la mission et le flux)</div>' +
           '<div class="field-group"><label>Explication claire de l\'impossibilité d\'accès et de la gêne *</label>' +
-          '<textarea id="fa_e" rows="2" placeholder="Ex : Ma mission est de garantir la validité des accès. Je ne peux pas vous laisser entrer et votre insistance bloque le flux des autres spectateurs...">' + (draft.descE || "") + '</textarea></div></div>' +
+          '<textarea id="fa_e" rows="2" placeholder="Expliquez calmement l\'impact concret de la situation sur votre mission et sur les autres usagers...">' + (draft.descE || "") + '</textarea></div></div>' +
         '<div class="je-block"><div class="je-block-head">S — Spécifier une solution (Action concrète attendue)</div>' +
           '<div class="field-group"><label>Orientation précise (libérer l\'accès, guichet Litiges) *</label>' +
-          '<textarea id="fa_s" rows="2" placeholder="Ex : Je vous demande de libérer l\'accès et, si vous souhaitez contester, de vous rendre au guichet Litiges situé à l\'extérieur...">' + (draft.descS || "") + '</textarea></div></div>' +
+          '<textarea id="fa_s" rows="2" placeholder="Indiquez clairement l\'action concrète attendue et l\'orientation proposée au spectateur...">' + (draft.descS || "") + '</textarea></div></div>' +
         '<div class="je-block"><div class="je-block-head">C — Conclure (Cadre légal / issue finale)</div>' +
           '<div class="field-group"><label>Issue si coopération vs appel OPJ présent sur site si blocage persistant *</label>' +
-          '<textarea id="fa_c" rows="2" placeholder="Ex : Si vous vous écartez maintenant, l\'incident est clos. Si vous persistez à bloquer l\'accès, je devrai solliciter l\'OPJ présent sur site...">' + (draft.descC || "") + '</textarea></div></div>' +
+          '<textarea id="fa_c" rows="2" placeholder="Précisez l\'issue positive en cas de coopération et la suite réglementaire en cas de refus persistant...">' + (draft.descC || "") + '</textarea></div></div>' +
 
         '<button type="button" class="btn btn-primary" id="btn-check-fa">Contrôler le Poste 1 &amp; comparer aux corrigés</button>' +
         '<div id="fa-fb" style="margin-top:12px;"></div>' +

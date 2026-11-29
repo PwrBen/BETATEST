@@ -5,7 +5,7 @@
   "redactionConfig": {
     "titre": "Acte C (suite) — Message d'alerte au 18 / 112 & Compte rendu (Fiche 14)",
     "label": "Votre message d'alerte structuré destiné aux sapeurs-pompiers (18 / 112) *",
-    "placeholder": "Bonjour, [Nom], agent de sécurité incendie au centre commercial 12 rue de la Gare...",
+    "placeholder": "Rédigez votre message d'alerte structuré au 18 / 112 (Qui je suis, Où, Quoi, Qui/victimes, Ce qui a été fait)...",
     "resultTitre": "Votre message d'alerte 18 / 112 d'évaluation",
     "competences": [
       "c_a22_c3",

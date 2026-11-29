@@ -69,7 +69,7 @@ window.Arago.Engine.StepVehiculeId = {
 
       '<div class="form-block">' +
         '<h3>1. Consultation de la Liste blanche des véhicules autorisés (20 véhicules)</h3>' +
-        '<input type="text" class="whitelist-search" id="wl-search" placeholder="🔎 Filtrer par plaque (ex : CD-418-KP ou EL-250-GX), marque ou couleur…">' +
+        '<input type="text" class="whitelist-search" id="wl-search" placeholder="🔎 Rechercher dans la liste blanche par plaque, marque ou couleur…">' +
         '<div class="ref-table-wrap">' +
           '<table class="ref-table"><thead><tr><th>Marque</th><th>Modèle</th><th>Couleur</th><th>Immatriculation</th></tr></thead><tbody id="wl-tbody"></tbody></table>' +
         '</div>' +
@@ -79,9 +79,9 @@ window.Arago.Engine.StepVehiculeId = {
       '<div class="form-block">' +
         '<h3>2. Relevé d\'identification &amp; Message au chef de poste</h3>' +
         '<div class="form-grid">' +
-          '<div class="field-group"><label>Plaque d\'immatriculation *</label><input type="text" id="v1_plaque" value="' + (draft.plaque || "").replace(/"/g, "&quot;") + '" placeholder="Ex : CD-418-KP"></div>' +
-          '<div class="field-group"><label>Marque (et modèle si visible) *</label><input type="text" id="v1_marque" value="' + (draft.marque || "").replace(/"/g, "&quot;") + '" placeholder="Ex : Renault Mégane"></div>' +
-          '<div class="field-group"><label>Couleur *</label><input type="text" id="v1_couleur" value="' + (draft.couleur || "").replace(/"/g, "&quot;") + '" placeholder="Ex : Gris clair"></div>' +
+          '<div class="field-group"><label>Plaque d\'immatriculation *</label><input type="text" id="v1_plaque" value="' + (draft.plaque || "").replace(/"/g, "&quot;") + '" placeholder="Format : AA-123-BB"></div>' +
+          '<div class="field-group"><label>Marque (et modèle si visible) *</label><input type="text" id="v1_marque" value="' + (draft.marque || "").replace(/"/g, "&quot;") + '" placeholder="Saisissez la marque et le modèle observés..."></div>' +
+          '<div class="field-group"><label>Couleur *</label><input type="text" id="v1_couleur" value="' + (draft.couleur || "").replace(/"/g, "&quot;") + '" placeholder="Indiquez la couleur observée..."></div>' +
         '</div>' +
 
         '<p style="font-size:13px;font-weight:600;margin:10px 0 6px;">Le véhicule figure-t-il sur la liste blanche des véhicules autorisés ?</p>' +
@@ -98,7 +98,7 @@ window.Arago.Engine.StepVehiculeId = {
 
         '<div class="field-group" style="margin-top:10px;">' +
           '<label>Message radio / compte rendu au chef de poste *</label>' +
-          '<textarea id="v1_msg" rows="3" placeholder="Chef de poste de Delta 1 (indicatif radio), je suis devant l\'entrée principale, je vois un véhicule mal garé...">' + (draft.messageChef || "") + '</textarea>' +
+          '<textarea id="v1_msg" rows="3" placeholder="Rédigez votre compte rendu radio réglementaire au chef de poste (indicatifs, localisation, véhicule relevé, vérification liste blanche, suite)...">' + (draft.messageChef || "") + '</textarea>' +
         '</div>' +
 
         '<button type="button" class="btn btn-primary" id="btn-check-v1" style="margin-top:12px;">Vérifier mon relevé &amp; comparer aux corrigés</button>' +

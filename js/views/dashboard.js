@@ -345,6 +345,7 @@ window.Arago.Dashboard = {
 
     var numStr = m.ordre ? "#" + (m.ordre < 10 ? "0" : "") + m.ordre : "";
     var hasPdf = Boolean(ms && (ms.evaluation || (ms.brouillons && ms.brouillons.ficheE32 && ms.brouillons.ficheE32.validated)));
+    var hasE32 = Boolean(ms && ms.brouillons && ms.brouillons.ficheE32 && ((ms.brouillons.ficheE32.structureIMM || "").trim() || (ms.brouillons.ficheE32.deroulAvant || "").trim()));
 
     return (
       '<article class="module-card ' + (isDispo ? "" : "coming-soon") + '">' +
@@ -361,6 +362,9 @@ window.Arago.Dashboard = {
         '<div class="module-card-foot">' +
           '<span class="module-meta">⏱ ' + m.duree + ' · ' + m.niveau + '</span>' +
           '<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">' +
+            (hasE32
+              ? '<button type="button" class="nav-btn" data-docx-mod="' + m.id + '" title="Télécharger la Fiche d\'Activité au format Word (.docx) modifiable">📝 Word</button>'
+              : '') +
             (hasPdf
               ? '<button type="button" class="nav-btn" data-pdf-mod="' + m.id + '" title="Télécharger le Dossier PDF complet (Évaluation + Fiche E32) pour l\'enseignant">📥 PDF Prof</button>'
               : '') +
@@ -407,6 +411,16 @@ window.Arago.Dashboard = {
     });
 
     container.innerHTML = html || '<div class="card"><p style="color:var(--text-muted);">Aucun module ne correspond à cette combinaison de filtres.</p></div>';
+
+    container.querySelectorAll("[data-docx-mod]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var mid = btn.getAttribute("data-docx-mod");
+        var meta = self.registry.filter(function (x) { return x.id === mid; })[0];
+        if (window.Arago.E32DocxExport) {
+          window.Arago.E32DocxExport.downloadDocx(mid, meta);
+        }
+      });
+    });
 
     container.querySelectorAll("[data-pdf-mod]").forEach(function (btn) {
       btn.addEventListener("click", function () {

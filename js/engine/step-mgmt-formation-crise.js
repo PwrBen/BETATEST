@@ -76,7 +76,7 @@ window.Arago.Engine.StepMgmtFormationCrise = {
         '<p style="font-size:13px;color:var(--text-muted);margin-bottom:8px;">Rédigez l\'ordre radio que vous transmettez depuis le PCS à <strong>Alpha 1</strong> (levée de doute + attaque éventuelle début de feu Niveau 2 réserve) en appliquant les 3 règles d\'or radio (indicatifs uniquement, jamais de nom patronymique, demande de collationnement / Parlez) :</p>' +
         '<div class="field-group">' +
           '<label>Votre ordre radio de chef de poste à Alpha 1 *</label>' +
-          '<textarea id="mf_radio" rows="3" placeholder="Ex : Alpha 1 de Chef PCS, alarme feu confirmée Niveau 2 réserve Est. Rendez-vous sur zone avec extincteur adapté et clé passe, testez la porte du dos de la main, intervenez uniquement si début de feu avec repli libre et rendez compte immédiatement. Collationnez, parlez !">' + (draft.ordreRadioCrise || "") + '</textarea>' +
+          '<textarea id="mf_radio" rows="3" placeholder="Rédigez votre ordre radio de commandement (indicatifs uniquement, mission précise, lieu, moyens/consignes de sécurité, demande de compte rendu et collationnement)...">' + (draft.ordreRadioCrise || "") + '</textarea>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-mf" style="margin-top:12px;">Valider la pédagogie &amp; le commandement de crise</button>' +
         '<div id="mf-global-fb" style="margin-top:12px;"></div>' +

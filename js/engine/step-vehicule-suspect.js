@@ -41,8 +41,8 @@ window.Arago.Engine.StepVehiculeSuspect = {
       '<div class="form-block">' +
         '<h3>1. Relevé d\'observation à distance sur le Véhicule 2</h3>' +
         '<div class="form-grid">' +
-          '<div class="field-group"><label>Immatriculation relevée *</label><input type="text" id="vs_plaque" value="' + (draft.plaque || "").replace(/"/g, "&quot;") + '" placeholder="Ex : AH-642-TG"></div>' +
-          '<div class="field-group"><label>Marque &amp; couleur *</label><input type="text" id="vs_mc" value="' + (draft.marqueCouleur || "").replace(/"/g, "&quot;") + '" placeholder="Ex : Peugeot gris foncé"></div>' +
+          '<div class="field-group"><label>Immatriculation relevée *</label><input type="text" id="vs_plaque" value="' + (draft.plaque || "").replace(/"/g, "&quot;") + '" placeholder="Format : AA-123-BB"></div>' +
+          '<div class="field-group"><label>Marque &amp; couleur *</label><input type="text" id="vs_mc" value="' + (draft.marqueCouleur || "").replace(/"/g, "&quot;") + '" placeholder="Saisissez la marque et la couleur relevées à distance..."></div>' +
         '</div>' +
         '<p style="font-size:13px;font-weight:600;margin:10px 0 8px;">Cochez tous les critères de suspicion visibles sur la photographie :</p>' +
         '<div class="check-grid">' + indicesHtml + '</div>' +
@@ -56,7 +56,7 @@ window.Arago.Engine.StepVehiculeSuspect = {
         '<div class="radius-btns">' + radBtns + '</div>' +
         '<div class="field-group" style="margin-top:14px;">' +
           '<label>Rédigez la procédure complète que vous mettez en place (ISOLER, ALERTER 17 à distance, ÉVACUER, ATTENDRE démineurs + attitudes) *</label>' +
-          '<textarea id="vs_proc" rows="4" placeholder="1. NE PAS APPROCHER / NE RIEN TOUCHER. 2. ISOLER un périmètre de 100 m minimum autour du véhicule Peugeot AH-642-TG...">' + (draft.procedure || "") + '</textarea>' +
+          '<textarea id="vs_proc" rows="4" placeholder="Listez dans l\'ordre chronologique les mesures de mise en sécurité, d\'alerte, d\'évacuation et d\'attente des secours...">' + (draft.procedure || "") + '</textarea>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-vs" style="margin-top:12px;">Valider la procédure Véhicule suspect</button>' +
         '<div id="vs-fb" style="margin-top:12px;"></div>' +

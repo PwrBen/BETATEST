@@ -44,29 +44,29 @@ window.Arago.Engine.StepRapportCroise = {
 
         '<div class="je-block"><div class="je-block-head">1. Informations clés du témoignage (Serge)</div>' +
           '<div class="field-group"><label>Identité/fonction, heure, observation visuelle/sonore, direction de fuite *</label>' +
-          '<textarea id="rc_tem" rows="2" placeholder="Serge (agent d\'entretien), vers 02h30 en sortant les poubelles par la porte du hall : silhouette à capuche sombre devant la porte vitrée principale, bruit de verre brisé, fuite rapide par la cour arrière...">' + (draft.temoinSynth || "") + '</textarea></div>' +
+          '<textarea id="rc_tem" rows="2" placeholder="Résumez factuellement l\'identité du témoin, l\'heure, sa position et ce qu\'il a vu ou entendu...">' + (draft.temoinSynth || "") + '</textarea></div>' +
         '</div>' +
 
         '<div class="je-block"><div class="je-block-head">2. Croisement avec le constat photo &amp; la vidéoprotection</div>' +
           '<div class="field-group"><label>Mise en cohérence des 3 ressources (porte vitrée principale + tentative effraction arrière + témoignage 02h30) *</label>' +
-          '<textarea id="rc_crois" rows="3" placeholder="La fuite par la cour arrière rapportée par Serge à 02h30 recoupe la tentative d\'effraction filmée à l\'arrière du site et le bris de la façade vitrée constaté à la ronde matinale...">' + (draft.croisement || "") + '</textarea></div>' +
+          '<textarea id="rc_crois" rows="3" placeholder="Expliquez les concordances temporelles et spatiales entre le constat photo, la vidéo et le témoignage...">' + (draft.croisement || "") + '</textarea></div>' +
         '</div>' +
 
         '<div class="je-block"><div class="je-block-head">3. Nature, étendue &amp; estimation des dommages</div>' +
           '<div class="field-group"><label>Dégâts constatés, estimation cohérente et impacts (sécurité, fermeture, coût vitrage) *</label>' +
-          '<textarea id="rc_deg" rows="2" placeholder="Deux grands panneaux vitrés brisés avec ouverture complète, risque de coupure et défaut de clos/couvert nécessitant un remplacement urgent...">' + (draft.degatsEstim || "") + '</textarea></div>' +
+          '<textarea id="rc_deg" rows="2" placeholder="Décrivez l\'étendue des dégâts, les risques immédiats et l\'impact sur la sûreté du bâtiment...">' + (draft.degatsEstim || "") + '</textarea></div>' +
         '</div>' +
 
         '<div class="je-block"><div class="je-block-head">4. Actions entreprises &amp; suites (Dépôt de plainte)</div>' +
           '<div class="field-group"><label>Actions réalisées (photos, balisage zone, alerte maintenance, extraction vidéo, recueil témoin) *</label>' +
-          '<textarea id="rc_act" rows="3" placeholder="Sécurisation et balisage de la zone verre brisé, dossier photographique multi-angles, alerte maintenance pour mise en sécurité provisoire, isolation des enregistrements vidéo...">' + (draft.actions || "") + '</textarea></div>' +
+          '<textarea id="rc_act" rows="3" placeholder="Listez l\'ensemble des mesures de sécurisation, de conservation des preuves et d\'alerte réalisées...">' + (draft.actions || "") + '</textarea></div>' +
           '<p style="font-size:13px;font-weight:600;margin:12px 0 6px;">Un dépôt de plainte est-il pertinent dans cette situation ?</p>' +
           '<div class="decision-pills">' +
             '<button type="button" class="decision-pill' + (draft.plainte === "oui" ? " active" : "") + '" data-rc-pl="oui">OUI — Plainte fortement recommandée (direction / représentant légal)</button>' +
             '<button type="button" class="decision-pill' + (draft.plainte === "non" ? " active" : "") + '" data-rc-pl="non">NON — Simple nettoyage sans suite judiciaire</button>' +
           '</div>' +
           '<div class="field-group"><label>Justifiez la pertinence de la plainte (infraction pénale, enquête police, assurance) *</label>' +
-          '<input type="text" id="rc_pl_just" value="' + (draft.plainteJustif || "").replace(/"/g, "&quot;") + '" placeholder="Ex : Dégradation volontaire (art. 322-1 CP) + tentative d\'effraction, préjudice important, indispensable pour enquête OPJ et prise en charge assurance."></div>' +
+          '<input type="text" id="rc_pl_just" value="' + (draft.plainteJustif || "").replace(/"/g, "&quot;") + '" placeholder="Justifiez votre recommandation sur les plans pénal, opérationnel et assurantiel..."></div>' +
         '</div>' +
 
         '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">' +

@@ -60,36 +60,36 @@ window.Arago.Engine.StepMcIntrusion = {
 
         '<div class="je-block"><div class="je-block-head">2. Description de l\'intrus</div>' +
           '<div class="form-grid">' +
-            '<div class="field-group"><label>Sexe *</label><input type="text" id="mci_sexe" value="' + (draft.sexe || "").replace(/"/g, "&quot;") + '" placeholder="Masculin"></div>' +
-            '<div class="field-group"><label>Âge approximatif *</label><input type="text" id="mci_age" value="' + (draft.age || "").replace(/"/g, "&quot;") + '" placeholder="Adulte"></div>' +
-            '<div class="field-group"><label>Taille *</label><input type="text" id="mci_taille" value="' + (draft.taille || "").replace(/"/g, "&quot;") + '" placeholder="Environ 1,80 m"></div>' +
-            '<div class="field-group" style="grid-column:1/-1;"><label>Tenue / vêtements *</label><input type="text" id="mci_tenue" value="' + (draft.tenue || "").replace(/"/g, "&quot;") + '" placeholder="Veste noire à capuche, pantalon sombre, baskets blanches"></div>' +
-            '<div class="field-group" style="grid-column:1/-1;"><label>Autres signes distinctifs / attitude</label><input type="text" id="mci_signes" value="' + (draft.signes || "").replace(/"/g, "&quot;") + '" placeholder="Ex : Aucune agressivité manifestée, fuite rapide à pied"></div>' +
+            '<div class="field-group"><label>Sexe *</label><input type="text" id="mci_sexe" value="' + (draft.sexe || "").replace(/"/g, "&quot;") + '" placeholder="Sexe observé..."></div>' +
+            '<div class="field-group"><label>Âge approximatif *</label><input type="text" id="mci_age" value="' + (draft.age || "").replace(/"/g, "&quot;") + '" placeholder="Tranche d\'âge estimée..."></div>' +
+            '<div class="field-group"><label>Taille *</label><input type="text" id="mci_taille" value="' + (draft.taille || "").replace(/"/g, "&quot;") + '" placeholder="Taille estimée..."></div>' +
+            '<div class="field-group" style="grid-column:1/-1;"><label>Tenue / vêtements *</label><input type="text" id="mci_tenue" value="' + (draft.tenue || "").replace(/"/g, "&quot;") + '" placeholder="Décrivez la tenue vestimentaire (du bas vers le haut)..."></div>' +
+            '<div class="field-group" style="grid-column:1/-1;"><label>Autres signes distinctifs / attitude</label><input type="text" id="mci_signes" value="' + (draft.signes || "").replace(/"/g, "&quot;") + '" placeholder="Signes particuliers, objets portés ou attitude observée..."></div>' +
           '</div>' +
         '</div>' +
 
         '<div class="je-block"><div class="je-block-head">3. Direction de fuite</div>' +
-          '<div class="field-group"><label>Direction précise et corrélation caméras *</label><input type="text" id="mci_fuite" value="' + (draft.fuite || "").replace(/"/g, "&quot;") + '" placeholder="Fuite à pied en direction de la grille Est à vitesse soutenue..."></div>' +
+          '<div class="field-group"><label>Direction précise et corrélation caméras *</label><input type="text" id="mci_fuite" value="' + (draft.fuite || "").replace(/"/g, "&quot;") + '" placeholder="Indiquez le sens de fuite, le moyen utilisé et les caméras concernées..."></div>' +
         '</div>' +
 
         '<div class="je-block"><div class="je-block-head">4. Constat matériel</div>' +
           '<div class="form-grid">' +
-            '<div class="field-group"><label>Dégradations constatées *</label><textarea id="mci_deg" rows="2" placeholder="Chaînes sécurisant le local technique forcées...">' + (draft.degradations || "") + '</textarea></div>' +
-            '<div class="field-group"><label>Objets volés / manquants *</label><textarea id="mci_vols" rows="2" placeholder="Matériel électronique paraissant dérobé dans le local technique...">' + (draft.vols || "") + '</textarea></div>' +
+            '<div class="field-group"><label>Dégradations constatées *</label><textarea id="mci_deg" rows="2" placeholder="Décrivez factuellement les effractions ou dégradations constatées...">' + (draft.degradations || "") + '</textarea></div>' +
+            '<div class="field-group"><label>Objets volés / manquants *</label><textarea id="mci_vols" rows="2" placeholder="Indiquez les biens manquants apparents sans faire de supposition...">' + (draft.vols || "") + '</textarea></div>' +
           '</div>' +
         '</div>' +
 
         '<div class="je-block"><div class="je-block-head">5. Actions menées</div>' +
           '<div class="form-grid">' +
-            '<div class="field-group"><label>Observation de la zone &amp; non-poursuite *</label><input type="text" id="mci_act_obs" value="' + (draft.actObs || "").replace(/"/g, "&quot;") + '" placeholder="Renoncement à la poursuite par mesure de sécurité, sécurisation du local technique..."></div>' +
-            '<div class="field-group"><label>Alerte du responsable *</label><input type="text" id="mci_act_resp" value="' + (draft.actResp || "").replace(/"/g, "&quot;") + '" placeholder="OUI — Responsable du site informé immédiatement"></div>' +
-            '<div class="field-group"><label>Transmission aux forces de l\'ordre *</label><input type="text" id="mci_act_pol" value="' + (draft.actPolice || "").replace(/"/g, "&quot;") + '" placeholder="OUI — Signalement et liste des biens transmis via main courante"></div>' +
-            '<div class="field-group"><label>Photos ou vidéos prises / conservées</label><input type="text" id="mci_act_vid" value="' + (draft.actVideo || "").replace(/"/g, "&quot;") + '" placeholder="Isolation des caméras bâtiment C, zone Sud et grille Est (02h30-02h45)"></div>' +
+            '<div class="field-group"><label>Observation de la zone &amp; non-poursuite *</label><input type="text" id="mci_act_obs" value="' + (draft.actObs || "").replace(/"/g, "&quot;") + '" placeholder="Précisez vos mesures de surveillance, sécurité et non-poursuite..."></div>' +
+            '<div class="field-group"><label>Alerte du responsable *</label><input type="text" id="mci_act_resp" value="' + (draft.actResp || "").replace(/"/g, "&quot;") + '" placeholder="Précisez si le responsable a été alerté, l\'heure et les consignes reçues..."></div>' +
+            '<div class="field-group"><label>Transmission aux forces de l\'ordre *</label><input type="text" id="mci_act_pol" value="' + (draft.actPolice || "").replace(/"/g, "&quot;") + '" placeholder="Indiquez l\'heure d\'appel aux forces de l\'ordre et les éléments transmis..."></div>' +
+            '<div class="field-group"><label>Photos ou vidéos prises / conservées</label><input type="text" id="mci_act_vid" value="' + (draft.actVideo || "").replace(/"/g, "&quot;") + '" placeholder="Références des caméras et plages horaires sauvegardées au PCS..."></div>' +
           '</div>' +
         '</div>' +
 
         '<div class="je-block"><div class="je-block-head">6. Remarques complémentaires</div>' +
-          '<div class="field-group"><label>Mesures conservatoires / impacts opérationnels</label><textarea id="mci_rem" rows="2" placeholder="Ex : Chaînes forcées laissées en l\'état pour relevé d\'empreintes OPJ, remise en sécurisation provisoire après passage police...">' + (draft.remarques || "") + '</textarea></div>' +
+          '<div class="field-group"><label>Mesures conservatoires / impacts opérationnels</label><textarea id="mci_rem" rows="2" placeholder="Indiquez les mesures conservatoires prises pour préserver les traces et la sécurité du site...">' + (draft.remarques || "") + '</textarea></div>' +
         '</div>' +
 
         '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">' +

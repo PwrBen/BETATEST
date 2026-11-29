@@ -59,25 +59,17 @@
     <div class="section-title">Identification</div>
     <div class="identity-card">
       <div class="field-group">
-        <label>Nom de l'élève évalué</label>
-        <input type="text" id="nom_eleve" placeholder="Nom et prénom de l'élève">
+        <label>Nom et prénom de l'élève évalué</label>
+        <input type="text" id="nom_eleve" class="readonly-input" readonly>
       </div>
       <div class="field-group">
         <label>Classe</label>
-        <input type="text" id="classe_eleve" placeholder="1BPMS / TBPMS">
+        <input type="text" id="classe_eleve" class="readonly-input" readonly>
       </div>
-      <div class="field-group">
-        <label>Entreprise / Service de sécurité · sûreté</label>
-        <input type="text" id="nom_entreprise" placeholder="Nom de l'entreprise ou du service">
-      </div>
-      <div class="field-group">
-        <label>Nom du tuteur / enseignant évaluateur</label>
-        <input type="text" id="nom_tuteur" placeholder="Nom et prénom de l'évaluateur">
-      </div>
-      <div class="field-group">
-        <label>Numéro de téléphone du tuteur</label>
-        <input type="tel" id="tel_tuteur" placeholder="06 XX XX XX XX">
-      </div>
+    </div>
+
+    <div class="lock-info-banner">
+      <strong>🔒 Fiche de compétences en lecture seule :</strong> les niveaux de compétences (<code>- -</code>, <code>- +</code>, <code>+</code>, <code>++</code>) sont positionnés <strong>automatiquement</strong> lors de la réussite aux évaluations des modules. L'élève ne peut pas les modifier manuellement.
     </div>
 
     <div class="legend">
@@ -138,13 +130,13 @@
       <div class="note-box">
         <div class="note-label">Mention correspondante</div>
         <div class="mention-box" id="mentionCalc">—</div>
-        <div class="note-sub" id="mentionDetail">Évaluez les critères ou validez un module</div>
+        <div class="note-sub" id="mentionDetail">Validez des modules de formation pour calculer votre niveau</div>
       </div>
       <div class="note-tuteur-wrap">
-        <label>Note attribuée par le tuteur / enseignant (/ 20)</label>
-        <input type="number" id="noteTuteur" min="0" max="20" step="0.5" placeholder="—">
+        <label>Validation officielle enseignant (/ 20)</label>
+        <input type="text" id="noteTuteur" class="readonly-input" readonly value="Réservée à l'enseignant">
         <div style="font-family:var(--font-cond);font-size:12px;color:var(--text-muted);">
-          L'évaluateur peut ajuster manuellement la note finale
+          Validée officiellement par l'enseignant lors du report sur Pronote
         </div>
       </div>
     </div>
@@ -158,7 +150,7 @@
       <div class="modal-box">
         <div class="modal-title" id="modal-title">⚠ Évaluation incomplète</div>
         <div class="modal-body">
-          Certaines compétences n'ont pas encore été positionnées. Vous pouvez les passer automatiquement en <strong>N/E — Non Évalué</strong> avant d'exporter le livret.
+          Certaines compétences n'ont pas encore été évaluées via les modules. Vous pouvez les afficher en <strong>N/E — Non Évalué</strong> dans le document exporté.
         </div>
         <div class="modal-count">
           <strong id="modal-ne-count">0</strong>
@@ -189,6 +181,7 @@
   <script src="js/core/store.js"></script>
   <script src="js/core/livret-sync.js"></script>
   <script src="js/core/procedure-sheet.js"></script>
+  <script src="js/core/e32-docx-export.js"></script>
   <script src="js/core/module-pdf-export.js"></script>
   <script src="js/views/pdf-export.js"></script>
   <script src="js/views/livret-view.js"></script>

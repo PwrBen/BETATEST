@@ -5,7 +5,7 @@
   "redactionConfig": {
     "titre": "Acte C (suite) — Compte rendu de mise en fourrière destiné à l'OPJ (QQOQCP)",
     "label": "Votre compte rendu factuel d'APJA (Art. 21-2 / L2224-2 CPP 2029) *",
-    "placeholder": "Mercredi à 10h00, Place de la Gare, lors de la 2ème constatation (J+8) sur la Citroën C4 noire HT-884-NV...",
+    "placeholder": "Rédigez votre compte rendu d'APJA destiné à l'OPJ (QQOQCP : 2ème constatation, état du véhicule, fourrière)...",
     "resultTitre": "Votre compte rendu APJA de mise en fourrière (OPJ)",
     "competences": [
       "c_a41_c6",

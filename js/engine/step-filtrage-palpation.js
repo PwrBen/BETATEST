@@ -90,7 +90,7 @@ window.Arago.Engine.StepFiltragePalpation = {
         renderRadioQ("fp_obj", data.qObjetRigide, draft.qObjetRigide) +
         '<div class="field-group" style="margin-top:12px;">' +
           '<label>Rédigez la phrase exacte que vous prononcez en sentant un objet rigide sous le blouson du spectateur *</label>' +
-          '<textarea id="fp_phrase" rows="2" placeholder="Ex : Monsieur, je sens un objet rigide sous votre veste. Je ne vais pas y toucher ; veuillez reculer d\'un pas et me présenter vous-même cet objet, s\'il vous plaît.">' + (draft.phraseDecouverte || "") + '</textarea>' +
+          '<textarea id="fp_phrase" rows="2" placeholder="Rédigez votre demande calme et ferme (vouvoiement) en respectant vos limites légales et votre distance de sécurité...">' + (draft.phraseDecouverte || "") + '</textarea>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="btn-check-fp" style="margin-top:12px;">Valider le Poste 3 &amp; comparer aux corrigés</button>' +
         '<div id="fp-global-fb" style="margin-top:12px;"></div>' +
