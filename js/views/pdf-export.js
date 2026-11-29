@@ -75,15 +75,39 @@ window.Arago.PdfExport = {
       html += "<div class='section-hdr' style='margin-top:18px;page-break-before:always;'>ANNEXES — FICHES DE PROCÉDURE RÉALISÉES PAR L'ÉLÈVE (" + d.procedureSheets.length + ")</div>";
       d.procedureSheets.forEach(function (sh) {
         html += "<div class='fonc-hdr' style='margin-top:10px;'>" + esc(sh.titre).toUpperCase() + " — " + esc(sh.date) + "</div>";
-        if (sh.ldvelh && sh.ldvelh.steps.length > 0) {
-          html += "<div class='act-hdr'>Parcours « Livre dont vous êtes le Héros » — " + esc(sh.ldvelh.jauge1Label) + " : " + sh.ldvelh.jauge1 + "% · " + esc(sh.ldvelh.jauge2Label) + " : " + sh.ldvelh.jauge2 + "%</div>";
-          html += "<table><thead><tr><th style='width:10%;'>Étape</th><th style='width:24%;'>Phase</th><th style='width:42%;'>Procédure exécutée par l'élève</th><th style='width:24%;'>Référence</th></tr></thead><tbody>";
-          sh.ldvelh.steps.forEach(function (stItem, idx) {
-            html += "<tr><td><strong>" + (idx + 1) + "</strong> (§" + stItem.num + ")</td><td>" + esc(stItem.phase) + "</td><td><strong>" + esc(stItem.etapeProcedure || stItem.choixTexte) + "</strong></td><td>" + esc(stItem.referenceLegale || "Protocole") + "</td></tr>";
-          });
-          html += "</tbody></table>";
-          if (sh.ldvelh.notesEleve) {
-            html += "<div class='comment-block'><strong>Synthèse élève :</strong><br>" + esc(sh.ldvelh.notesEleve).replace(/\n/g, "<br>") + "</div>";
+        if (sh.ldvelh && (sh.ldvelh.steps.length > 0 || sh.ldvelh.fullLog.length > 0 || sh.ldvelh.erreurs.length > 0)) {
+          var ld = sh.ldvelh;
+          html += "<div class='act-hdr'>Parcours « Livre dont vous êtes le Héros » — " + ld.tentatives + " tentative(s) · " + ld.erreurs.length + " erreur(s)" + (ld.vetoCount > 0 ? " (dont " + ld.vetoCount + " veto)" : "") + " · " + esc(ld.jauge1Label) + " : " + ld.jauge1 + "% · " + esc(ld.jauge2Label) + " : " + ld.jauge2 + "%</div>";
+          if (ld.steps.length > 0) {
+            html += "<table><thead><tr><th style='width:10%;'>Étape</th><th style='width:24%;'>Phase</th><th style='width:42%;'>Procédure validée par l'élève</th><th style='width:24%;'>Référence</th></tr></thead><tbody>";
+            ld.steps.forEach(function (stItem, idx) {
+              html += "<tr><td><strong>" + (idx + 1) + "</strong> (§" + stItem.num + ")</td><td>" + esc(stItem.phase) + "</td><td><strong>" + esc(stItem.etapeProcedure || stItem.choixTexte) + "</strong></td><td>" + esc(stItem.referenceLegale || "Protocole") + "</td></tr>";
+            });
+            html += "</tbody></table>";
+          }
+          if (ld.erreurs.length > 0) {
+            html += "<div class='comment-block' style='border-left-color:#8a3020;background:#fae8e6;'><strong>⚠ Erreurs commises dans le LDVELH (" + ld.erreurs.length + ") :</strong><br>"
+              + ld.erreurs.map(function (er, idx) {
+                  return (idx + 1) + ". [" + (er.severite === "veto" ? "VETO" : "ERREUR") + " · Tent. #" + (er.tentative || 1) + " · §" + er.num + " · " + esc(er.phase) + "] " + esc(er.choixTexte)
+                    + (er.feedback ? " <em>(" + esc(er.feedback) + ")</em>" : "");
+                }).join("<br>")
+              + "</div>";
+          } else if (ld.completed) {
+            html += "<div class='comment-block' style='border-left-color:#2e6e3a;background:#eef6ee;'><strong>✓ Parcours sans faute :</strong> aucune erreur commise dans le LDVELH.</div>";
+          }
+          if (ld.fullLog.length > 0) {
+            html += "<div class='comment-block'><strong>Parcours chronologique complet (" + ld.fullLog.length + " actions) :</strong><br>"
+              + ld.fullLog.map(function (ev, idx) {
+                  if (ev.type === "choice") return (idx + 1) + ". [" + ev.statut.toUpperCase() + "] §" + ev.num + " → §" + ev.nextNum + " : " + esc(ev.choixTexte);
+                  if (ev.type === "back") return (idx + 1) + ". [RETOUR] §" + ev.fromNum + " → §" + ev.toNum;
+                  if (ev.type === "restart") return (idx + 1) + ". [RELANCE] Tentative #" + ev.tentative;
+                  if (ev.type === "success") return (idx + 1) + ". [SUCCÈS] §" + ev.num;
+                  return "";
+                }).filter(Boolean).join("<br>")
+              + "</div>";
+          }
+          if (ld.notesEleve) {
+            html += "<div class='comment-block'><strong>Synthèse élève :</strong><br>" + esc(ld.notesEleve).replace(/\n/g, "<br>") + "</div>";
           }
         }
         if (sh.productions && sh.productions.length > 0) {
@@ -292,21 +316,62 @@ window.Arago.PdfExport = {
         doc.text(sh.titre.toUpperCase() + " (" + sh.date + ")", M + 2, y + 4.8);
         y += 8;
 
-        if (sh.ldvelh && sh.ldvelh.steps.length > 0) {
+        if (sh.ldvelh && (sh.ldvelh.steps.length > 0 || sh.ldvelh.fullLog.length > 0 || sh.ldvelh.erreurs.length > 0)) {
+          var ld = sh.ldvelh;
           doc.setFont("helvetica", "bold"); doc.setFontSize(7.2); doc.setTextColor(60, 60, 60);
-          doc.text("Parcours LDVELH : " + sh.ldvelh.jauge1Label + " " + sh.ldvelh.jauge1 + "% | " + sh.ldvelh.jauge2Label + " " + sh.ldvelh.jauge2 + "%", M + 1, y + 3.5);
+          doc.text("Parcours LDVELH : " + ld.tentatives + " tent. | " + ld.erreurs.length + " erreur(s)" + (ld.vetoCount > 0 ? " (" + ld.vetoCount + " veto)" : "") + " | " + ld.jauge1Label + " " + ld.jauge1 + "% | " + ld.jauge2Label + " " + ld.jauge2 + "%", M + 1, y + 3.5);
           y += 6;
-          sh.ldvelh.steps.forEach(function (stItem, idx) {
+          ld.steps.forEach(function (stItem, idx) {
             var line = (idx + 1) + ". [§" + stItem.num + " - " + stItem.phase + "] " + (stItem.etapeProcedure || stItem.choixTexte) + (stItem.referenceLegale ? " (" + stItem.referenceLegale + ")" : "");
             var wrapped = doc.splitTextToSize(line, W - 2 * M - 4);
-            var h = wrapped.length * 3.6 + 2;
+            var h = wrapped.length * 3.6 + 1.8;
             y = checkY(y, h);
             doc.setFont("helvetica", "normal"); doc.setFontSize(6.9); doc.setTextColor(20, 20, 20);
             doc.text(wrapped, M + 2, y + 3.2);
             y += h;
           });
-          if (sh.ldvelh.notesEleve) {
-            var nWrap = doc.splitTextToSize("Synthese eleve : " + sh.ldvelh.notesEleve, W - 2 * M - 6);
+          if (ld.erreurs.length > 0) {
+            y = checkY(y, 8);
+            doc.setFont("helvetica", "bold"); doc.setFontSize(7); doc.setTextColor(138, 48, 32);
+            doc.text("Erreurs commises par l'eleve (" + ld.erreurs.length + ") :", M + 2, y + 3.5);
+            y += 5;
+            ld.erreurs.forEach(function (er, idx) {
+              var eLine = (idx + 1) + ". [" + (er.severite === "veto" ? "VETO" : "ERREUR") + " - Tent. #" + (er.tentative || 1) + " - §" + er.num + "] " + er.choixTexte + (er.feedback ? " -> " + er.feedback : "");
+              var eWrap = doc.splitTextToSize(eLine, W - 2 * M - 6);
+              var eh = eWrap.length * 3.5 + 2.5;
+              y = checkY(y, eh);
+              doc.setFillColor(250, 235, 232);
+              doc.rect(M, y, W - 2 * M, eh, "F");
+              doc.setFont("helvetica", "normal"); doc.setFontSize(6.6); doc.setTextColor(110, 30, 20);
+              doc.text(eWrap, M + 3, y + 3.2);
+              y += eh + 1;
+            });
+            doc.setTextColor(20, 20, 20);
+          } else if (ld.completed) {
+            y = checkY(y, 6);
+            doc.setFont("helvetica", "bold"); doc.setFontSize(6.8); doc.setTextColor(46, 110, 58);
+            doc.text("[OK] Parcours LDVELH sans faute (0 erreur).", M + 2, y + 3.5);
+            doc.setTextColor(20, 20, 20);
+            y += 5.5;
+          }
+          if (ld.fullLog.length > 0) {
+            var trailSummary = ld.fullLog.map(function (ev) {
+              if (ev.type === "choice") return "§" + ev.num + "->§" + ev.nextNum + "(" + ev.statut.toUpperCase() + ")";
+              if (ev.type === "back") return "[RETOUR §" + ev.toNum + "]";
+              if (ev.type === "restart") return "[RELANCE #" + ev.tentative + "]";
+              if (ev.type === "success") return "[SUCCES §" + ev.num + "]";
+              return "";
+            }).filter(Boolean).join(" -> ");
+            var tWrap = doc.splitTextToSize("Journal du parcours : " + trailSummary, W - 2 * M - 6);
+            var th = tWrap.length * 3.4 + 3;
+            y = checkY(y, th);
+            doc.setFont("helvetica", "italic"); doc.setFontSize(6.5); doc.setTextColor(70, 70, 70);
+            doc.text(tWrap, M + 2, y + 3);
+            doc.setTextColor(20, 20, 20);
+            y += th + 1;
+          }
+          if (ld.notesEleve) {
+            var nWrap = doc.splitTextToSize("Synthese eleve : " + ld.notesEleve, W - 2 * M - 6);
             y = checkY(y, nWrap.length * 3.6 + 5);
             doc.setFillColor(248, 246, 242);
             doc.rect(M, y, W - 2 * M, nWrap.length * 3.6 + 4, "F");

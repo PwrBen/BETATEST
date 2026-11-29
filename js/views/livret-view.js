@@ -253,7 +253,12 @@ window.Arago.LivretView = {
     var self = this;
     root.innerHTML = sheets.map(function (sh, idx) {
       var ldInfo = sh.ldvelh
-        ? (sh.ldvelh.completed ? "Parcours LDVELH validé (" + sh.ldvelh.steps.length + " étapes)" : "Parcours LDVELH en cours")
+        ? (sh.ldvelh.completed ? "Parcours LDVELH validé" : "Parcours LDVELH en cours")
+          + " (" + sh.ldvelh.tentatives + " tent. · "
+          + (sh.ldvelh.erreurs.length > 0
+              ? sh.ldvelh.erreurs.length + " erreur(s)" + (sh.ldvelh.vetoCount > 0 ? " dont " + sh.ldvelh.vetoCount + " veto" : "")
+              : "0 erreur")
+          + ")"
         : "Productions écrites";
       var evInfo = sh.evaluation ? (" · Éval : " + sh.evaluation.noteSur20.toFixed(1) + "/20") : "";
       return (

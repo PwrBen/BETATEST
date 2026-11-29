@@ -631,13 +631,71 @@ window.Arago.ModulePdfExport = {
     }
 
     // ── SECTION 2 : TRAÇABILITÉ DU TRAVAIL GUIDÉ (CONTRÔLE DE COHÉRENCE) ──
-    drawSectionTitle("TRAÇABILITÉ DU TRAVAIL GUIDÉ (CONTRÔLE DE COHÉRENCE)", [43, 84, 126]);
+    drawSectionTitle("TRAÇABILITÉ DU TRAVAIL GUIDÉ — PARCOURS LDVELH & ERREURS COMMISES", [43, 84, 126]);
 
-    if (sheet.ldvelhSteps && sheet.ldvelhSteps.length > 0) {
-      var ldTxt = sheet.ldvelhSteps.map(function (s, i) {
-        return (i + 1) + ". [" + s.phase + "] " + s.etapeProcedure + (s.referenceLegale ? " (" + s.referenceLegale + ")" : "");
-      }).join("\n");
-      drawTextBlock("Parcours décisionnel validé (Livre dont vous êtes le Héros) :", ldTxt);
+    var ldData = sheet.ldvelh || null;
+    if (ldData && (ldData.steps.length > 0 || ldData.fullLog.length > 0 || ldData.erreurs.length > 0)) {
+      var resumeLd = "Statut : " + (ldData.completed ? "Valide" : "En cours")
+        + "  |  Tentatives : " + ldData.tentatives
+        + "  |  Erreurs commises : " + ldData.erreurs.length + (ldData.vetoCount > 0 ? " (dont " + ldData.vetoCount + " veto)" : "")
+        + "  |  " + ldData.jauge1Label + " : " + ldData.jauge1 + "%  |  " + ldData.jauge2Label + " : " + ldData.jauge2 + "%";
+      drawTextBlock("Bilan de la simulation « Livre dont vous êtes le Héros » :", resumeLd);
+
+      if (ldData.steps.length > 0) {
+        var ldTxt = ldData.steps.map(function (s, i) {
+          return (i + 1) + ". [§" + s.num + " - " + s.phase + "] " + (s.etapeProcedure || s.choixTexte) + (s.referenceLegale ? " (" + s.referenceLegale + ")" : "");
+        }).join("\n");
+        drawTextBlock("Procédure finale validée par l'élève :", ldTxt);
+      }
+
+      if (ldData.erreurs.length > 0) {
+        var errTxt = ldData.erreurs.map(function (er, i) {
+          var sev = er.severite === "veto" ? "[VETO CRITIQUE]" : "[ERREUR / DETOUR]";
+          return (i + 1) + ". " + sev + " Tent. #" + (er.tentative || 1) + " - §" + er.num + " (" + er.phase + ")" + (er.horodatage ? " a " + er.horodatage : "")
+            + " : " + er.choixTexte
+            + (er.feedback ? " -> " + er.feedback : "")
+            + (er.referenceLegale ? " [" + er.referenceLegale + "]" : "");
+        }).join("\n");
+        // Encadré rouge pâle dédié aux erreurs commises
+        var errLines = doc.splitTextToSize(cl(errTxt), CW - 8);
+        ensureSpace(Math.min(errLines.length * 4 + 12, 42));
+        doc.setFont("helvetica", "bold");
+        doc.setFontSize(8.2);
+        doc.setTextColor(138, 48, 32);
+        doc.text(cl("Erreurs commises par l'eleve pendant le LDVELH (" + ldData.erreurs.length + ") :"), M + 2, y);
+        y += 4.2;
+        doc.setFont("helvetica", "normal");
+        doc.setFontSize(7.9);
+        doc.setTextColor(95, 25, 20);
+        for (var ei = 0; ei < errLines.length; ei++) {
+          ensureSpace(5);
+          doc.text(errLines[ei], M + 3, y);
+          y += 3.9;
+        }
+        doc.setTextColor(25, 25, 25);
+        y += 2.5;
+      } else if (ldData.completed) {
+        drawTextBlock("Erreurs commises dans le LDVELH :", "[OK] Parcours sans faute — aucune erreur commise (" + ldData.tentatives + " tentative).");
+      }
+
+      if (ldData.fullLog.length > 0) {
+        var logTxt = ldData.fullLog.map(function (ev, i) {
+          var t = ev.horodatage ? "[" + ev.horodatage + "] " : "";
+          if (ev.type === "choice") {
+            var tag = ev.statut === "veto" ? "[VETO]" : (ev.statut === "warn" ? "[ERREUR]" : "[OK]");
+            return (i + 1) + ". " + t + tag + " §" + ev.num + " -> §" + ev.nextNum + " (" + ev.phase + ") : " + ev.choixTexte;
+          }
+          if (ev.type === "back") return (i + 1) + ". " + t + "[RETOUR] §" + ev.fromNum + " -> §" + ev.toNum;
+          if (ev.type === "restart") return (i + 1) + ". " + t + "[RELANCE] Tentative #" + ev.tentative + " depuis §1";
+          if (ev.type === "success") return (i + 1) + ". " + t + "[SUCCES] §" + ev.num + " - " + (ev.titreNoeud || "Fin de mission reussie");
+          return "";
+        }).filter(Boolean).join("\n");
+        drawTextBlock("Parcours chronologique complet de l'élève (" + ldData.fullLog.length + " actions) :", logTxt);
+      }
+
+      if (ldData.notesEleve) {
+        drawTextBlock("Synthèse personnelle de l'élève (LDVELH) :", ldData.notesEleve);
+      }
     } else {
       drawTextBlock("Parcours décisionnel (LDVELH) :", "Non complété.");
     }
@@ -796,8 +854,30 @@ window.Arago.ModulePdfExport = {
       + "@media print{.no-print{display:none!important;}*{-webkit-print-color-adjust:exact;print-color-adjust:exact;}}</style></head><body>"
       + "<div class='page-header'><h1>FICHE DE COMPÉTENCES (FORMAT LIVRET) &amp; FICHE D'ACTIVITÉ E32</h1><p>Élève : " + esc(sheet.eleve.nom || "-") + " (" + esc(sheet.eleve.classe || "-") + ") · Module : " + esc(sheet.titre) + (ev ? " · Note : " + ev.noteSur20.toFixed(1) + "/20" : "") + "</p></div>"
       + livretHtml
-      + "<h2>Traçabilité du travail guidé (Cohérence)</h2>"
-      + "<div class='box'>" + (sheet.ldvelhSteps || []).map(function (s, i) { return (i + 1) + ". [" + esc(s.phase) + "] " + esc(s.etapeProcedure); }).join("\n") + "</div>"
+      + "<h2>Traçabilité du travail guidé — Parcours LDVELH &amp; Erreurs commises</h2>"
+      + (function () {
+          var ld = sheet.ldvelh;
+          if (!ld) return "<div class='box'>Parcours LDVELH non complété.</div>";
+          var out = "<div class='box'><strong>Bilan LDVELH :</strong> " + (ld.completed ? "Validé" : "En cours") + " · " + ld.tentatives + " tentative(s) · " + ld.erreurs.length + " erreur(s)" + (ld.vetoCount > 0 ? " (dont " + ld.vetoCount + " veto)" : "") + "\n\n";
+          out += "<strong>Procédure validée :</strong>\n" + (ld.steps || []).map(function (s, i) { return (i + 1) + ". [§" + s.num + " · " + esc(s.phase) + "] " + esc(s.etapeProcedure || s.choixTexte); }).join("\n");
+          if (ld.erreurs.length > 0) {
+            out += "\n\n<strong style='color:#8a3020;'>Erreurs commises (" + ld.erreurs.length + ") :</strong>\n" + ld.erreurs.map(function (er, i) {
+              return (i + 1) + ". [" + (er.severite === "veto" ? "VETO" : "ERREUR") + " · Tent. #" + (er.tentative || 1) + " · §" + er.num + "] " + esc(er.choixTexte) + (er.feedback ? " → " + esc(er.feedback) : "");
+            }).join("\n");
+          } else {
+            out += "\n\n<strong style='color:#2e6e3a;'>Aucune erreur commise (parcours sans faute).</strong>";
+          }
+          if (ld.fullLog.length > 0) {
+            out += "\n\n<strong>Journal complet (" + ld.fullLog.length + " actions) :</strong>\n" + ld.fullLog.map(function (ev, i) {
+              if (ev.type === "choice") return (i + 1) + ". [" + ev.statut.toUpperCase() + "] §" + ev.num + " → §" + ev.nextNum + " : " + esc(ev.choixTexte);
+              if (ev.type === "back") return (i + 1) + ". [RETOUR] §" + ev.fromNum + " → §" + ev.toNum;
+              if (ev.type === "restart") return (i + 1) + ". [RELANCE] Tentative #" + ev.tentative;
+              if (ev.type === "success") return (i + 1) + ". [SUCCÈS] §" + ev.num;
+              return "";
+            }).filter(Boolean).join("\n");
+          }
+          return out + "</div>";
+        })()
       + "<div class='page-break'></div>"
       + e32TableHtml
       + "<h2 style='background:#8a3020;'>Validation officielle de l'enseignant &amp; Report Pronote</h2>"

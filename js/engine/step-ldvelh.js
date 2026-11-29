@@ -2,7 +2,14 @@ window.Arago = window.Arago || {};
 window.Arago.Engine = window.Arago.Engine || {};
 
 window.Arago.Engine.StepLdvelh = {
+  _nowTime: function () {
+    var d = new Date();
+    var pad = function (n) { return n < 10 ? "0" + n : String(n); };
+    return pad(d.getHours()) + ":" + pad(d.getMinutes()) + ":" + pad(d.getSeconds());
+  },
+
   render: function (ctx) {
+    var self = this;
     var book = ctx.runner.dialogue;
     var guideMeta = (ctx.runner.guide && (ctx.runner.guide.ldvelh || ctx.runner.guide.simulation)) || {};
     var startId = (book && book.startNode) || "p1";
@@ -19,13 +26,23 @@ window.Arago.Engine.StepLdvelh = {
       jauge2Label: g2Label,
       history: [],
       validatedPath: [],
+      fullLog: [],
+      erreurs: [],
+      tentatives: 1,
       erreursCorrigees: 0,
       completed: false,
       notesEleve: "",
       dateValidation: null
     };
 
-    // Ensure labels are synced
+    // Rétrocompatibilité pour les dossiers déjà commencés
+    if (!Array.isArray(draft.history)) draft.history = [];
+    if (!Array.isArray(draft.validatedPath)) draft.validatedPath = [];
+    if (!Array.isArray(draft.fullLog)) draft.fullLog = [];
+    if (!Array.isArray(draft.erreurs)) draft.erreurs = [];
+    if (!draft.tentatives || draft.tentatives < 1) draft.tentatives = 1;
+
+    // Synchroniser les libellés
     draft.jauge1Label = g1Label;
     draft.jauge2Label = g2Label;
     if (!nodes[draft.currentNode]) draft.currentNode = startId;
@@ -34,8 +51,6 @@ window.Arago.Engine.StepLdvelh = {
     var nextStep = ctx.runner.config.etapes[ctx.stepIdx + 1];
     var prevLabel = prevStep ? ("← " + prevStep.titre) : "← Étape précédente";
     var nextLabel = nextStep ? ("Valider et passer à : " + nextStep.titre + " →") : "Valider cette étape →";
-
-    var videoHtml = "";
 
     var temoignageHtml = guideMeta.temoignageHtml
       ? '<details style="background:var(--surface2);padding:12px 16px;border:0.5px solid var(--border-med);margin-top:8px;">' +
@@ -52,8 +67,7 @@ window.Arago.Engine.StepLdvelh = {
     ctx.stage.innerHTML =
       '<div class="card card-accent">' +
         '<div class="section-title" style="margin-top:0;">📖 Livre dont vous êtes le Héros — ' + ((book && book.titre) || ctx.etape.titre) + '</div>' +
-        '<p>' + ((book && book.intro) || "Chaque décision vous conduit vers un paragraphe numéroté (§). Vos choix construisent automatiquement votre Fiche de Procédure imprimable, consultable par votre enseignant.") + '</p>' +
-        videoHtml +
+        '<p>' + ((book && book.intro) || "Chaque décision vous conduit vers un paragraphe numéroté (§). Votre parcours complet — y compris les erreurs et corrections — est enregistré sur votre Fiche de Procédure consultable par l'enseignant.") + '</p>' +
         temoignageHtml +
       '</div>' +
 
@@ -116,13 +130,20 @@ window.Arago.Engine.StepLdvelh = {
         );
       }).join("");
 
+      var nbErr = draft.erreurs.length;
+      var nbVetos = draft.erreurs.filter(function (e) { return e.severite === "veto"; }).length;
+      var errNoticeHtml = nbErr === 0
+        ? '<div class="feedback-banner ok" style="margin:10px 0;"><strong>✓ Parcours sans faute :</strong> aucune erreur enregistrée (' + draft.tentatives + ' tentative).</div>'
+        : '<div class="feedback-banner warn" style="margin:10px 0;"><strong>📊 Suivi pédagogique enregistré :</strong> ' + nbErr + ' erreur(s) commise(s)' + (nbVetos > 0 ? ' (dont ' + nbVetos + ' veto critique)' : '') + ' sur ' + draft.tentatives + ' tentative(s). Ce parcours détaillé apparaîtra sur la fiche consultable par votre enseignant.</div>';
+
       zone.innerHTML =
         '<div class="proc-sheet-preview">' +
           '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px;">' +
             '<h3 style="font-family:var(--font-title);font-size:22px;letter-spacing:2px;margin:0;">📋 Fiche de procédure construite par l\'élève</h3>' +
             '<button type="button" class="btn btn-primary" id="btn-print-ld-sheet">🖨 Imprimer ma Fiche de Procédure (A4)</button>' +
           '</div>' +
-          '<p style="font-size:13px;color:var(--text-muted);">Cette fiche est enregistrée dans votre dossier et sera automatiquement visible par l\'enseignant lors de la consultation/édition de vos résultats.</p>' +
+          '<p style="font-size:13px;color:var(--text-muted);">Cette fiche (incluant votre parcours complet et vos éventuelles erreurs corrigées) est enregistrée dans votre dossier et consultable par l\'enseignant.</p>' +
+          errNoticeHtml +
           '<ol class="proc-step-list">' + stepsHtml + '</ol>' +
           '<div class="field-group" style="margin-top:12px;">' +
             '<label>Ma synthèse personnelle / règle d\'or à retenir (imprimée sur ma fiche de procédure)</label>' +
@@ -228,31 +249,78 @@ window.Arago.Engine.StepLdvelh = {
           var ch = node.choix[ci];
           var prevJ1 = draft.jauge1;
           var prevJ2 = draft.jauge2;
+          var nextN = nodes[ch.next];
+          var statut = ch.statut || "ok";
+          var now = self._nowTime();
 
-          draft.history.push({
+          var stepEntry = {
             nodeId: draft.currentNode,
             num: node.num,
+            nextNum: nextN ? nextN.num : "?",
             phase: node.phase || node.titre,
+            titreNoeud: node.titre || "",
             choixTexte: ch.texte,
             etapeProcedure: ch.etapeProcedure || ch.texte,
-            statut: ch.statut || "ok",
+            statut: statut,
             referenceLegale: ch.referenceLegale || "",
             feedback: ch.feedback || "",
             prevJ1: prevJ1,
             prevJ2: prevJ2
+          };
+
+          draft.history.push(stepEntry);
+
+          // Enregistrement permanent dans le journal chronologique complet (non effacé par retour arrière/restart)
+          draft.fullLog.push({
+            type: "choice",
+            horodatage: now,
+            tentative: draft.tentatives,
+            nodeId: draft.currentNode,
+            num: node.num,
+            nextNum: nextN ? nextN.num : "?",
+            phase: node.phase || node.titre,
+            titreNoeud: node.titre || "",
+            choixTexte: ch.texte,
+            etapeProcedure: ch.etapeProcedure || ch.texte,
+            statut: statut,
+            referenceLegale: ch.referenceLegale || "",
+            feedback: ch.feedback || ""
           });
+
+          // Enregistrement permanent de toute erreur (veto ou avertissement/détour)
+          if (statut === "veto" || statut === "warn") {
+            draft.erreurs.push({
+              horodatage: now,
+              tentative: draft.tentatives,
+              num: node.num,
+              nextNum: nextN ? nextN.num : "?",
+              phase: node.phase || node.titre,
+              titreNoeud: node.titre || "",
+              choixTexte: ch.texte,
+              etapeProcedure: ch.etapeProcedure || ch.texte,
+              severite: statut,
+              referenceLegale: ch.referenceLegale || "",
+              feedback: ch.feedback || (nextN && nextN.bilan) || ""
+            });
+          }
 
           draft.jauge1 = Math.max(0, Math.min(100, draft.jauge1 + (ch.deltaJ1 || 0)));
           draft.jauge2 = Math.max(0, Math.min(100, draft.jauge2 + (ch.deltaJ2 || 0)));
           draft.currentNode = ch.next;
 
-          var nextN = nodes[ch.next];
           if (nextN && nextN.isEnd && nextN.endType === "success") {
             draft.completed = true;
             draft.dateValidation = new Date().toLocaleDateString("fr-FR");
-            // Keep clean validated path (only constructive/ok procedure actions)
             draft.validatedPath = draft.history.filter(function (h) {
               return h.statut === "ok" && h.etapeProcedure;
+            });
+            draft.fullLog.push({
+              type: "success",
+              horodatage: now,
+              tentative: draft.tentatives,
+              num: nextN.num,
+              phase: nextN.phase || "Mission accomplie",
+              titreNoeud: nextN.titre || "Fin de mission réussie"
             });
           }
 
@@ -267,11 +335,23 @@ window.Arago.Engine.StepLdvelh = {
       if (btnBack) {
         btnBack.addEventListener("click", function () {
           if (draft.history.length === 0) return;
+          var fromNode = nodes[draft.currentNode];
           var popped = draft.history.pop();
           draft.currentNode = popped.nodeId;
           draft.jauge1 = popped.prevJ1 !== undefined ? popped.prevJ1 : 100;
           draft.jauge2 = popped.prevJ2 !== undefined ? popped.prevJ2 : 100;
           draft.erreursCorrigees = (draft.erreursCorrigees || 0) + 1;
+
+          // Consigner le retour arrière dans le journal permanent (sans effacer l'erreur précédente !)
+          draft.fullLog.push({
+            type: "back",
+            horodatage: self._nowTime(),
+            tentative: draft.tentatives,
+            fromNum: fromNode ? fromNode.num : "?",
+            toNum: popped.num,
+            motif: "Retour au paragraphe §" + popped.num + " pour corriger la décision"
+          });
+
           ctx.runner.saveDraft("ldvelh", draft);
           renderNode();
           renderProcedureSheetBox();
@@ -282,10 +362,20 @@ window.Arago.Engine.StepLdvelh = {
       var btnRestart = document.getElementById("btn-ld-restart");
       if (btnRestart) {
         btnRestart.addEventListener("click", function () {
+          draft.tentatives = (draft.tentatives || 1) + 1;
           draft.currentNode = startId;
           draft.jauge1 = 100;
           draft.jauge2 = 100;
           draft.history = [];
+
+          // Consigner la nouvelle tentative dans le journal permanent (sans effacer les erreurs antérieures !)
+          draft.fullLog.push({
+            type: "restart",
+            horodatage: self._nowTime(),
+            tentative: draft.tentatives,
+            motif: "Nouvelle tentative #" + draft.tentatives + " depuis le § 1"
+          });
+
           ctx.runner.saveDraft("ldvelh", draft);
           renderNode();
           renderProcedureSheetBox();

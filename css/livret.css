@@ -382,3 +382,61 @@ input[type=radio]:checked + .radio-btn-na { background: #6e6b66; color: #fff; }
 .radio-scale.is-locked label:hover .radio-btn {
   filter: none;
 }
+
+/* ── SUIVI ENSEIGNANT : PARCOURS COMPLET & ERREURS LDVELH ── */
+.ld-err-box {
+  margin: 10px 0;
+  padding: 10px 12px;
+  background: var(--red-bg);
+  border: 0.5px solid var(--red);
+  border-left: 4px solid var(--red);
+  font-size: 12.5px;
+}
+.ld-err-box.clean {
+  background: var(--green-bg);
+  border-color: var(--green);
+  border-left-color: var(--green);
+}
+.ld-err-list {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+.ld-err-list li {
+  margin-bottom: 6px;
+  line-height: 1.45;
+}
+.ld-sev-tag {
+  display: inline-block;
+  padding: 1px 6px;
+  font-family: var(--font-cond);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin-right: 4px;
+}
+.ld-sev-veto { background: var(--red); color: #fff; }
+.ld-sev-warn { background: var(--orange); color: #fff; }
+.ld-sev-ok   { background: var(--green); color: #fff; }
+.ld-sev-nav  { background: var(--surface3); color: var(--text-muted); border: 0.5px solid var(--border-med); }
+.ld-log-details {
+  margin-top: 8px;
+  background: var(--surface);
+  border: 0.5px solid var(--border-med);
+  padding: 8px 12px;
+  font-size: 12.5px;
+}
+.ld-log-details summary {
+  cursor: pointer;
+  font-family: var(--font-cond);
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+[data-theme="dark"] .ld-log-details summary { color: #60a5fa; }
+.ld-log-list {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+.ld-log-list li { margin-bottom: 4px; line-height: 1.45; }

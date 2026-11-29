@@ -185,9 +185,33 @@ window.Arago.ProcedureSheet = {
       pushProd("Production écrite d'évaluation finale", ev.redaction);
     }
 
+    var ldFullLog = (ld && Array.isArray(ld.fullLog)) ? ld.fullLog : [];
+    var ldErreurs = (ld && Array.isArray(ld.erreurs)) ? ld.erreurs : [];
+    // Rétrocompatibilité : si fullLog vide mais history présent, en déduire le parcours
+    if (ldFullLog.length === 0 && ld && Array.isArray(ld.history) && ld.history.length > 0) {
+      ldFullLog = ld.history.map(function (h) {
+        return {
+          type: "choice",
+          horodatage: "",
+          tentative: ld.tentatives || 1,
+          num: h.num,
+          nextNum: h.nextNum || "?",
+          phase: h.phase || "",
+          titreNoeud: h.titreNoeud || "",
+          choixTexte: h.choixTexte || h.etapeProcedure || "",
+          etapeProcedure: h.etapeProcedure || h.choixTexte || "",
+          statut: h.statut || "ok",
+          referenceLegale: h.referenceLegale || "",
+          feedback: h.feedback || ""
+        };
+      });
+    }
+    var vetoCount = ldErreurs.filter(function (e) { return e.severite === "veto"; }).length;
+    var warnCount = ldErreurs.filter(function (e) { return e.severite === "warn"; }).length;
+
     var ficheE32 = br.ficheE32 || null;
     var hasE32 = Boolean(ficheE32 && ((ficheE32.structureIMM || "").trim().length > 0 || (ficheE32.deroulAvant || "").trim().length > 0));
-    var hasContent = ldvelhSteps.length > 0 || productions.length > 0 || Boolean(ev) || hasE32;
+    var hasContent = ldvelhSteps.length > 0 || ldFullLog.length > 0 || ldErreurs.length > 0 || productions.length > 0 || Boolean(ev) || hasE32;
     if (!hasContent) return null;
 
     return {
@@ -197,15 +221,21 @@ window.Arago.ProcedureSheet = {
       eleve: st.eleve,
       statut: ms.statut,
       date: (ld && ld.dateValidation) || ms.dateValidation || new Date().toLocaleDateString("fr-FR"),
+      dateValidation: (ld && ld.dateValidation) || ms.dateValidation || new Date().toLocaleDateString("fr-FR"),
       ldvelh: ld ? {
         completed: Boolean(ld.completed),
         jauge1Label: ld.jauge1Label || "Légalité / Procédure",
         jauge2Label: ld.jauge2Label || "Sécurité / Dignité",
         jauge1: ld.jauge1 !== undefined ? ld.jauge1 : 100,
         jauge2: ld.jauge2 !== undefined ? ld.jauge2 : 100,
+        tentatives: ld.tentatives || 1,
         erreursCorrigees: ld.erreursCorrigees || 0,
+        vetoCount: vetoCount,
+        warnCount: warnCount,
         notesEleve: ld.notesEleve || "",
-        steps: ldvelhSteps
+        steps: ldvelhSteps,
+        fullLog: ldFullLog,
+        erreurs: ldErreurs
       } : null,
       productions: productions,
       evaluation: ev,
@@ -224,21 +254,63 @@ window.Arago.ProcedureSheet = {
     var esc = this.escapeHtml;
     var html = "";
 
-    if (sheet.ldvelh && sheet.ldvelh.steps.length > 0) {
+    if (sheet.ldvelh && (sheet.ldvelh.steps.length > 0 || sheet.ldvelh.fullLog.length > 0 || sheet.ldvelh.erreurs.length > 0)) {
+      var ld = sheet.ldvelh;
+      var nbErr = ld.erreurs.length;
       html += "<strong>Parcours pratique « Livre dont vous êtes le Héros » ("
-        + (sheet.ldvelh.completed ? "Validé" : "En cours") + " · "
-        + esc(sheet.ldvelh.jauge1Label) + " : " + sheet.ldvelh.jauge1 + "% · "
-        + esc(sheet.ldvelh.jauge2Label) + " : " + sheet.ldvelh.jauge2 + "%"
-        + (sheet.ldvelh.erreursCorrigees > 0 ? " · " + sheet.ldvelh.erreursCorrigees + " détour(s) corrigé(s)" : "")
-        + ") :</strong>";
-      html += "<ol class='proc-inline-list'>";
-      sheet.ldvelh.steps.forEach(function (s) {
-        html += "<li><strong>§" + s.num + " (" + esc(s.phase) + ") —</strong> " + esc(s.etapeProcedure || s.choixTexte)
-          + (s.referenceLegale ? " <em style='color:var(--text-muted);'>[" + esc(s.referenceLegale) + "]</em>" : "") + "</li>";
-      });
-      html += "</ol>";
-      if (sheet.ldvelh.notesEleve) {
-        html += "<div class='proc-prod-box'><strong>Synthèse personnelle de l'élève :</strong>\n" + esc(sheet.ldvelh.notesEleve) + "</div>";
+        + (ld.completed ? "Validé" : "En cours") + " · "
+        + ld.tentatives + " tentative(s) · "
+        + nbErr + " erreur(s)" + (ld.vetoCount > 0 ? " dont " + ld.vetoCount + " veto(s)" : "") + " · "
+        + esc(ld.jauge1Label) + " : " + ld.jauge1 + "% · "
+        + esc(ld.jauge2Label) + " : " + ld.jauge2 + "%) :</strong>";
+
+      if (ld.steps.length > 0) {
+        html += "<ol class='proc-inline-list'>";
+        ld.steps.forEach(function (s) {
+          html += "<li><strong>§" + s.num + " (" + esc(s.phase) + ") —</strong> " + esc(s.etapeProcedure || s.choixTexte)
+            + (s.referenceLegale ? " <em style='color:var(--text-muted);'>[" + esc(s.referenceLegale) + "]</em>" : "") + "</li>";
+        });
+        html += "</ol>";
+      }
+
+      if (nbErr > 0) {
+        html += "<div class='ld-err-box'><strong>⚠ Erreurs commises par l'élève pendant le LDVELH (" + nbErr + ") :</strong><ol class='ld-err-list'>";
+        ld.erreurs.forEach(function (er) {
+          var sevCls = er.severite === "veto" ? "ld-sev-veto" : "ld-sev-warn";
+          var sevTxt = er.severite === "veto" ? "VETO CRITIQUE" : "ERREUR / DÉTOUR";
+          html += "<li><span class='ld-sev-tag " + sevCls + "'>" + sevTxt + "</span>"
+            + "<strong>Tentative #" + (er.tentative || 1) + " · §" + er.num + " (" + esc(er.phase) + ")" + (er.horodatage ? " à " + esc(er.horodatage) : "") + " :</strong> "
+            + esc(er.choixTexte)
+            + (er.feedback ? "<br><em style='color:var(--text-muted);'>Conséquence : " + esc(er.feedback) + (er.referenceLegale ? " [" + esc(er.referenceLegale) + "]" : "") + "</em>" : "")
+            + "</li>";
+        });
+        html += "</ol></div>";
+      } else if (ld.completed) {
+        html += "<div class='ld-err-box clean'><strong>✓ Parcours sans faute :</strong> aucune erreur commise par l'élève lors de la simulation (" + ld.tentatives + " tentative).</div>";
+      }
+
+      if (ld.fullLog.length > 0) {
+        html += "<details class='ld-log-details'><summary>🧭 Journal chronologique complet du parcours élève (" + ld.fullLog.length + " action(s))</summary><ol class='ld-log-list'>";
+        ld.fullLog.forEach(function (ev) {
+          var tStr = ev.horodatage ? "[" + esc(ev.horodatage) + "] " : "";
+          if (ev.type === "choice") {
+            var cCls = ev.statut === "veto" ? "ld-sev-veto" : (ev.statut === "warn" ? "ld-sev-warn" : "ld-sev-ok");
+            var cLbl = ev.statut === "veto" ? "VETO" : (ev.statut === "warn" ? "ERREUR" : "OK");
+            html += "<li>" + tStr + "<span class='ld-sev-tag " + cCls + "'>" + cLbl + "</span>"
+              + "<strong>§" + ev.num + " → §" + ev.nextNum + "</strong> (" + esc(ev.phase) + ") : " + esc(ev.choixTexte) + "</li>";
+          } else if (ev.type === "back") {
+            html += "<li>" + tStr + "<span class='ld-sev-tag ld-sev-nav'>↩ RETOUR</span>" + esc(ev.motif || ("Retour §" + ev.toNum)) + "</li>";
+          } else if (ev.type === "restart") {
+            html += "<li>" + tStr + "<span class='ld-sev-tag ld-sev-nav'>↺ RELANCE</span>" + esc(ev.motif || ("Nouvelle tentative #" + ev.tentative)) + "</li>";
+          } else if (ev.type === "success") {
+            html += "<li>" + tStr + "<span class='ld-sev-tag ld-sev-ok'>★ SUCCÈS</span><strong>§" + ev.num + "</strong> — " + esc(ev.titreNoeud || "Fin de mission réussie") + "</li>";
+          }
+        });
+        html += "</ol></details>";
+      }
+
+      if (ld.notesEleve) {
+        html += "<div class='proc-prod-box'><strong>Synthèse personnelle de l'élève :</strong>\n" + esc(ld.notesEleve) + "</div>";
       }
     }
 
@@ -299,26 +371,78 @@ window.Arago.ProcedureSheet = {
     html += "<div><strong>Module / Fonction :</strong> " + esc(sheet.fonctionLabel || sheet.moduleId) + "</div>";
     html += "</div>";
 
-    if (sheet.ldvelh && sheet.ldvelh.steps.length > 0) {
+    if (sheet.ldvelh && (sheet.ldvelh.steps.length > 0 || sheet.ldvelh.fullLog.length > 0 || sheet.ldvelh.erreurs.length > 0)) {
+      var ld = sheet.ldvelh;
       html += "<div class='sec-hdr'>1. PROCÉDURE OPÉRATIONNELLE CONSTRUITE (SIMULATION « LIVRE DONT VOUS ÊTES LE HÉROS »)</div>";
       html += "<div class='gauges'>";
-      html += "<span><strong>Statut :</strong> " + (sheet.ldvelh.completed ? "Parcours validé sans veto" : "En cours") + "</span>";
-      html += "<span><strong>" + esc(sheet.ldvelh.jauge1Label) + " :</strong> " + sheet.ldvelh.jauge1 + "%</span>";
-      html += "<span><strong>" + esc(sheet.ldvelh.jauge2Label) + " :</strong> " + sheet.ldvelh.jauge2 + "%</span>";
-      html += "<span><strong>Détours / erreurs corrigées :</strong> " + sheet.ldvelh.erreursCorrigees + "</span>";
+      html += "<span><strong>Statut :</strong> " + (ld.completed ? "Parcours validé" : "En cours") + "</span>";
+      html += "<span><strong>Tentatives :</strong> " + ld.tentatives + "</span>";
+      html += "<span><strong>Erreurs commises :</strong> " + ld.erreurs.length + (ld.vetoCount > 0 ? " (dont " + ld.vetoCount + " veto)" : "") + "</span>";
+      html += "<span><strong>" + esc(ld.jauge1Label) + " :</strong> " + ld.jauge1 + "%</span>";
+      html += "<span><strong>" + esc(ld.jauge2Label) + " :</strong> " + ld.jauge2 + "%</span>";
       html += "</div>";
 
-      html += "<table><thead><tr><th style='width:8%;'>Ordre</th><th style='width:22%;'>Phase</th><th style='width:46%;'>Action de procédure réalisée par l'élève</th><th style='width:24%;'>Référence légale / Règle</th></tr></thead><tbody>";
-      sheet.ldvelh.steps.forEach(function (s, idx) {
-        html += "<tr><td><strong>" + (idx + 1) + "</strong> (§" + s.num + ")</td>"
-          + "<td>" + esc(s.phase) + "</td>"
-          + "<td><strong>" + esc(s.etapeProcedure || s.choixTexte) + "</strong></td>"
-          + "<td>" + esc(s.referenceLegale || "Protocole métier") + "</td></tr>";
-      });
-      html += "</tbody></table>";
+      if (ld.steps.length > 0) {
+        html += "<table><thead><tr><th style='width:9%;'>Ordre</th><th style='width:21%;'>Phase</th><th style='width:46%;'>Action de procédure validée par l'élève</th><th style='width:24%;'>Référence légale / Règle</th></tr></thead><tbody>";
+        ld.steps.forEach(function (s, idx) {
+          html += "<tr><td><strong>" + (idx + 1) + "</strong> (§" + s.num + ")</td>"
+            + "<td>" + esc(s.phase) + "</td>"
+            + "<td><strong>" + esc(s.etapeProcedure || s.choixTexte) + "</strong></td>"
+            + "<td>" + esc(s.referenceLegale || "Protocole métier") + "</td></tr>";
+        });
+        html += "</tbody></table>";
+      }
 
-      if (sheet.ldvelh.notesEleve) {
-        html += "<div class='prod-card'><strong>Points de vigilance / Synthèse personnelle de l'élève</strong>" + esc(sheet.ldvelh.notesEleve) + "</div>";
+      // Section dédiée Enseignant : Erreurs commises & Parcours chronologique complet
+      html += "<div class='sec-hdr' style='background:#8a3020;'>1 BIS. SUIVI ENSEIGNANT — ERREURS COMMISES &amp; PARCOURS COMPLET (LDVELH)</div>";
+      if (ld.erreurs.length > 0) {
+        html += "<table><thead><tr><th style='width:12%;'>Gravité</th><th style='width:18%;'>Étape / Tentative</th><th style='width:42%;'>Choix erroné effectué par l'élève</th><th style='width:28%;'>Conséquence / Référence</th></tr></thead><tbody>";
+        ld.erreurs.forEach(function (er) {
+          var bg = er.severite === "veto" ? "#fae8e6" : "#fdf3e3";
+          var col = er.severite === "veto" ? "#8a3020" : "#8a5a20";
+          html += "<tr style='background:" + bg + ";'>"
+            + "<td style='color:" + col + ";font-weight:bold;'>" + (er.severite === "veto" ? "⚠ VETO" : "△ ERREUR") + "</td>"
+            + "<td>Tent. #" + (er.tentative || 1) + " · §" + er.num + "<br><span style='font-size:8px;color:#555;'>" + esc(er.phase) + (er.horodatage ? " (" + esc(er.horodatage) + ")" : "") + "</span></td>"
+            + "<td>" + esc(er.choixTexte) + "</td>"
+            + "<td>" + esc(er.feedback || "") + (er.referenceLegale ? "<br><em>" + esc(er.referenceLegale) + "</em>" : "") + "</td></tr>";
+        });
+        html += "</tbody></table>";
+      } else {
+        html += "<div class='prod-card' style='border-left-color:#2e6e3a;background:#eef6ee;'><strong>Parcours sans faute</strong>Aucune erreur ni veto commis pendant la simulation (" + ld.tentatives + " tentative).</div>";
+      }
+
+      if (ld.fullLog.length > 0) {
+        html += "<table><thead><tr><th style='width:10%;'>Chrono</th><th style='width:12%;'>Statut</th><th style='width:20%;'>Paragraphe / Phase</th><th style='width:58%;'>Décision ou action enregistrée</th></tr></thead><tbody>";
+        ld.fullLog.forEach(function (ev, idx) {
+          var stLbl = "OK", stCol = "#2e6e3a", paraTxt = "", descTxt = "";
+          if (ev.type === "choice") {
+            stLbl = ev.statut === "veto" ? "VETO" : (ev.statut === "warn" ? "ERREUR" : "CONFORME");
+            stCol = ev.statut === "veto" ? "#8a3020" : (ev.statut === "warn" ? "#8a5a20" : "#2e6e3a");
+            paraTxt = "§" + ev.num + " → §" + ev.nextNum + " (" + esc(ev.phase) + ")";
+            descTxt = esc(ev.choixTexte);
+          } else if (ev.type === "back") {
+            stLbl = "RETOUR"; stCol = "#555";
+            paraTxt = "§" + ev.fromNum + " → §" + ev.toNum;
+            descTxt = esc(ev.motif || "Retour au paragraphe précédent");
+          } else if (ev.type === "restart") {
+            stLbl = "RELANCE"; stCol = "#1e5bdc";
+            paraTxt = "Tentative #" + ev.tentative;
+            descTxt = esc(ev.motif || "Reprise depuis le §1");
+          } else if (ev.type === "success") {
+            stLbl = "SUCCÈS"; stCol = "#1a4a22";
+            paraTxt = "§" + ev.num;
+            descTxt = "<strong>" + esc(ev.titreNoeud || "Fin de mission réussie") + "</strong>";
+          }
+          html += "<tr><td>#" + (idx + 1) + (ev.horodatage ? "<br><span style='font-size:8px;color:#666;'>" + esc(ev.horodatage) + "</span>" : "") + "</td>"
+            + "<td style='color:" + stCol + ";font-weight:bold;'>" + stLbl + "</td>"
+            + "<td>" + paraTxt + "</td>"
+            + "<td>" + descTxt + "</td></tr>";
+        });
+        html += "</tbody></table>";
+      }
+
+      if (ld.notesEleve) {
+        html += "<div class='prod-card'><strong>Points de vigilance / Synthèse personnelle de l'élève</strong>" + esc(ld.notesEleve) + "</div>";
       }
     }
 
