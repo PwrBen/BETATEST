@@ -73,7 +73,7 @@ window.Arago.Engine.StepMgmtFormationCrise = {
 
       '<div class="form-block">' +
         '<h3>3. Donner un ordre radio clair de commandement (Mission · Lieu · Moyens · Compte rendu)</h3>' +
-        '<p style="font-size:13px;color:var(--text-muted);margin-bottom:8px;">Rédigez l\'ordre radio que vous transmettez depuis le PCS à <strong>Alpha 1</strong> (levée de doute + attaque éventuelle début de feu Niveau 2 réserve) en appliquant les 3 règles d\'or radio (indicatifs uniquement, jamais de nom patronymique, demande de collationnement / Parlez) :</p>' +
+        '<p style="font-size:13px;color:var(--text-muted);margin-bottom:8px;">Rédigez l\'ordre radio que vous transmettez depuis le PCS à <strong>Alpha 1</strong> (levée de doute + attaque éventuelle début de feu Niveau 2 réserve) en appliquant les 3 règles d\'or radio (indicatifs uniquement, jamais de nom patronymique, terminé par un terme de procédure : « Parlez » ou « Terminé ») :</p>' +
         '<div class="field-group">' +
           '<label>Votre ordre radio de chef de poste à Alpha 1 *</label>' +
           '<textarea id="mf_radio" rows="3" placeholder="Rédigez votre ordre radio de commandement (indicatifs uniquement, mission précise, lieu, moyens/consignes de sécurité, demande de compte rendu et collationnement)...">' + (draft.ordreRadioCrise || "") + '</textarea>' +
@@ -175,9 +175,24 @@ window.Arago.Engine.StepMgmtFormationCrise = {
         }
       }
 
-      var rad = (draft.ordreRadioCrise || "").toLowerCase();
-      if (rad.length < 45 || !/(alpha\s*1|pcs|chef)/.test(rad) || !/(niveau\s*2|r[eé]serve|feu)/.test(rad) || !/(parlez|collationn|re[çc]u|compte)/.test(rad)) {
-        errors.push("Votre ordre radio doit utiliser les indicatifs (Alpha 1 de Chef PCS), préciser lieu/mission/moyens et terminer par un terme de procédure (Collationnez / Parlez).");
+      var radRaw = (draft.ordreRadioCrise || "").trim();
+      var radNorm = radRaw;
+      if (radNorm.normalize) {
+        radNorm = radNorm.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      }
+      radNorm = radNorm
+        .toLowerCase()
+        .replace(/[\s.!?;:,\-'"«»()\[\]]+$/g, "");
+      var lastWordMatch = radNorm.match(/([a-z]+)$/);
+      var lastWord = lastWordMatch ? lastWordMatch[1] : "";
+      var endsWithRadioTerm = Boolean(
+        lastWord &&
+        (/^p+a+r+l+[a-z]{0,4}$/.test(lastWord) ||
+         /^t+[ae]+r+m+[iy]*n*[a-z]{0,4}$/.test(lastWord) ||
+         /^t+[ae]+m+[iy]+n+[a-z]{0,4}$/.test(lastWord))
+      );
+      if (!radNorm || !endsWithRadioTerm) {
+        errors.push("Votre ordre radio doit se terminer par un terme de procédure radio (« Parlez » ou « Terminé »).");
       }
 
       var gfb = document.getElementById("mf-global-fb");
