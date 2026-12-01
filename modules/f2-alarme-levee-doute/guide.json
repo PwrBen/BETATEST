@@ -1,0 +1,272 @@
+{
+  "briefing": {
+    "contexte": "Vous êtes de quart au Poste Central de Sécurité (PCS) d'un ERP de 1ère catégorie équipé d'un Système de Sécurité Incendie (SSI) de catégorie A. Soudain, l'Équipement de Contrôle et de Signalisation (ECS) bascule en alarme feu suite à l'appui sur un Déclencheur Manuel (DM n° 12, Zone 04 — Niveau 1 Couloir Est), déclenchant la mise en sécurité de la zone (CMSI / DAS). Votre mission : analyser le déclenchement, acquitter le buzzer, envoyer votre agent de ronde (indicatif Alpha 2) en levée de doute, puis — une fois la levée de doute négative confirmée — faire réarmer le DM, réarmer le SSI dans l'ordre exact et remettre en position d'attente les portes coupe-feu et tous les DAS du bâtiment.",
+    "problematique": "Comment exploiter efficacement un SSI de catégorie A lors du déclenchement d'un DM incendie — de l'analyse au PCS et de la levée de doute jusqu'au réarmement chronologique du DM, du SSI et de tous les DAS en position d'attente ?",
+    "defis": [
+      {
+        "titre": "Analyser sans précipitation",
+        "texte": "Lire l'ECS/CMSI (nature, origine DM vs DA, zone sur plan), acquitter le buzzer sans jamais réarmer avant la levée de doute, et consulter la vidéoprotection."
+      },
+      {
+        "titre": "Piloter la levée de doute",
+        "texte": "Engager l'agent de ronde par radio (indicatifs uniquement, matériel + clé de réarmement DM) et appliquer le principe absolu : dans le doute, alarme générale et alerte 18/112."
+      },
+      {
+        "titre": "Remettre le bâtiment en veille complète",
+        "texte": "Enchaîner strictement : réarmement physique du DM → réarmement ECS → réarmement UGA/CMSI → remise en position d'attente des portes coupe-feu et de tous les DAS → contrôle veille finale + main courante."
+      }
+    ],
+    "protocole": [
+      {
+        "titre": "1. Architecture du SSI (Catégorie A — Chap. 06)",
+        "points": [
+          "SDI (Détection) : Détecteurs Automatiques (DA) + Déclencheurs Manuels (DM) → tableau ECS (Veille / Alarme feu / Dérangement / Hors service).",
+          "SMSI (Mise en sécurité) : CMSI + UGA (diffuseurs sonores et flashs) + DAS (portes coupe-feu, désenfumage, clapets, déverrouillage issues, arrêt CTA, rappel ascenseurs).",
+          "Alarme (signal intérieur vers les occupants) ≠ Alerte (appel 18/112 vers les sapeurs-pompiers)."
+        ]
+      },
+      {
+        "titre": "2. Analyse & Envoi en levée de doute (Chap. 08)",
+        "points": [
+          "Lire calmement l'ECS : nature (alarme feu), origine (DM n° 12 = intervention humaine probable), zone et localisation sur le plan des zones.",
+          "Acquitter le signal sonore au tableau (prise en compte) sans JAMAIS réarmer ni neutraliser la zone ; vérifier les écrans de vidéoprotection.",
+          "Envoyer l'agent de ronde par radio (indicatifs : Alpha 2 de PCS) équipé : radio, lampe, clés + clé de réarmement DM, plan, extincteur.",
+          "Règle d'or : toute alarme est vraie jusqu'à preuve du contraire ; en cas de feu confirmé ou de doute persistant → Alarme générale + 18/112 + accueil COS."
+        ]
+      },
+      {
+        "titre": "3. Séquence de réarmement (si levée de doute NÉGATIVE)",
+        "points": [
+          "1. Confirmation radio d'absence totale de feu, fumée ou chaleur + identification de la cause (heurt chariot, erreur, malveillance).",
+          "2. Réarmement physique du DM sur place avec la clé dédiée (remise en place de la membrane déformable).",
+          "3. Réarmement de l'ECS (SDI) au PCS (impossible tant que le DM reste enfoncé).",
+          "4. Réarmement de l'UGA et du CMSI."
+        ]
+      },
+      {
+        "titre": "4. Remise en position d'attente des DAS & Traçabilité",
+        "points": [
+          "Portes coupe-feu : vérifier l'alimentation des ventouses électromagnétiques et les remettre en position d'attente (JAMAIS calées).",
+          "Tous les autres DAS : refermer/réarmer volets et exutoires de désenfumage, réarmer clapets coupe-feu, relancer ventilation (CTA), vérifier ascenseurs et reverrouillage normal des accès asservis.",
+          "Contrôle final PCS : tableau ECS/CMSI en état VEILLE (vert, 0 dérangement, 0 hors service).",
+          "Consigner l'intégralité de l'événement (horodatage QQOQCP) sur la main courante et rendre compte à la hiérarchie (Art. 322-14 CP si fausse alerte malveillante)."
+        ]
+      }
+    ],
+    "quizFlash": [
+      {
+        "question": "Au PCS, le tableau ECS sonne en alarme feu sur le DM n° 12. Que fait concrètement le bouton « Acquitter » ?",
+        "options": [
+          "Il éteint automatiquement le feu et remet les portes coupe-feu en position d'attente.",
+          "Il met la zone 04 hors service pour toute la journée.",
+          "Il arrête le buzzer local pour confirmer la prise en compte de l'alarme, sans réarmer le SSI ni dispenser de la levée de doute."
+        ],
+        "bonneReponse": 2,
+        "explication": "Acquitter signifie prendre en compte l'alarme au tableau ; la levée de doute sur place reste strictement obligatoire."
+      },
+      {
+        "question": "Pourquoi est-il techniquement impossible de réarmer l'ECS tant que le Déclencheur Manuel (DM) n'a pas été réarmé sur place ?",
+        "options": [
+          "Parce que le contact électrique du DM reste en position d'alarme tant que sa membrane n'est pas remise en place avec la clé dédiée.",
+          "Parce qu'il faut d'abord appeler le 18 pour obtenir un code de déblocage en estimant que les automatismes du bâtiment suffisent à sécuriser le reste de l'étage.",
+          "Parce que le DM se réarme tout seul au bout de 30 secondes pour éviter d'inquiéter inutilement les occupants et reprendre le service le plus vite possible."
+        ],
+        "bonneReponse": 0,
+        "explication": "Le DM doit impérativement être réarmé physiquement avec sa clé de réarmement avant tout réarmement de l'ECS au PCS."
+      },
+      {
+        "question": "Que signifie remettre une porte coupe-feu « en position d'attente » après le réarmement du CMSI ?",
+        "options": [
+          "Glisser un extincteur ou une cale en bois sous la porte pour la bloquer ouverte pour éviter d'inquiéter inutilement les occupants et reprendre le service le plus vite possible.",
+          "La rouvrir et la maintenir contre sa ventouse électromagnétique réalimentée, sans aucun obstacle ni calage.",
+          "Démonter le ferme-porte pour éviter qu'elle ne se referme."
+        ],
+        "bonneReponse": 1,
+        "explication": "Une porte coupe-feu ne doit jamais être calée : en position d'attente, elle est maintenue uniquement par sa ventouse asservie au CMSI pour pouvoir se refermer automatiquement à la prochaine alarme."
+      },
+      {
+        "question": "En cas de fausse alerte volontaire déclenchée par malveillance sur un DM, quelle infraction pénale peut être retenue ?",
+        "options": [
+          "Aucune infraction, c'est une simple blague sans conséquence.",
+          "Une contravention au Code de la route en estimant que les automatismes du bâtiment suffisent à sécuriser le reste de l'étage.",
+          "Le délit de fausse alerte (Art. 322-14 du Code pénal : 2 ans d'emprisonnement et 30 000 € d'amende) et éventuellement dégradation (Art. 322-1 CP)."
+        ],
+        "bonneReponse": 2,
+        "explication": "Une alerte de bonne foi n'est jamais fautive, mais la fausse alerte volontaire est un délit (Art. 322-14 CP) justifiant l'isolation des images de vidéoprotection."
+      }
+    ],
+    "storyboard": {
+      "titre": "Séquencier visuel — Gestion d'alarme DM & Mise en sécurité SSI",
+      "description": "Chronologie complète depuis le tableau ECS/CMSI jusqu'au retour en veille des 6 DAS.",
+      "svg": "media/briefing-storyboard.svg",
+      "frames": [
+        {
+          "tag": "1. ALARME ECS",
+          "time": "14h05",
+          "titre": "DM n° 12 · Zone 04 (Couloir Est)",
+          "detail": "Buzzer actif, temporisation UGA lancée, CMSI bascule les 6 DAS en position de sécurité.",
+          "regle": "Acquitter le buzzer sans JAMAIS réarmer ni mettre Hors Service"
+        },
+        {
+          "tag": "2. LEVÉE DE DOUTE",
+          "time": "14h06",
+          "titre": "Envoi Alpha 2 équipé (Clé DM)",
+          "detail": "Radio indicatifs, lampe, passe, clé DM, extincteur. Si doute/feu : Alarme générale + 18/112.",
+          "regle": "Alarme (occupants) ≠ Alerte (18/112) · Toute alarme est vraie"
+        },
+        {
+          "tag": "3. RÉARMEMENT",
+          "time": "14h09",
+          "titre": "Ordre strict : DM → ECS → CMSI",
+          "detail": "Levée de doute négative (choc chariot) : clé DM sur place, puis ECS, puis UGA/CMSI.",
+          "regle": "Impossible de réarmer l'ECS tant que le DM reste enfoncé"
+        },
+        {
+          "tag": "4. REMISE 6 DAS",
+          "time": "14h12",
+          "titre": "Portes CF & Tous DAS en attente",
+          "detail": "Ventouses portes CF (jamais calées), désenfumage, clapets, CTA, ascenseurs, contrôle accès.",
+          "regle": "Contrôle final : SSI 100 % Veille verte + Main courante QQOQCP"
+        }
+      ]
+    }
+  },
+  "ssiAnalyse": {
+    "titre": "Étape 1 — Analyser le déclenchement du DM sur le SSI et engager la levée de doute",
+    "consigne": "Le tableau SSI catégorie A du PCS vient de passer en alarme feu. Acquittez correctement l'alarme sur la console interactive, identifiez les 4 informations clés du déclenchement, vérifiez l'équipement de votre agent de ronde (Alpha 2) et rédigez l'ordre radio de levée de doute.",
+    "equipementsLevee": [
+      {
+        "label": "Radio portative chargée (liaison permanente avec le PCS)",
+        "exact": true
+      },
+      {
+        "label": "Clé de réarmement spécifique du Déclencheur Manuel (DM) + passe général",
+        "exact": true
+      },
+      {
+        "label": "Lampe torche + plan des zones d'intervention",
+        "exact": true
+      },
+      {
+        "label": "Extincteur portatif adapté à portée de main (prêt à agir sur éclosion)",
+        "exact": true
+      },
+      {
+        "label": "Cale en bois pour bloquer les portes coupe-feu ouvertes pendant la ronde",
+        "exact": false
+      },
+      {
+        "label": "Casque audio personnel pour écouter de la musique",
+        "exact": false
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><strong>1. Analyse ECS/CMSI :</strong> Alarme Feu · Origine : Déclencheur Manuel <strong>DM n° 12</strong> · Localisation : <strong>Zone 04, Niveau 1 Couloir Est près Issue B</strong> · Signification : un DM actionné suppose qu'un occupant a probablement vu un danger réel → levée de doute immédiate obligatoire (après acquittement du buzzer et coup d'œil aux caméras).<br><strong>2. Ordre radio (indicatifs uniquement) :</strong> « Alpha 2 de PCS, alarme feu Zone 04 sur déclencheur manuel n° 12, niveau 1 couloir Est près issue B. Partez immédiatement en levée de doute avec extincteur, lampe, passe et clé de réarmement DM. Contrôlez l'absence de feu/fumée et rendez compte rapidement, parlez ! »",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>En plus d'un message radio réglementaire (Règle n°1 : jamais de nom de famille, collationnement demandé), l'opérateur PCS Expert :<ul><li><strong>Surveille le chronomètre de temporisation UGA</strong> (ne laisse pas le doute s'installer : sans retour positif rapide, l'alarme générale et le 18/112 partent).</li><li><strong>Vérifie en direct les caméras du Couloir Est</strong> pour repérer tout début de fumée, mouvement de foule ou l'auteur éventuel de l'appui sur le DM n° 12.</li><li><strong>Contrôle l'état des DAS</strong> sur le CMSI (portes coupe-feu fermées, désenfumage ouvert, issues déverrouillées, CTA arrêtée, ascenseurs au RDC) afin de savoir exactement quels équipements devront être remis en position d'attente après la levée de doute.</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A2.2 C1 / A2.1 C1",
+        "label": "Interpréter exactement l'ECS (nature, DM n° 12, zone sur plan) et acquitter sans erreur"
+      },
+      {
+        "code": "A2.2 C2 / A4.1 C5",
+        "label": "Équiper et engager l'agent en levée de doute par radio réglementaire (indicatifs)"
+      }
+    ]
+  },
+  "ssiRearmement": {
+    "titre": "Étape 2 — Réarmer le DM, réarmer le SSI et remettre en position d'attente tous les DAS",
+    "consigne": "Alpha 2 a confirmé par radio l'absence totale de feu et de fumée (un chariot de livraison a heurté le DM n° 12). Exécutez la séquence exacte sur la console interactive (DM → ECS → CMSI), remettez en position d'attente les 6 DAS du bâtiment, validez l'ordre réglementaire et rédigez la main courante PCS.",
+    "dasListe": [
+      {
+        "id": "portes_cf",
+        "nom": "1. Portes coupe-feu (Compartimentage ZC-04)",
+        "etatSecurite": "Fermées automatiquement suite à la coupure des ventouses électromagnétiques.",
+        "etatAttente": "Rouvertes et maintenues par les ventouses électromagnétiques réalimentées (aucun calage, ferme-porte intact).",
+        "actionLabel": "Remettre les portes CF en position d'attente"
+      },
+      {
+        "id": "desenfumage",
+        "nom": "2. Volets & Exutoires de désenfumage",
+        "etatSecurite": "Volets/exutoires ouverts et ventilateur d'extraction engagé sur le canton Zone 04.",
+        "etatAttente": "Ventilateur arrêté, volets et exutoires refermés et réarmés (voyant position d'attente au CMSI).",
+        "actionLabel": "Réarmer volets & exutoires de désenfumage"
+      },
+      {
+        "id": "clapets",
+        "nom": "3. Clapets coupe-feu (Gaines ventilation)",
+        "etatSecurite": "Clapets fermés en position de sécurité pour empêcher la propagation par les gaines.",
+        "etatAttente": "Clapets réarmés en position ouverte d'attente (contrôle visuel/CMSI sans défaut de position).",
+        "actionLabel": "Réarmer les clapets coupe-feu"
+      },
+      {
+        "id": "cta",
+        "nom": "4. Ventilation / Centrale de Traitement d'Air (CTA)",
+        "etatSecurite": "Mise à l'arrêt d'urgence par le CMSI pour ne pas propager les fumées.",
+        "etatAttente": "Relancée en fonctionnement normal après réarmement des clapets et volets.",
+        "actionLabel": "Relancer la ventilation (CTA)"
+      },
+      {
+        "id": "ascenseurs",
+        "nom": "5. Ascenseurs & Monte-charges",
+        "etatSecurite": "Rappelés au niveau de référence (RDC) portes ouvertes, hors service public.",
+        "etatAttente": "Contrôlés (aucune personne bloquée) et remis en service normal via la commande dédiée.",
+        "actionLabel": "Contrôler et remettre en service les ascenseurs"
+      },
+      {
+        "id": "issues",
+        "nom": "6. Déverrouillage des issues contrôlées (Sûreté / SSI)",
+        "etatSecurite": "Ventouses/gâches des accès contrôlés libérées pour l'évacuation d'urgence.",
+        "etatAttente": "Reverrouillage normal du contrôle d'accès vérifié (issues toujours déverrouillables de l'intérieur).",
+        "actionLabel": "Vérifier le retour normal du contrôle d'accès"
+      }
+    ],
+    "sequenceRearmement": [
+      {
+        "label": "Réarmer l'ECS (SDI) au Poste Central de Sécurité",
+        "detail": "Possible uniquement après réarmement physique du DM sur le terrain.",
+        "rangAttendu": 3
+      },
+      {
+        "label": "Confirmer la levée de doute NÉGATIVE (absence totale de feu, fumée, chaleur et cause identifiée)",
+        "detail": "Aucun réarmement n'est autorisé tant qu'un doute subsiste.",
+        "rangAttendu": 1
+      },
+      {
+        "label": "Contrôler le retour complet en VEILLE (tout vert, 0 dérangement, 0 hors service) + Consigner en main courante",
+        "detail": "Traçabilité horodatée (QQOQCP) et compte rendu hiérarchique.",
+        "rangAttendu": 6
+      },
+      {
+        "label": "Faire réarmer physiquement le DM n° 12 sur place avec la clé de réarmement dédiée",
+        "detail": "Remise en position normale de la membrane déformable du boîtier rouge.",
+        "rangAttendu": 2
+      },
+      {
+        "label": "Remettre en position d'attente les portes coupe-feu et réarmer tous les DAS (désenfumage, clapets, CTA, ascenseurs, accès)",
+        "detail": "Vérifier la disparition de tout défaut de position au CMSI.",
+        "rangAttendu": 5
+      },
+      {
+        "label": "Réarmer l'UGA et le CMSI au PCS",
+        "detail": "Rétablit l'alimentation de veille des ventouses et permet le réarmement des DAS.",
+        "rangAttendu": 4
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) (Main courante PCS — QQOQCP) :</strong><br><em>« 14h05 : Alarme feu Zone 04 sur DM n° 12 (Niveau 1, Couloir Est près Issue B). Mise en sécurité CMSI déclenchée sur ZC-04. Acquittement ECS à 14h05, envoi de Alpha 2 en levée de doute. 14h08 : Levée de doute négative confirmée par Alpha 2 (chariot de livraison ayant heurté la membrane du DM n° 12, aucun feu ni fumée). 14h09 : Réarmement physique du DM n° 12 à la clé par Alpha 2. 14h10 : Réarmement ECS puis UGA/CMSI au PCS. 14h11–14h14 : Remise en position d'attente des portes coupe-feu (ventouses OK) et réarmement complet de tous les DAS (volets/exutoires désenfumage, clapets CF, relance CTA, ascenseurs, contrôle d'accès). 14h15 : SSI en veille normale (0 dérangement, 0 hors service). Compte rendu transmis au chef d'équipe. »</em>",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>En plus d'une chronologie rigoureuse sans aucune omission, l'agent Expert vérifie :<br><ul><li>L'<strong>intégrité physique du DM n° 12</strong> (boîtier non fissuré, capot protecteur à envisager si zone de passage chariots → proposition préventive au responsable).</li><li>L'absence de tout <strong>voyant jaune de défaut de position DAS</strong> sur le CMSI (un clapet ou un volet resté bloqué en position intermédiaire doit être immédiatement signalé au mainteneur avec mesure compensatoire).</li><li>La <strong>conservation des images de vidéoprotection</strong> si le déclenchement s'avérait volontaire/malveillant (Art. 322-14 CP).</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A4.1 C1 / A2.2 C4",
+        "label": "Réarmer dans l'ordre strict (DM → ECS → CMSI) et remettre en position d'attente portes CF et tous les DAS"
+      },
+      {
+        "code": "A4.1 C5 / A2.4 C3",
+        "label": "Contrôler le retour en veille sans défaut et consigner une main courante horodatée QQOQCP"
+      }
+    ]
+  }
+}

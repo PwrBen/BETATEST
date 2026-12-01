@@ -1,0 +1,205 @@
+{
+  "titre": "Rixe au Niveau 2 — Espace Restauration",
+  "intro": "Samedi 15h30, centre commercial bondé. Vous arrivez sur une altercation violente au niveau 2. Chaque choix vous conduit à un paragraphe (§) et forge votre Fiche de Procédure imprimable.",
+  "jauge1Label": "Sécurité (Agent & Tiers)",
+  "jauge2Label": "Légalité & Maîtrise",
+  "startNode": "p1",
+  "criteresAutoEval": [
+    {
+      "code": "A4.2 C1 / A1.2 C4",
+      "label": "Appliquer la gradation (protection 5 m → renfort/17 → verbal 2–3 m → non-intervention arme)"
+    },
+    {
+      "code": "A4.3 C3 / A3.1 C1",
+      "label": "Sécuriser la scène post-incident avant les soins et préserver traces, indices et témoins"
+    }
+  ],
+  "nodes": {
+    "p1": {
+      "num": 1,
+      "phase": "Phase 1 · Premières secondes",
+      "titre": "Arrivée sur la rixe — Foule autour",
+      "texte": "Vous débouchez près de l'espace restauration (niveau 2). Deux hommes échangent des coups violents. Huit clients forment un cercle à moins de 2 mètres ; deux d'entre eux filment avec leur smartphone. Quelle est votre action immédiate ?",
+      "choix": [
+        {
+          "texte": "Vous foncez seul au milieu des deux hommes pour les séparer à mains nues avant d'appeler le PCS en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "next": "p1_seul",
+          "etapeProcedure": "Intervention physique isolée sans renfort ni périmètre.",
+          "statut": "warn",
+          "deltaJ1": -35,
+          "deltaJ2": -10,
+          "referenceLegale": "Règle de sécurité — Renfort & Périmètre préalables",
+          "feedback": "Vous encaissez un coup d'avant-bras dans la mêlée et personne n'a encore alerté le PCS."
+        },
+        {
+          "texte": "Vous donnez des ordres courts et fermes pour éloigner les clients à plus de 5 mètres vers une zone sûre, tout en déclenchant l'alerte radio de renfort au PCS.",
+          "next": "p2",
+          "etapeProcedure": "Éloigner immédiatement les curieux (périmètre min. 5 m) avec des ordres courts et déclencher l'alerte radio de renfort au PCS.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Phase 1 — Protection immédiate & Alerte radio",
+          "feedback": "Réflexe parfait : protection des tiers et engagement du renfort avant tout contact."
+        },
+        {
+          "texte": "Vous arrachez le téléphone d'un client qui filme pour lui interdire de diffuser la scène.",
+          "next": "p_veto_tel",
+          "etapeProcedure": "Saisie illégale du téléphone d'un tiers.",
+          "statut": "veto",
+          "deltaJ1": -15,
+          "deltaJ2": -55,
+          "referenceLegale": "Hors prérogatives APS & Atteinte aux biens",
+          "feedback": "Faute juridique grave : vous n'avez aucun droit de saisir le téléphone d'un client. En revanche, si un auteur est appréhendé et menotté, l'Art. 803 al. 2 CPP / L1111-2 CPP (2029) impose de l'isoler ou de faire écran pour éviter qu'il ne soit filmé."
+        }
+      ]
+    },
+    "p1_seul": {
+      "num": 2,
+      "phase": "Conséquence · Engagement isolé",
+      "titre": "Dégagement d'urgence",
+      "tone": "warn",
+      "texte": "Bousculé dans la mêlée, vous réalisez que vous êtes exposé de dos et qu'un client est tombé tout près. Vous rompez immédiatement le contact pour reprendre vos distances et appliquer la Phase 1.",
+      "choix": [
+        {
+          "texte": "Établir le périmètre de sécurité à 5 m, évacuer les curieux et passer l'alerte radio + 17.",
+          "next": "p2",
+          "etapeProcedure": "Rétablir immédiatement le périmètre de 5 m, demander le renfort radio et alerter le 17.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Phase 1 — Protection & Alerte",
+          "feedback": "Bonne reprise de contrôle tactique."
+        }
+      ]
+    },
+    "p2": {
+      "num": 3,
+      "phase": "Phase 1 → Phase 2 · Intervention verbale",
+      "titre": "Renfort engagé — Niveau 1 verbal",
+      "texte": "Le public a reculé au-delà de 5 m, le 17 est alerté et votre collègue arrive en appui. Les deux individus se relèvent et se font face à poings fermés, sans arme visible. Comment menez-vous l'intervention verbale ?",
+      "choix": [
+        {
+          "texte": "Vous vous placez à 2–3 mètres en position latérale, voix forte et assertive : « STOP ! Sécurité ! Séparez-vous immédiatement ! »",
+          "next": "p3",
+          "etapeProcedure": "Mener l'intervention verbale à 2–3 m (sans jamais se placer entre les protagonistes) avec voix ferme et injonctions courtes.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Phase 2 — Niveau 1 Intervention verbale",
+          "feedback": "Positionnement sûr et autorité maîtrisée."
+        },
+        {
+          "texte": "Vous vous glissez exactement entre les deux protagonistes en tendant les bras pour les pousser pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "next": "p_veto_entre",
+          "etapeProcedure": "Interposition physique entre deux individus violents.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -15,
+          "referenceLegale": "Règle tactique — Ne jamais se positionner entre les protagonistes",
+          "feedback": "Vous exposez votre dos à l'un des protagonistes : danger physique majeur."
+        }
+      ]
+    },
+    "p3": {
+      "num": 4,
+      "phase": "Phase 2 · Bascule armée",
+      "titre": "Apparition d'un couteau !",
+      "texte": "Soudain, l'un des deux individus sort un couteau de sa poche et le pointe vers son adversaire qui recule. La menace devient mortelle. Quelle décision prenez-vous dans la seconde ?",
+      "choix": [
+        {
+          "texte": "Comme vous êtes formé aux techniques d'immobilisation, vous foncez sur son poignet pour le désarmer.",
+          "next": "p_veto_arme",
+          "etapeProcedure": "Tentative de désarmement au contact face à un couteau.",
+          "statut": "veto",
+          "deltaJ1": -80,
+          "deltaJ2": -20,
+          "referenceLegale": "Phase 2 — Non-intervention obligatoire face à une arme",
+          "feedback": "Veto sécurité absolu : ne jamais aller au contact d'un individu armé."
+        },
+        {
+          "texte": "NE PAS INTERVENIR physiquement : vous reculez immédiatement, faites mettre à l'abri les clients vers les boutiques/sorties, observez à grande distance et actualisez immédiatement le PCS et le 17.",
+          "next": "p4",
+          "etapeProcedure": "Face à une arme : NE PAS INTERVENIR physiquement, mettre les tiers à l'abri, observer à distance et actualiser l'alerte au 17.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Phase 2 — Consigne absolue SI ARME PRÉSENTE",
+          "feedback": "Décision vitale irréprochable : sauvegarde des vies et renseignement prioritaire pour la police."
+        }
+      ]
+    },
+    "p4": {
+      "num": 5,
+      "phase": "Phase 3 · Après l'incident",
+      "titre": "Prise en charge police — Scène à geler",
+      "texte": "La police nationale arrive rapidement, maîtrise l'agresseur armé et évacue les deux protagonistes. Sur le sol restent un téléphone brisé, un blouson déchiré et quelques gouttes de sang. Un client témoin souffre d'une entorse après avoir reculé brusquement. Dans quel ordre organisez-vous la Phase 3 ?",
+      "choix": [
+        {
+          "texte": "1) Sécuriser/baliser la zone → 2) Prendre en charge et rassurer la victime → 3) Recueillir les coordonnées des témoins pour les OPJ.",
+          "next": "p_fin_ok",
+          "etapeProcedure": "Geler la scène d'infraction (Art. 54 / L3322-1 à L3322-3 CPP 2029 & Art. 434-4 CP), appliquer la chronologie SST pour la victime (EPI, bilan, gestes, 15/112, guidage, surveillance) et recueillir les témoins pour les OPJ.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029) (Traces et indices) & Phase 3",
+          "feedback": "Priorités post-incident parfaitement respectées !"
+        },
+        {
+          "texte": "Ramasser le téléphone brisé et le blouson pour les porter à l'accueil puis faire nettoyer le sol avant d'appeler les secours afin de régler l'incident rapidement en interne sans mobiliser inutilement les autorités.",
+          "next": "p_veto_scene",
+          "etapeProcedure": "Déplacement d'indices et nettoyage de la scène d'infraction.",
+          "statut": "veto",
+          "deltaJ1": -10,
+          "deltaJ2": -60,
+          "referenceLegale": "Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029) (Altération d'indices)",
+          "feedback": "Veto juridique : altération grave d'une scène d'infraction."
+        }
+      ]
+    },
+    "p_veto_tel": {
+      "num": 6,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique",
+      "titre": "Saisie illégale du bien d'un tiers",
+      "texte": "En saisissant le smartphone d'un client, vous créez un second conflit et vous vous exposez à des poursuites pour atteinte aux biens/violences.",
+      "bilan": "On éloigne les curieux par la voix et le périmètre de 5 m, jamais en touchant leur matériel."
+    },
+    "p_veto_entre": {
+      "num": 7,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité",
+      "titre": "Blessure par interposition directe",
+      "texte": "Coincé entre les deux hommes, vous recevez un coup violent par-derrière et perdez le contrôle de la situation.",
+      "bilan": "Règle tactique incontournable : ne jamais se positionner entre deux protagonistes en conflit."
+    },
+    "p_veto_arme": {
+      "num": 8,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité absolu",
+      "titre": "Engagement fatal face à une arme blanche",
+      "texte": "En tentant un désarmement à mains nues, vous êtes gravement blessé à l'avant-bras. L'agresseur sème la panique dans la galerie.",
+      "bilan": "En présence d'une arme, la consigne est absolue : NE PAS INTERVENIR, mettre le public à l'abri, observer à distance et renseigner le 17."
+    },
+    "p_veto_scene": {
+      "num": 9,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique",
+      "titre": "Destruction de traces et indices",
+      "texte": "Les OPJ constatent que les objets ont été déplacés et les traces effacées avant les relevés. L'enquête judiciaire est gravement compromise.",
+      "bilan": "Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029) : interdire l'accès, ne rien toucher ni déplacer et isoler les vidéos avant toute remise en état."
+    },
+    "p_fin_ok": {
+      "num": 10,
+      "isEnd": true,
+      "endType": "success",
+      "phase": "Mission accomplie",
+      "titre": "Rixe maîtrisée — Public protégé et scène préservée",
+      "texte": "Grâce à votre sang-froid, aucun client n'a été blessé par l'agresseur armé, les OPJ disposent d'une scène intacte, des vidéos PCS et des coordonnées de trois témoins directs, et la victime a été prise en charge par les secours.",
+      "bilan": "Votre Fiche de Procédure est prête ci-dessous. Complétez votre synthèse et imprimez-la si souhaité."
+    }
+  }
+}

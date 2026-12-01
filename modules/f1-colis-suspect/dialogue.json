@@ -1,0 +1,205 @@
+{
+  "titre": "Alerte colis suspect devant le CDI — Salle 104",
+  "intro": "10h17, Lycée François Arago. Vous venez de repérer le carton suspect devant la porte du CDI. Vivez la gestion temps réel paragraphe par paragraphe (§) pour construire votre Fiche de Procédure.",
+  "jauge1Label": "Procédure Vigipirate / PPMS",
+  "jauge2Label": "Sécurité des personnes",
+  "startNode": "p1",
+  "criteresAutoEval": [
+    {
+      "code": "A1.3 C1 / A1.3 C4",
+      "label": "Enchaîner sans faute NE PAS TOUCHER → ISOLER (≥100 m) → ALERTER (hors ondes) → ÉVACUER → ATTENDRE"
+    },
+    {
+      "code": "A4.2 C1 / A4.3 C1",
+      "label": "Appliquer les consignes techniques (radio/GSM, interrupteurs, fenêtres) et guider les démineurs"
+    }
+  ],
+  "nodes": {
+    "p1": {
+      "num": 1,
+      "phase": "Découverte · 10h17",
+      "titre": "Un carton anormal devant le CDI",
+      "texte": "Vous êtes à 3 mètres de la porte du CDI (salle 104, RDC). Un carton marron 40×30×30 cm, entouré de couches croisées d'adhésif, avec des traces humides et une étiquette manuscrite illisible, est abandonné au sol. Trois élèves arrivent au bout du couloir vers les sanitaires (15 m). Quel est votre premier réflexe ?",
+      "choix": [
+        {
+          "texte": "NE JAMAIS TOUCHER le colis : vous mémorisez visuellement ses caractéristiques à distance, bloquez à la voix les 3 élèves pour qu'ils fassent demi-tour et amorcez l'isolement sans sortir ni radio ni téléphone.",
+          "next": "p2",
+          "etapeProcedure": "Ne jamais toucher le colis, observer à distance (sans radio/GSM) et stopper immédiatement les personnes s'approchant.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Procédure Colis suspect — NE JAMAIS TOUCHER",
+          "feedback": "Réflexe vital parfaitement exécuté."
+        },
+        {
+          "texte": "Vous appuyez légèrement sur le carton du pied pour vérifier s'il est vide ou plein de livres en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "next": "p_veto_toucher",
+          "etapeProcedure": "Contact physique avec le colis suspect.",
+          "statut": "veto",
+          "deltaJ1": -60,
+          "deltaJ2": -80,
+          "referenceLegale": "Consigne absolue NE JAMAIS TOUCHER & Gel des lieux (Art. 54 / L3322-1 à L3322-3 CPP 2029)",
+          "feedback": "Faute mortelle : toute manipulation peut déclencher un engin piégé."
+        },
+        {
+          "texte": "Vous sortez immédiatement votre talkie-walkie à 3 mètres du colis pour prévenir la loge pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site.",
+          "next": "p_veto_ondes",
+          "etapeProcedure": "Émission radio à proximité immédiate d'un colis suspect.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -70,
+          "referenceLegale": "Risque électromagnétique — Radio/GSM proscrits à proximité",
+          "feedback": "Danger critique : les ondes radio/GSM peuvent déclencher un détonateur."
+        }
+      ]
+    },
+    "p2": {
+      "num": 2,
+      "phase": "Phase 1 · Isoler & Évacuer",
+      "titre": "Évacuation immédiate du CDI et de la salle des professeurs",
+      "texte": "Vous prévenez discrètement à la voix le professeur du CDI (28 élèves) et les 5 enseignants de la salle des professeurs (à 20 m) d'évacuer immédiatement vers la cour centrale (au-delà de 100 m) par l'issue opposée au colis. Un enseignant tend la main vers l'interrupteur pour éteindre la lumière et demande s'il doit fermer les fenêtres. Que lui dites-vous ?",
+      "choix": [
+        {
+          "texte": "« Ne touchez à AUCUN interrupteur ! Ouvrez rapidement les fenêtres si possible pour limiter l'effet de souffle et sortez immédiatement dans le calme au-delà de 100 mètres ! »",
+          "next": "p3",
+          "etapeProcedure": "Évacuer CDI, sanitaires, salle des professeurs et étages sup./inf. (>100 m) en ouvrant les fenêtres (effet de souffle) et sans actionner d'interrupteur.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Consignes techniques risque explosif (PPMS)",
+          "feedback": "Consignes techniques parfaitement transmises !"
+        },
+        {
+          "texte": "« Oui, coupez l'électricité à l'interrupteur et fermez bien toutes les fenêtres avant de sortir. »",
+          "next": "p_veto_inter",
+          "etapeProcedure": "Actionnement d'interrupteur et fermeture des fenêtres.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -60,
+          "referenceLegale": "Interdiction interrupteurs & Limitation effet de souffle",
+          "feedback": "Faute critique : un interrupteur peut créer une étincelle/déclenchement et des fenêtres fermées aggravent l'effet de souffle."
+        }
+      ]
+    },
+    "p3": {
+      "num": 3,
+      "phase": "Phase 2 · Alerter à distance",
+      "titre": "Appel au 17 depuis la cour centrale (120 m)",
+      "texte": "Il est 10h22. Vous avez rejoint la zone sécurisée de la cour centrale à 120 mètres du colis, la direction est informée et l'évacuation des étages supérieurs et du bâtiment adjacent est lancée. Vous composez le 17. Quelle structure d'appel utilisez-vous ?",
+      "choix": [
+        {
+          "texte": "« Allô la police, il y a un carton bizarre au lycée Arago, venez vite ! » puis vous raccrochez en considérant que la situation sur place autorise exceptionnellement cette dérogation interne.",
+          "next": "p3_incomplet",
+          "etapeProcedure": "Alerte 17 trop vague sans localisation ni description.",
+          "statut": "warn",
+          "deltaJ1": -25,
+          "deltaJ2": -15,
+          "referenceLegale": "Check-list 7 informations critiques",
+          "feedback": "L'opérateur ne connaît ni la salle, ni les critères de suspicion, ni l'effectif évacué : retard critique d'engagement."
+        },
+        {
+          "texte": "Méthode JE SUIS / JE VOIS / JE FAIS / JE DEMANDE : identité et adresse, CDI salle 104 RDC, 10h17, carton 40×30×30 cm + 4 critères, absence d'odeur/son, périmètre ≥100 m, demande police/démineurs.",
+          "next": "p4",
+          "etapeProcedure": "Appeler le 17 depuis une zone sûre (>100 m) en transmettant les 7 informations clés (trame JE SUIS / JE VOIS / JE FAIS / JE DEMANDE).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Check-list Communication d'Urgence (17)",
+          "feedback": "Alerte 17 complète et immédiatement exploitable par la police et le déminage."
+        }
+      ]
+    },
+    "p3_incomplet": {
+      "num": 4,
+      "phase": "Conséquence · Alerte incomplète",
+      "titre": "L'opérateur du 17 vous rappelle",
+      "tone": "warn",
+      "texte": "Le central du 17 vous rappelle immédiatement pour obtenir les informations manquantes avant de pouvoir engager l'équipe de déminage. Ne raccrochez jamais le premier !",
+      "choix": [
+        {
+          "texte": "Transmettre posément les 7 informations complètes (adresse, CDI salle 104, 10h17, dimensions, 4 critères, absence d'odeur/son, ~50 personnes évacuées) et rester en ligne.",
+          "next": "p4",
+          "etapeProcedure": "Compléter l'appel 17 avec les 7 éléments de la check-list et attendre les consignes de l'opérateur.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Check-list Communication d'Urgence",
+          "feedback": "L'alerte est désormais complète et validée par l'opérateur."
+        }
+      ]
+    },
+    "p4": {
+      "num": 5,
+      "phase": "Phase 4 · Attendre & Coordonner",
+      "titre": "Maintien du périmètre avant l'arrivée des démineurs",
+      "texte": "Un élève qui a oublié son sac de sport au CDI tente de franchir le périmètre de 100 m pour aller le récupérer « en trente secondes ». En parallèle, la patrouille de police se présente au portail principal. Que faites-vous ?",
+      "choix": [
+        {
+          "texte": "Vous interdisez fermement tout retour dans la zone d'exclusion, maintenez le périmètre hermétique, accueillez les policiers au portail avec le plan du lycée et laissez exclusivement les démineurs intervenir.",
+          "next": "p_fin_ok",
+          "etapeProcedure": "Maintenir le périmètre hermétique (100–200 m), interdire tout retour, accueillir la police au portail avec les plans et laisser intervenir les démineurs.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Phase 4 — Gel des lieux (Art. 54 / L3322-1 à L3322-3 CPP 2029) & Coordination OPJ",
+          "feedback": "Coordination exemplaire jusqu'à la levée de doute officielle !"
+        },
+        {
+          "texte": "Vous accompagnez rapidement l'élève au CDI pour récupérer son sac en passant vite devant le carton afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site, en pensant que le contexte de terrain autorise une adaptation souple de la consigne habituelle.",
+          "next": "p_veto_retour",
+          "etapeProcedure": "Retour dans la zone d'exclusion avant levée de doute.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -70,
+          "referenceLegale": "Interdiction d'accès au périmètre de sécurité (100 m)",
+          "feedback": "Veto sécurité : jamais aucun retour en zone d'exclusion avant autorisation des démineurs."
+        }
+      ]
+    },
+    "p_veto_toucher": {
+      "num": 6,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité absolu",
+      "titre": "Manipulation d'un colis suspect",
+      "texte": "Tout contact physique sur un objet suspect peut déclencher un mécanisme à pression, inclinaison ou ouverture. Vous mettez en danger votre vie et celle des 29 personnes dans le CDI.",
+      "bilan": "Règle absolue : NE JAMAIS TOUCHER, déplacer ou ouvrir un colis suspect."
+    },
+    "p_veto_ondes": {
+      "num": 7,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité absolu",
+      "titre": "Émission radio / GSM à proximité du colis",
+      "texte": "L'émission radioélectrique à 3 mètres du colis peut activer un dispositif à déclenchement radio. Il faut toujours s'éloigner hors périmètre avant d'utiliser radio ou smartphone.",
+      "bilan": "N'utilisez jamais de talkie-walkie ni de téléphone portable à proximité d'un colis suspect."
+    },
+    "p_veto_inter": {
+      "num": 8,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité",
+      "titre": "Actionnement d'interrupteur & Effet de souffle aggravé",
+      "texte": "L'actionnement d'un interrupteur électrique est proscrit et la fermeture des fenêtres amplifie l'onde de surpression et les projections de verre.",
+      "bilan": "Ouvrez les fenêtres sans vous attarder et ne touchez aucun interrupteur."
+    },
+    "p_veto_retour": {
+      "num": 9,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité",
+      "titre": "Rupture du périmètre de sécurité",
+      "texte": "En laissant un élève revenir dans la zone d'exclusion, vous exposez deux vies humaines pour un objet matériel.",
+      "bilan": "Un périmètre colis suspect reste strictement infranchissable jusqu'au feu vert officiel des démineurs et de la police."
+    },
+    "p_fin_ok": {
+      "num": 10,
+      "isEnd": true,
+      "endType": "success",
+      "phase": "Mission accomplie",
+      "titre": "Périmètre sécurisé — Prise en charge par les démineurs",
+      "texte": "Les forces de l'ordre et l'équipe de déminage prennent le relais grâce à votre plan du lycée et à votre alerte complète. Tous les élèves et personnels sont en sécurité au point de rassemblement.",
+      "bilan": "Votre Fiche de Procédure « Colis suspect » est générée ci-dessous et prête à imprimer."
+    }
+  }
+}

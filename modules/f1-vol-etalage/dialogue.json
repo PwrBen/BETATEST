@@ -1,0 +1,237 @@
+{
+  "titre": "L'intervention en ligne de caisse",
+  "intro": "Vous incarnez l'agent de sûreté en poste dans le magasin d'habillement. Chaque décision vous envoie vers un paragraphe (§) aux conséquences réalistes et construit votre Fiche de Procédure imprimable.",
+  "jauge1Label": "Légalité & Cadre juridique",
+  "jauge2Label": "Dignité & Maîtrise",
+  "startNode": "p1",
+  "criteresAutoEval": [
+    {
+      "code": "A1.2 C3",
+      "label": "Respecter intégralement la chronologie légale de l'interpellation"
+    },
+    {
+      "code": "A1.2 C4",
+      "label": "Adopter une posture professionnelle, une distance de sécurité et un ton courtois"
+    },
+    {
+      "code": "A1.2 C2 / A4.2 C2",
+      "label": "Gérer un refus de coopération sans contrainte et alerter efficacement le 17"
+    }
+  ],
+  "nodes": {
+    "p1": {
+      "num": 1,
+      "phase": "Phase 1 · Détection",
+      "titre": "Dissimulation repérée dans le rayon",
+      "texte": "Il est 15h59. Depuis les écrans de vidéoprotection, vous venez de voir un homme en chemise blanche enrouler trois vêtements et les glisser sous la veste posée sur son épaule gauche. Il se trouve encore au milieu du rayon, à 8 mètres des caisses. Que faites-vous ?",
+      "choix": [
+        {
+          "texte": "Vous courez l'interpeller immédiatement dans le rayon avant qu'il ne s'approche de la sortie afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "next": "p1_premature",
+          "etapeProcedure": "Intervention prématurée dans le rayon.",
+          "statut": "warn",
+          "deltaJ1": -25,
+          "deltaJ2": -15,
+          "referenceLegale": "Jurisprudence franchissement de caisse",
+          "feedback": "Erreur de timing : le client affirme qu'il comptait régler en caisse et dépose une réclamation pour accusation abusive."
+        },
+        {
+          "texte": "Vous maintenez la surveillance continue et attendez qu'il franchisse effectivement la ligne de caisse sans payer.",
+          "next": "p2",
+          "etapeProcedure": "Maintenir une observation continue et attendre le franchissement effectif de la ligne de caisse sans paiement.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. 311-1 CP & Art. 53 CPP / L3312-1 CPP (2029) (Flagrant délit)",
+          "feedback": "Décision conforme : tant que la ligne de caisse n'est pas franchie, le vol n'est pas caractérisé."
+        },
+        {
+          "texte": "Vous annoncez au micro du magasin qu'un voleur en chemise blanche est suivi par la sécurité, tout en restant persuadé que votre réactivité sur place suffit à éviter une procédure lourde.",
+          "next": "p_veto_diffam",
+          "etapeProcedure": "Annonce publique accusatrice au micro.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -50,
+          "referenceLegale": "Présomption d'innocence & Déontologie CSI",
+          "feedback": "Atteinte grave à la dignité et diffamation publique."
+        }
+      ]
+    },
+    "p1_premature": {
+      "num": 2,
+      "phase": "Conséquence · Erreur de timing",
+      "titre": "Contestation en plein rayon",
+      "tone": "warn",
+      "texte": "Le client s'indigne devant plusieurs acheteurs : « J'allais payer ! Vous n'avez aucune preuve que je voulais voler ! » Faute de franchissement de caisse, votre intervention est juridiquement fragile. Vous vous excusez calmement, reprenez de la distance et le laissez poursuivre son parcours vers les caisses.",
+      "choix": [
+        {
+          "texte": "Reprendre la surveillance discrète jusqu'au franchissement effectif de la ligne de caisse.",
+          "next": "p2",
+          "etapeProcedure": "Attendre impérativement le franchissement de la ligne de caisse avant toute interpellation.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. 311-1 CP",
+          "feedback": "Bonne correction de posture : vous sécurisez désormais la qualification légale."
+        }
+      ]
+    },
+    "p2": {
+      "num": 3,
+      "phase": "Phase 2 · Approche après caisse",
+      "titre": "Franchissement sans règlement",
+      "texte": "Il est 16h00. L'individu contourne les caisses sans payer les articles dissimulés sous sa veste et franchit les portiques vers le sas de sortie. Comment engagez-vous le contact ?",
+      "choix": [
+        {
+          "texte": "Vous lui saisissez fermement la manche de veste pour le stopper net devant la porte.",
+          "next": "p_veto_retention",
+          "etapeProcedure": "Contact physique / retenue par le bras.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -35,
+          "referenceLegale": "Art. 224-1 CP & Protocole interne",
+          "feedback": "Faute grave : tout contact physique ou rétention est interdit par le protocole."
+        },
+        {
+          "texte": "Vous vous placez à 1,5 mètre face à lui, posture ouverte, ton courtois : « Bonjour Monsieur, service sécurité du magasin, puis-je vous parler un instant, s'il vous plaît ? »",
+          "next": "p3",
+          "etapeProcedure": "Aborder la personne après la ligne de caisse à 1,5 m, ton calme et courtois, sans accusation publique.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Code de déontologie CSI (Dignité)",
+          "feedback": "Approche exemplaire : distance de sécurité, discrétion et vouvoiement."
+        }
+      ]
+    },
+    "p3": {
+      "num": 4,
+      "phase": "Phase 2 · Présentation & Demande",
+      "titre": "Demande de vérification volontaire",
+      "texte": "La personne s'arrête, visiblement tendue : « Qu'est-ce que vous me voulez ? » Vous lui présentez votre identité et votre carte professionnelle CNAPS. Que lui dites-vous ensuite ?",
+      "choix": [
+        {
+          "texte": "« J'ai constaté que certains articles n'ont pas été réglés en caisse. Seriez-vous d'accord pour me montrer volontairement le contenu de votre veste/sac dans un espace discret avec un témoin ? »",
+          "next": "p4",
+          "etapeProcedure": "Présenter sa carte professionnelle et solliciter une vérification volontaire dans un local discret avec témoin.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. L613-2 CSI & Protocole magasin",
+          "feedback": "Formulation irréprochable : factuelle, confidentielle et soulignant le caractère volontaire."
+        },
+        {
+          "texte": "« Ouvrez votre veste tout de suite, j'ai le droit de vous fouiller ! »",
+          "next": "p_veto_fouille",
+          "etapeProcedure": "Exigence de fouille corporelle.",
+          "statut": "veto",
+          "deltaJ1": -60,
+          "deltaJ2": -30,
+          "referenceLegale": "Art. 63-7 CPP (Fouille réservée OPJ)",
+          "feedback": "Illégalité grave : l'APS n'a aucun pouvoir de fouille corporelle."
+        }
+      ]
+    },
+    "p4": {
+      "num": 5,
+      "phase": "Phase 3 · Gestion du refus",
+      "titre": "Refus de coopération et tension",
+      "texte": "Soudain, l'homme hausse le ton : « Je refuse ! Vous n'avez pas à regarder mes affaires, laissez-moi sortir ! » Il fait un pas vers la porte extérieure. Quelle est votre réaction ?",
+      "choix": [
+        {
+          "texte": "Vous verrouillez le sas ou bloquez la sortie avec votre corps jusqu'à l'arrivée de la police en considérant que la situation sur place autorise exceptionnellement cette dérogation interne.",
+          "next": "p_veto_retention",
+          "etapeProcedure": "Blocage physique de la sortie.",
+          "statut": "veto",
+          "deltaJ1": -60,
+          "deltaJ2": -30,
+          "referenceLegale": "Art. 224-1 CP (Séquestration)",
+          "feedback": "Veto juridique : bloquer physiquement une personne contre son gré constitue une séquestration."
+        },
+        {
+          "texte": "Vous gardez votre calme et reculez d'un pas : « Vous êtes libre de refuser et de partir. Toutefois, j'ai l'obligation de prévenir immédiatement le 17 et de transmettre les images vidéo ainsi que votre signalement. »",
+          "next": "p5",
+          "etapeProcedure": "Respecter le refus sans contrainte (liberté d'aller et venir) et informer calmement de l'alerte immédiate au 17 avec preuves vidéo.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Liberté d'aller et venir, Art. 224-1 CP & Consigne interne (plus restrictive que Art. 73 / L1511-1 CPP 2029)",
+          "feedback": "Maîtrise parfaite (approche DESC) : désescalade, respect de la consigne interne de non-rétention et rappel factuel de l'alerte 17."
+        }
+      ]
+    },
+    "p5": {
+      "num": 6,
+      "phase": "Phase 4 · Départ & Traçabilité",
+      "titre": "L'individu quitte le magasin",
+      "texte": "L'homme franchit la porte principale d'un pas rapide vers le parking extérieur. Quelles actions enchaînez-vous immédiatement ?",
+      "choix": [
+        {
+          "texte": "Vous ne poursuivez pas à l'extérieur : vous relevez sa direction de fuite, vous appelez le 17, vous isolez les vidéos au PCS, vous informez la direction et rédigez la main courante.",
+          "next": "p_fin_ok",
+          "etapeProcedure": "Ne pas poursuivre hors site ; noter la direction de fuite, alerter le 17 (DESAC), isoler les vidéos au PCS, informer la direction et rédiger la main courante.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Traçabilité judiciaire & Art. L613-1 CSI & Art. 1240 Code Civil (préjudice)",
+          "feedback": "Enchaînement complet et juridiquement irréprochable !"
+        },
+        {
+          "texte": "Vous courez après lui sur le parking et sur l'avenue pour récupérer les vêtements de force afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "next": "p_veto_poursuite",
+          "etapeProcedure": "Poursuite physique hors de l'établissement.",
+          "statut": "veto",
+          "deltaJ1": -45,
+          "deltaJ2": -50,
+          "referenceLegale": "Art. L613-1 CSI (Limite des lieux d'exercice)",
+          "feedback": "Faute grave : sortie du cadre de mission et risque majeur d'agression ou d'accident."
+        }
+      ]
+    },
+    "p_veto_diffam": {
+      "num": 7,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto déontologique",
+      "titre": "Atteinte publique à la dignité",
+      "texte": "Votre annonce au micro expose publiquement un client comme « voleur » avant même la constatation légale de l'infraction. La direction intervient en urgence pour gérer la plainte du client pour diffamation.",
+      "bilan": "Un suspect bénéficie de la présomption d'innocence. Toute intervention doit être discrète et postérieure au franchissement de caisse."
+    },
+    "p_veto_retention": {
+      "num": 8,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique",
+      "titre": "Rétention illégale / Risque de séquestration",
+      "texte": "En empêchant physiquement la personne de sortir, la situation dégénère en bousculade. Une plainte est déposée contre vous pour séquestration et violences (art. 224-1 CP).",
+      "bilan": "Même si la loi (Art. 73 CPP / L1511-1 CPP 2029) encadre l'appréhension d'un auteur supposé avec contrainte nécessaire et proportionnée, le protocole de ce magasin interdit la retenue physique. En outre, toute retenue sans flagrance ou sans avis immédiat à l'OPJ expose au délit de séquestration (Art. 224-1 CP)."
+    },
+    "p_veto_fouille": {
+      "num": 9,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique",
+      "titre": "Dépassement de prérogatives (Fouille)",
+      "texte": "La personne refuse et filme votre exigence illégale de fouille. La procédure est immédiatement annulée et votre responsabilité disciplinaire (CNAPS) est engagée.",
+      "bilan": "La fouille corporelle est strictement réservée aux OPJ (art. 63-7 CPP). L'agent ne sollicite qu'une vérification volontaire (art. L613-2 CSI)."
+    },
+    "p_veto_poursuite": {
+      "num": 10,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité",
+      "titre": "Poursuite hors site — Mise en danger",
+      "texte": "En poursuivant l'individu hors du magasin, vous quittez votre périmètre légal de mission et vous vous exposez seul à une agression ou un accident sur le parking.",
+      "bilan": "Votre rôle s'arrête aux limites de l'établissement : observez la direction de fuite, sécurisez les preuves vidéo et transmettez immédiatement au 17."
+    },
+    "p_fin_ok": {
+      "num": 11,
+      "isEnd": true,
+      "endType": "success",
+      "phase": "Mission accomplie",
+      "titre": "Intervention exemplaire — Dossier transmis aux forces de l'ordre",
+      "texte": "Dix minutes plus tard, la patrouille de police arrive au magasin. Grâce à votre signalement DESAC précis, à la direction de fuite et aux séquences vidéo immédiatement isolées au PCS, les policiers disposent d'un dossier complet et juridiquement inattaquable.",
+      "bilan": "Votre Fiche de Procédure opérationnelle a été générée ci-dessous. Vous pouvez la compléter de votre synthèse personnelle et l'imprimer."
+    }
+  }
+}

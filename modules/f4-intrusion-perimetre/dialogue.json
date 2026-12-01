@@ -1,0 +1,205 @@
+{
+  "titre": "Nuit d'alerte à l'Entrepôt Industriel",
+  "intro": "02h35, entrepôt industriel clôturé. L'alarme périmétrique retentit. Chaque décision vous conduit à un paragraphe (§) et construit votre Fiche de Procédure imprimable.",
+  "jauge1Label": "Procédure & Légalité",
+  "jauge2Label": "Sécurité personnelle",
+  "startNode": "p1",
+  "criteresAutoEval": [
+    {
+      "code": "A4.2 C1 / A4.1 C5",
+      "label": "Effectuer la levée de doute en sécurité sans intervenir seul face au risque nocturne"
+    },
+    {
+      "code": "A1.2 C3 / A4.3 C3",
+      "label": "Appliquer la formule d'interpellation sécurisée, gérer une fuite sans poursuivre et préserver les traces"
+    }
+  ],
+  "nodes": {
+    "p1": {
+      "num": 1,
+      "phase": "Phase 1 · Alarme périmétrique (02h35)",
+      "titre": "Déclenchement sur la clôture Sud — Bâtiment C",
+      "texte": "Il est 02h35. Vous êtes seul au PCS. L'alarme périmétrique du bâtiment C (zone Sud) se déclenche. Sur la caméra extérieure, vous apercevez une silhouette sombre près du local technique. Que faites-vous en premier ?",
+      "choix": [
+        {
+          "texte": "Vous coupez la sirène d'alarme en supposant qu'un animal a traversé la clôture pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "next": "p1_banalise",
+          "etapeProcedure": "Acquittement d'alarme sans levée de doute.",
+          "statut": "warn",
+          "deltaJ1": -30,
+          "deltaJ2": -10,
+          "referenceLegale": "A4.1 C5 — Obligation de levée de doute",
+          "feedback": "Faute professionnelle : une silhouette est visible à l'écran, vous ne pouvez jamais ignorer l'alerte."
+        },
+        {
+          "texte": "Vous courez immédiatement seul dans la cour mal éclairée pour bloquer l'intrus devant le local technique.",
+          "next": "p_veto_seul",
+          "etapeProcedure": "Intervention physique isolée de nuit sur site industriel.",
+          "statut": "veto",
+          "deltaJ1": -20,
+          "deltaJ2": -70,
+          "referenceLegale": "Action immédiate n°1 : Ne pas intervenir seul si risque",
+          "feedback": "Veto sécurité : intervention isolée de nuit face à un intrus potentiellement armé."
+        },
+        {
+          "texte": "Vous restez en sécurité au PCS, vous effectuez la levée de doute sur les caméras pour localiser et décrire l'intrus, vous alertez immédiatement le responsable de sécurité et appelez le 17.",
+          "next": "p2",
+          "etapeProcedure": "Ne pas intervenir seul de nuit : effectuer la levée de doute par vidéosurveillance au PCS, localiser/décrire l'intrus, alerter le responsable et appeler le 17.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Action immédiate n°1–4 (Travail isolé & Levée de doute)",
+          "feedback": "Réaction sûre et méthodique : votre sécurité personnelle est préservée et les renforts sont engagés."
+        }
+      ]
+    },
+    "p1_banalise": {
+      "num": 2,
+      "phase": "Conséquence · Alarme ignorée",
+      "titre": "Nouvelle alarme — Porte du local technique forcée",
+      "tone": "warn",
+      "texte": "Deux minutes plus tard, le contact d'ouverture du local technique se déclenche ! La silhouette est bel et bien un intrus qui vient de forcer l'accès. Il est encore temps d'appliquer strictement la procédure.",
+      "choix": [
+        {
+          "texte": "Maintenir le suivi caméra depuis le PCS, isoler l'enregistrement, alerter immédiatement le responsable du site et le 17.",
+          "next": "p2",
+          "etapeProcedure": "Effectuer la levée de doute vidéo, alerter le responsable de sécurité et appeler le 17.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Procédure Intrusion — Action immédiate",
+          "feedback": "Les forces de l'ordre sont désormais engagées."
+        }
+      ]
+    },
+    "p2": {
+      "num": 3,
+      "phase": "Phase 2 · Interpellation en situation sécurisée",
+      "titre": "Principe d'interpellation (test de procédure)",
+      "texte": "Votre responsable d'astreinte vous rejoint en binôme dans une zone éclairée près de l'entrée, avant d'aborder une personne non armée présente en zone interdite. Si la situation est sécurisée, quelle formule réglementaire employez-vous ?",
+      "choix": [
+        {
+          "texte": "« Sécurité, vous êtes en zone interdite, veuillez me suivre », puis accompagnement calme vers la sortie, relevé d'identité si possible (caméra) et main courante.",
+          "next": "p3",
+          "etapeProcedure": "En situation sécurisée uniquement : prononcer « Sécurité, vous êtes en zone interdite, veuillez me suivre », accompagner vers la sortie et tracer.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Procédure Intrusion — Interpellation sécurisée",
+          "feedback": "Formule professionnelle exacte et conforme aux prérogatives d'APS."
+        },
+        {
+          "texte": "Vous lui confisquez sa carte d'identité et le plaquez au sol jusqu'à l'arrivée de la police pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "next": "p_veto_force",
+          "etapeProcedure": "Confiscation de pièce d'identité et usage de force disproportionné.",
+          "statut": "veto",
+          "deltaJ1": -60,
+          "deltaJ2": -30,
+          "referenceLegale": "Art. 78-2 / L3222-1 CPP (2029 — pas de contrôle ni rétention d'identité par APS) & Art. 73 / L1511-1 CPP (2029)",
+          "feedback": "Veto juridique : aucune rétention de pièce d'identité ni contrainte illégale."
+        }
+      ]
+    },
+    "p3": {
+      "num": 4,
+      "phase": "Phase 3 · Départ en fuite",
+      "titre": "L'intrus s'enfuit vers la grille Est !",
+      "texte": "Au moment de votre tentative d'interpellation à distance, l'homme (adulte, ~1,80 m, veste noire à capuche, pantalon sombre, baskets blanches) fait demi-tour sans agressivité et s'enfuit à vive allure vers la grille Est donnant sur la route extérieure. Que faites-vous ?",
+      "choix": [
+        {
+          "texte": "Vous franchissez la grille Est et courez après lui sur la route départementale dans le noir.",
+          "next": "p_veto_poursuite",
+          "etapeProcedure": "Poursuite hors de l'enceinte du site sur la voie publique.",
+          "statut": "veto",
+          "deltaJ1": -40,
+          "deltaJ2": -60,
+          "referenceLegale": "Art. L613-1 CSI (Limite des lieux dont l'agent a la garde)",
+          "feedback": "Veto sécurité : ne jamais poursuivre un fuyard hors site dans l'obscurité."
+        },
+        {
+          "texte": "Vous renoncez à le poursuivre par mesure de sécurité, notez précisément sa direction de fuite et son signalement complet, et actualisez immédiatement le 17 et le responsable.",
+          "next": "p4",
+          "etapeProcedure": "En cas de fuite : ne pas poursuivre si dangereux / hors site, relever la direction exacte (grille Est) et la description précise, actualiser le 17.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Procédure « Si fuite » & Art. L613-1 CSI (Limite des lieux d'exercice)",
+          "feedback": "Excellente gestion de la fuite : sécurité maintenue et guidage immédiat des patrouilles."
+        }
+      ]
+    },
+    "p4": {
+      "num": 5,
+      "phase": "Phase 4 · Constat matériel & Traçabilité",
+      "titre": "Inspection du local technique — Effraction constatée",
+      "texte": "La zone est désormais sécurisée. Lors de l'inspection du bâtiment C, vous constatez que les chaînes du local technique ont été forcées et que du matériel électronique paraît avoir été dérobé. Que faites-vous avant l'arrivée des OPJ ?",
+      "choix": [
+        {
+          "texte": "Vous ne touchez pas aux chaînes forcées, vous recensez visuellement les biens manquants apparents, isolez les flux vidéo du PCS et rédigez la main courante complète pour la police et le responsable.",
+          "next": "p_fin_ok",
+          "etapeProcedure": "Préserver les traces d'effraction (chaînes forcées non manipulées), vérifier vols/dégradations, isoler les vidéos PCS et transmettre la main courante aux forces de l'ordre.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029) (Traces) & Art. 311-4 CP (Vol avec effraction)",
+          "feedback": "Procédure d'intrusion menée de bout en bout avec une rigueur exemplaire !"
+        },
+        {
+          "texte": "Vous manipulez les chaînes cassées à mains nues pour refermer la porte et rangez le local avant l'arrivée de la police en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "next": "p_veto_traces",
+          "etapeProcedure": "Manipulation des chaînes forcées avant constat police.",
+          "statut": "veto",
+          "deltaJ1": -55,
+          "deltaJ2": -10,
+          "referenceLegale": "Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029) — Altération d'indices",
+          "feedback": "Veto juridique : effacement potentiel d'empreintes et de traces d'outils."
+        }
+      ]
+    },
+    "p_veto_seul": {
+      "num": 6,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité",
+      "titre": "Mise en danger — Agent isolé de nuit",
+      "texte": "En intervenant seul dans l'obscurité, vous tombez nez à nez avec un individu muni d'un outil d'effraction sans aucun renfort ni couverture radio.",
+      "bilan": "Priorité absolue : ne jamais intervenir seul s'il existe un risque. Exploitez le PCS, observez à distance et appelez responsable + 17."
+    },
+    "p_veto_force": {
+      "num": 7,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique",
+      "titre": "Excès de pouvoir et violences",
+      "texte": "Un agent de sécurité privée ne dispose pas du pouvoir de confisquer une pièce d'identité ni d'user de la force hors légitime défense stricte.",
+      "bilan": "Utilisez uniquement la formule courtoise et ferme de la procédure, sans contrainte physique ni rétention de papiers."
+    },
+    "p_veto_poursuite": {
+      "num": 8,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité / légalité",
+      "titre": "Sortie de périmètre — Poursuite dangereuse",
+      "texte": "Hors de l'enceinte clôturée, vous n'êtes plus couvert par votre périmètre de mission et risquez une embuscade ou un accident routier.",
+      "bilan": "Renoncez à toute poursuite dangereuse : la direction de fuite et la description transmises au 17 sont vos meilleures armes."
+    },
+    "p_veto_traces": {
+      "num": 9,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto juridique",
+      "titre": "Contamination des traces d'effraction",
+      "texte": "Les enquêteurs ne peuvent plus relever d'empreintes exploitables sur les chaînes et la serrure qui ont été manipulées à mains nues.",
+      "bilan": "Conservez intactes toutes les traces d'effraction (Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029)) jusqu'à la levée de la scène par les OPJ."
+    },
+    "p_fin_ok": {
+      "num": 10,
+      "isEnd": true,
+      "endType": "success",
+      "phase": "Mission accomplie",
+      "titre": "Intrusion documentée — Scène préservée pour les OPJ",
+      "texte": "La police arrive sur site, exploite votre signalement précis de la fuite vers la grille Est, récupère les vidéos isolées au PCS et procède aux relevés sur les chaînes intactes du local technique.",
+      "bilan": "Votre Fiche de Procédure « Intrusion / Violation de périmètre » est prête ci-dessous."
+    }
+  }
+}

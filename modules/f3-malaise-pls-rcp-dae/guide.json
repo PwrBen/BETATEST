@@ -1,0 +1,333 @@
+{
+  "briefing": {
+    "contexte": "Vous êtes agent de sécurité certifié PSC / SST (indicatif radio : Alpha 3) en poste dans le hall d'accueil d'un établissement recevant du public. Un visiteur de 58 ans (M. Bernard) est pris d'un malaise et s'assoit brusquement sur un banc. Un témoin calme se tient à vos côtés pour vous assister (appeler le 15, aller chercher le DAE et accueillir les secours). Vous allez conduire la prise en charge évolutive complète : bilan circonstanciel et interrogatoire de la victime consciente → perte de connaissance avec respiration normale (PLS) → arrêt respiratoire pendant la surveillance (RCP 30/2 + DAE + nouvel appel au 15) → accueil des secours et passage de relais.",
+    "problematique": "Comment adapter sans délai sa prise en charge secouriste et coordonner un témoin relais lorsqu'un malaise conscient s'aggrave successivement en perte de connaissance (PLS) puis en arrêt cardiaque nécessitant RCP, DAE et rappel immédiat du 15 ?",
+    "defis": [
+      {
+        "titre": "Bilan malaise & Témoin relais",
+        "texte": "Mettre au repos, poser les 4 questions clés du secouriste, repérer les signes graves (douleur thoracique / VITE), ne donner aucun médicament de son chef et missionner le témoin pour le 1er appel au 15."
+      },
+      {
+        "titre": "Bascule en PLS & Surveillance active",
+        "texte": "Réaliser la LVA (pointe osseuse du menton), vérifier la respiration (10 s), placer la victime en PLS (événement non traumatique), la couvrir (face dorée dehors) et surveiller sa respiration en continu."
+      },
+      {
+        "titre": "Arrêt respiratoire : RCP, DAE & Rappel 15",
+        "texte": "Remettre aussitôt sur le dos (plan dur), envoyer le témoin chercher le DAE et repasser un 2e appel au 15, débuter la RCP 30/2, poser le DAE en sécurité, reprendre la RCP immédiatement après le choc et organiser l'accueil du SAMU."
+      }
+    ],
+    "protocole": [
+      {
+        "titre": "1. Phase 1 — Malaise conscient & 1er appel 15 (Chap. 09)",
+        "points": [
+          "Protection 360° + EPI (gants à usage unique) + mise au repos sans délai (assise/demi-assise si gêne respiratoire, sinon allongée ou position confortable).",
+          "Interroger la victime (4 questions) : âge, douleur/durée, antécédents/malaises identiques, traitements en cours (noter l'heure exacte du début).",
+          "Aide à la prise de traitement prescrit ou sucre UNIQUEMENT sur demande de la victime ou du médecin du 15 (jamais de médicament de sa propre initiative).",
+          "Missionner le témoin pour appeler le 15 (ne pas raccrocher le premier, revenir confirmer le bilan et les consignes)."
+        ]
+      },
+      {
+        "titre": "2. Phase 2 — Perte de connaissance → PLS (Chap. 10)",
+        "points": [
+          "Conscience (« M'entendez-vous ? Serrez-moi la main ! ») → pas de réponse.",
+          "LVA (desserrer col/ceinture, main front + 2–3 doigts sous la pointe OSSEUSE du menton, bascule tête en arrière, ouvrir bouche) + Respiration sur 10 s max.",
+          "Respire normalement (événement non traumatique) → Position Latérale de Sécurité (PLS) en 6 gestes (bouche ouverte vers le sol, jambe du dessus à 90°).",
+          "Couvrir (couverture de survie face DORÉE dehors), parler/rassurer et surveiller la respiration en permanence."
+        ]
+      },
+      {
+        "titre": "3. Phase 3 — Ne respire plus → RCP, DAE & 2e appel 15 (Chap. 11)",
+        "points": [
+          "Remettre immédiatement la victime sur le dos sur plan dur (sol) dès que la respiration s'arrête ou devient anormale (gasps).",
+          "Envoyer le témoin chercher le DAE du site ET repasser un NOUVEL appel au 15 (signaler l'aggravation en arrêt cardiaque → engagement SMUR).",
+          "Débuter aussitôt la RCP Adulte : 30 compressions (centre poitrine, moitié inférieure du sternum, 5–6 cm, 100–120/min) / 2 insufflations (ou compressions continues si bouche-à-bouche impossible).",
+          "DAE : allumer → dénuder/sécher → coller électrodes (clavicule D / aisselle G, hors métal, 8 cm d'un pacemaker) → « Écartez-vous ! » → choc → REPRENDRE LA RCP IMMÉDIATEMENT."
+        ]
+      },
+      {
+        "titre": "4. Phase 4 — Accueil des secours, Relais & Asepsie (Chap. 04, Fiches 12–13)",
+        "points": [
+          "Envoyer le témoin (ou un collègue) à l'entrée principale / portail pour accueillir et guider directement le SAMU / Sapeurs-Pompiers.",
+          "Ne JAMAIS interrompre la RCP ni débrancher le DAE avant que les secours ne disent « On prend le relais ! » (ou reprise d'une respiration normale).",
+          "Transmettre un bilan oral chronologique et strictement factuel (heures clés, gestes, nb de chocs DAE — ZÉRO diagnostic médical).",
+          "Asepsie & A3.2 : retrait gants sans contact face externe, tri déchets, lavage mains/GHA, remplacement électrodes DAE / réapprovisionnement trousse + Compte rendu QQOQCP."
+        ]
+      }
+    ],
+    "quizFlash": [
+      {
+        "question": "Lors d'un malaise conscient avec forte douleur dans la poitrine et gêne respiratoire, quelle position d'attente et quelle règle sur les médicaments devez-vous appliquer ?",
+        "options": [
+          "Position assise ou demi-assise (repos) et interdiction absolue de donner un médicament de sa propre initiative.",
+          "Faire marcher la victime pour relancer la circulation et lui donner deux comprimés d'aspirine en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site.",
+          "La laisser debout le temps qu'elle reprenne ses esprits en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site."
+        ],
+        "bonneReponse": 0,
+        "explication": "On installe la victime confortablement (assise si gêne respiratoire) et on n'administre jamais de médicament de sa propre initiative (Chap. 09)."
+      },
+      {
+        "question": "Votre victime en malaise perd soudain connaissance. Après LVA, elle respire normalement sur 10 secondes (aucun traumatisme). Quelle est votre action immédiate ?",
+        "options": [
+          "La laisser sur le dos en lui relevant les jambes en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site.",
+          "La placer en Position Latérale de Sécurité (PLS), ouvrir sa bouche, la couvrir et surveiller sa respiration en continu.",
+          "Débuter immédiatement 30 compressions thoraciques."
+        ],
+        "bonneReponse": 1,
+        "explication": "Une victime inconsciente qui respire (événement non traumatique) doit être placée en PLS pour éviter la chute de la langue et l'étouffement par les liquides (Chap. 10)."
+      },
+      {
+        "question": "Pendant la surveillance en PLS, la victime cesse de respirer. Quel est l'enchaînement immédiat à mettre en œuvre avec l'aide du témoin ?",
+        "options": [
+          "Attendre calmement en PLS que l'ambulance déjà appelée arrive pour rassurer les témoins présents autour de la scène avant de poursuivre le bilan.",
+          "Donner 5 claques dans le dos en estimant que le premier appel déjà passé rend inutile toute autre démarche immédiate.",
+          "Remettre la victime sur le dos sur plan dur, faire repasser un nouvel appel au 15 + envoyer le témoin chercher le DAE, et débuter immédiatement la RCP."
+        ],
+        "bonneReponse": 2,
+        "explication": "L'arrêt respiratoire caractérise l'arrêt cardiaque : chaque minute sans RCP fait perdre 10 % de chances de survie. Il faut réalerter le 15, chercher le DAE et masser sans attendre."
+      },
+      {
+        "question": "Juste après que le DAE a délivré un choc électrique, que devez-vous faire ?",
+        "options": [
+          "Reprendre immédiatement les compressions thoraciques (RCP) sans attendre et laisser le DAE allumé et branché jusqu'à la relève des secours.",
+          "Débrancher immédiatement les électrodes pour ranger le DAE en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site.",
+          "Attendre 2 minutes sans toucher la victime pour voir si son cœur repart en estimant que le premier appel déjà passé rend inutile toute autre démarche immédiate."
+        ],
+        "bonneReponse": 0,
+        "explication": "Chap. 11 : on reprend le massage cardiaque immédiatement après le choc et on laisse le DAE branché jusqu'à la prise en charge par les secours."
+      }
+    ],
+    "storyboard": {
+      "titre": "Séquencier visuel — Malaise évolutif → PLS → RCP 30/2 & DAE",
+      "description": "Vue chronologique de l'évolution d'un malaise conscient jusqu'au relais SAMU.",
+      "svg": "media/briefing-storyboard.svg",
+      "frames": [
+        {
+          "tag": "1. MALAISE CONSCIENT",
+          "time": "14h10",
+          "titre": "Bilan assis & 1er appel 15 (Témoin)",
+          "detail": "4 questions (âge, douleur/durée, antécédents, traitements), repos assis, 0 médicament.",
+          "regle": "Témoin appelle le 15, ne raccroche pas et revient confirmer"
+        },
+        {
+          "tag": "2. PERTE CONNAISSANCE",
+          "time": "14h13",
+          "titre": "LVA (10 s) → Respire → PLS",
+          "detail": "Accompagner au sol, LVA, PLS en 6 temps (jambe 90°, bouche ouverte), couverture dorée dehors.",
+          "regle": "Surveiller en permanence la respiration (main sur ventre/thorax)"
+        },
+        {
+          "tag": "3. ARRÊT CARDIAQUE",
+          "time": "14h16",
+          "titre": "Ne respire plus → RCP & DAE",
+          "detail": "Plan dur, témoin → DAE + 2e appel 15 (aggravation), RCP 30/2 (5–6 cm, 100–120/min).",
+          "regle": "DAE peau nue/sèche (8 cm pacemaker) · Reprendre RCP après choc"
+        },
+        {
+          "tag": "4. RELAIS SAMU",
+          "time": "14h24",
+          "titre": "Guidage, Relais & Reconditionnement",
+          "detail": "Poursuivre jusqu'à « On prend le relais ! », bilan factuel horodaté, remplacer électrodes DAE.",
+          "regle": "Compte rendu QQOQCP (Fiche 13) sans diagnostic médical"
+        }
+      ]
+    }
+  },
+  "secoursMalaisePls": {
+    "titre": "Étape 1 — Bilan du malaise conscient, missionnement du témoin & mise en PLS",
+    "consigne": "M. Bernard (58 ans) s'assoit brutalement sur un banc du hall d'accueil en se tenant la poitrine. Un témoin calme est juste à côté de vous. Validez le questionnaire du secouriste, la position d'attente, la règle des médicaments, vos consignes au témoin pour le 1er appel au 15, puis ordonnez les 6 gestes de la PLS lorsque M. Bernard perd connaissance.",
+    "sceneInitiale": "14h10 — Hall d'accueil d'un ERP (36 avenue de l'Europe). M. Bernard (58 ans) vient de s'asseoir sur le banc : il est conscient, très pâle, couvert de sueurs, et se plaint d'une forte douleur qui lui serre la poitrine depuis 8 minutes et irradie dans le bras gauche, avec une légère gêne pour respirer. Il indique avoir déjà fait un infarctus il y a 3 ans et prendre un traitement cardiaque le matin. Un témoin (Mme Leroy) vous propose son aide.",
+    "photo": "",
+    "questionnaireMalaise": [
+      {
+        "label": "Quel âge avez-vous ?",
+        "exact": true
+      },
+      {
+        "label": "Où avez-vous mal / Que ressentez-vous et depuis combien de temps ?",
+        "exact": true
+      },
+      {
+        "label": "Est-ce la première fois que cela vous arrive (antécédents / état de santé actuel) ?",
+        "exact": true
+      },
+      {
+        "label": "Prenez-vous des traitements médicamenteux ou avez-vous été récemment hospitalisé ?",
+        "exact": true
+      },
+      {
+        "label": "Quel est votre numéro de carte bancaire et votre code PIN ?",
+        "exact": false
+      },
+      {
+        "label": "Voulez-vous courir deux tours du hall pour voir si la douleur passe ?",
+        "exact": false
+      }
+    ],
+    "qPosition": {
+      "enonce": "M. Bernard est conscient, a mal à la poitrine et ressent une légère gêne respiratoire. Comment l'installez-vous pendant le bilan ?",
+      "options": [
+        {
+          "texte": "Debout contre le mur en lui demandant de faire des flexions des jambes.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VETO SECOURISME : tout effort aggrave dramatiquement une détresse cardiaque et expose à une chute brutale."
+        },
+        {
+          "texte": "Au repos immédiat en position assise ou demi-assise (qui facilite la respiration), col/ceinture desserrés, en le rassurant et en le surveillant.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Exact ! En cas de gêne respiratoire, la position assise ou demi-assise est privilégiée (Chap. 09)."
+        }
+      ]
+    },
+    "qMedicament": {
+      "enonce": "Le témoin vous tend un comprimé d'aspirine qu'il a dans son sac à main en vous disant : « Donnez-lui ça, c'est bon pour le cœur ! ». Quelle est votre décision ?",
+      "options": [
+        {
+          "texte": "Refus catégorique : un secouriste ne donne JAMAIS un médicament de sa propre initiative ou provenant d'un tiers. On attend l'avis du médecin régulateur du 15.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Conformité totale au Chapitre 09 et à la Fiche 12 du manuel !"
+        },
+        {
+          "texte": "Accepter et faire avaler l'aspirine du témoin avec un grand verre d'eau avant d'appeler le 15 pour rassurer les témoins présents autour de la scène avant de poursuivre le bilan.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VETO MÉDICAL : administrer un médicament sans avis médical expose à un risque grave (allergie, hémorragie, contre-indication)."
+        }
+      ]
+    },
+    "etapesPls": [
+      {
+        "label": "Tirer sur le genou opposé pour faire rouler la victime vers soi d'un seul bloc jusqu'à ce que le genou touche le sol",
+        "detail": "Accompagner la tête de l'autre main pour protéger la nuque.",
+        "rangAttendu": 4
+      },
+      {
+        "label": "Retirer les lunettes de la victime et aligner ses jambes côte à côte dans l'axe du corps",
+        "detail": "Préparation initiale du retournement.",
+        "rangAttendu": 1
+      },
+      {
+        "label": "Ajuster la jambe du dessus à angle droit (90°) et ouvrir la bouche (sans bouger la tête)",
+        "detail": "Stabilisation en « béquille » + écoulement libre des liquides vers le sol.",
+        "rangAttendu": 6
+      },
+      {
+        "label": "Placer le bras du côté du sauveteur à angle droit (90°), coude plié, paume tournée vers le haut",
+        "detail": "Position dite « en chandelier ».",
+        "rangAttendu": 2
+      },
+      {
+        "label": "Dégager doucement sa main de sous la tête de la victime en maintenant son coude avec l'autre main",
+        "detail": "Éviter tout mouvement parasite du cou lors du retrait de la main.",
+        "rangAttendu": 5
+      },
+      {
+        "label": "Plaquer le dos de la main opposée contre l'oreille côté sauveteur et relever le genou opposé (pied à plat)",
+        "detail": "Maintenir paume contre paume pour stabiliser la tête et créer un bras de levier.",
+        "rangAttendu": 3
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) (Chap. 04, 09 &amp; 10) :</strong><br><strong>1. Malaise conscient :</strong> Repos assis/demi-assis, 4 questions (âge 58 ans, douleur thoracique depuis 8 min irradiant bras gauche, antécédent infarctus il y a 3 ans, traitement cardiaque), zéro médicament sans avis 15.<br><strong>2. Consignes au témoin (1er appel 15) :</strong> « Madame, appelez le 15 maintenant : hall d'accueil 36 av. de l'Europe, homme de 58 ans conscient, douleur poitrine irradiant bras gauche depuis 8 min, pâle/sueurs, antécédent infarctus, installé demi-assis. Ne raccrochez pas le premier et revenez me confirmer les consignes du médecin ! »<br><strong>3. PLS (6 temps) :</strong> 1) Lunettes/jambes → 2) Bras côté sauveteur 90° → 3) Main opposée sur oreille + genou opposé relevé → 4) Rouler vers soi → 5) Dégager main sous tête → 6) Jambe du dessus à 90° + ouvrir la bouche. Couvrir (dorée dehors) et surveiller.",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>En plus des gestes propres, le sauveteur Expert :<ul><li>Note l'<strong>heure précise de début des signes</strong> (14h02) et l'<strong>heure de perte de connaissance</strong> (14h13) sur son carnet pour le médecin du SAMU.</li><li>Vérifie qu'après la mise en PLS, la <strong>main reste posée sur le ventre ou le regard fixé sur le thorax</strong> afin de repérer immédiatement tout arrêt respiratoire ou apparition de <em>gasps</em>.</li><li>Anticipe déjà l'emplacement du <strong>DAE du site</strong> (logo vert cœur blanc + éclair) pour pouvoir y envoyer le témoin à la moindre aggravation.</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A3.1 C3 / A3.1 C2",
+        "label": "Conduire l'interrogatoire du malaise conscient et missionner un témoin relais pour le 1er appel au 15"
+      },
+      {
+        "code": "A3.1 C3 / A3.1 C4",
+        "label": "Exécuter dans l'ordre les 6 temps de la PLS et assurer une surveillance respiratoire permanente"
+      }
+    ]
+  },
+  "secoursRcpDae": {
+    "titre": "Étape 2 — Arrêt respiratoire : RCP (30/2), DAE, 2ème appel au 15 & Accueil secours",
+    "consigne": "À 14h16, pendant votre surveillance en PLS, M. Bernard cesse de respirer. Validez les paramètres exacts de la RCP Adulte, ordonnez les 5 étapes de mise en œuvre du DAE, maîtrisez les 4 précautions de sécurité du DAE et rédigez le 2ème appel au 15 pour prévenir de l'évolution.",
+    "photo": "",
+    "etapesDae": [
+      {
+        "label": "S'écarter et interdire à quiconque de toucher la victime pendant l'analyse et la délivrance du choc",
+        "detail": "Annonce à haute voix : « Écartez-vous, ne touchez plus la victime ! »",
+        "rangAttendu": 4
+      },
+      {
+        "label": "Allumer le DAE (bouton Marche ou ouverture du capot) et écouter les consignes vocales",
+        "detail": "L'appareil guide vocalement toutes les étapes.",
+        "rangAttendu": 1
+      },
+      {
+        "label": "Reprendre IMMÉDIATEMENT les 30 compressions thoraciques (RCP) dès le choc délivré (ou si choc non recommandé)",
+        "detail": "Laisser le DAE allumé et branché (nouvelle analyse toutes les 2 min).",
+        "rangAttendu": 5
+      },
+      {
+        "label": "Coller les 2 électrodes directement sur la peau nue (sous clavicule droite et sous aisselle gauche)",
+        "detail": "Respecter le schéma dessiné sur les électrodes.",
+        "rangAttendu": 3
+      },
+      {
+        "label": "Dénuder complètement la poitrine (ciseaux fournis) et sécher/raser si nécessaire",
+        "detail": "Assurer une adhérence parfaite des électrodes sur la peau.",
+        "rangAttendu": 2
+      }
+    ],
+    "precautionsOptions": [
+      {
+        "id": "secher",
+        "label": "Mettre à l'abri si possible et essuyer soigneusement le thorax avant de coller les électrodes"
+      },
+      {
+        "id": "metal",
+        "label": "Déplacer la victime hors de la surface métallique ou glisser un isolant (couverture/veste) sous elle"
+      },
+      {
+        "id": "raser",
+        "label": "Raser rapidement la zone de collage avec le rasoir jetable fourni dans la housse du DAE"
+      },
+      {
+        "id": "pacemaker",
+        "label": "Retirer tout patch médicamenteux (essuyer) et coller l'électrode à ~8 cm à côté du pacemaker (jamais dessus)"
+      }
+    ],
+    "precautionsDae": [
+      {
+        "situation": "Victime au thorax mouillé (sueurs abondantes, pluie, sortie de piscine)",
+        "attendu": "secher",
+        "explication": "L'eau fait glisser le courant à la surface de la peau sans traverser le cœur : il faut essuyer soigneusement le thorax."
+      },
+      {
+        "situation": "Victime allongée sur une surface métallique conductrice (tôle, passerelle, plaque d'égout)",
+        "attendu": "metal",
+        "explication": "Tirer hors du métal ou glisser un isolant sous la victime avant de délivrer le choc."
+      },
+      {
+        "situation": "Poitrine très velue empêchant l'adhérence des électrodes",
+        "attendu": "raser",
+        "explication": "Utiliser le rasoir jetable de la trousse DAE pour garantir le contact électrique."
+      },
+      {
+        "situation": "Présence d'un patch médicamenteux ou d'un pacemaker (bosse dure sous la clavicule droite)",
+        "attendu": "pacemaker",
+        "explication": "Retirer le patch + essuyer ; coller l'électrode à environ une largeur de main (~8 cm) à côté du boîtier du pacemaker."
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) (Chap. 11) :</strong><br><strong>1. RCP Adulte :</strong> Plan dur, centre de la poitrine (moitié inférieure du sternum, doigts relevés), <strong>30 compressions / 2 insufflations</strong> (ou compressions continues si bouche-à-bouche impossible), profondeur <strong>5 à 6 cm</strong>, rythme <strong>100 à 120 / min</strong>.<br><strong>2. DAE :</strong> 1) Allumer → 2) Dénuder/sécher → 3) Coller électrodes (clavicule D / aisselle G) → 4) « Écartez-vous ! » analyse + choc → 5) <strong>Reprendre la RCP immédiatement</strong> (DAE branché jusqu'à relève).<br><strong>3. 2ème appel au 15 (Aggravation) :</strong> « Docteur, je vous rappelle concernant M. Bernard (58 ans) au hall d'accueil (36 av. de l'Europe). À 14h16, il a cessé de respirer en PLS (arrêt cardiaque). Je l'ai remis sur le dos sur plan dur, j'ai débuté la RCP 30/2, le témoin apporte le DAE du hall et va ensuite accueillir vos équipes à l'entrée principale. »",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>Le sauveteur Expert maîtrise aussi les <strong>adaptations pédiatriques (Fiche 14)</strong> : Enfant (1 an à puberté) et Nourrisson (&lt; 1 an) → début par <strong>5 insufflations initiales</strong>, puis cycle <strong>15 / 2</strong> (enfant : 1 ou 2 mains, 5 cm ; nourrisson : 2 pouces, 4 cm, électrodes devant/derrière). En fin d'intervention, il anticipe la <strong>remise en conformité du DAE (A3.2 C1)</strong> : signalement immédiat pour remplacement de la paire d'électrodes à usage unique et contrôle du voyant de disponibilité."
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A3.1 C3",
+        "label": "Maîtriser les paramètres de la RCP Adulte (30/2, 5–6 cm, 100–120/min), les 5 étapes et les 4 précautions du DAE"
+      },
+      {
+        "code": "A3.1 C2 / A3.1 C5",
+        "label": "Effectuer le 2e appel au 15 pour aggravation et coordonner le témoin (DAE + accueil des secours)"
+      }
+    ]
+  }
+}

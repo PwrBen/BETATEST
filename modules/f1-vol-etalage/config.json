@@ -1,0 +1,55 @@
+{
+  "id": "f1-vol-etalage",
+  "fonction": "f1",
+  "fonctionLabel": "Fonction 1 · Espaces publics ou privés",
+  "titre": "Intervenir lors d'un vol à l'étalage",
+  "duree": "4 heures",
+  "niveau": "Seconde BPMS · APS",
+  "competencesCibles": [
+    "c_a12_c1",
+    "c_a12_c2",
+    "c_a12_c3",
+    "c_a12_c4",
+    "c_a41_c2",
+    "c_a41_c6",
+    "c_a42_c2",
+    "c_a43_c1",
+    "c_a43_c3"
+  ],
+  "etapes": [
+    {
+      "id": "briefing",
+      "type": "briefing",
+      "titre": "Prise de poste & Protocole"
+    },
+    {
+      "id": "observation",
+      "type": "observation",
+      "titre": "Observer & Qualifier (DESAC)"
+    },
+    {
+      "id": "ldvelh",
+      "type": "ldvelh",
+      "titre": "Aventure (LDVELH) : Interpellation"
+    },
+    {
+      "id": "ecrit_pro",
+      "type": "ecrit_pro",
+      "titre": "Rédiger la Main Courante"
+    },
+    {
+      "id": "evaluation",
+      "type": "evaluation",
+      "titre": "Évaluation finale certificative"
+    },
+    {
+      "id": "fiche_e32",
+      "type": "fiche_activite_e32",
+      "titre": "Fiche d'activité (E32)"
+    }
+  ],
+  "ordre": 2,
+  "parcours": "seconde",
+  "parcoursLabel": "Palier 1 · Seconde — Fondamentaux APS / SSIAP 1 / PSC-SST",
+  "objectifMetier": "APS · Surveillance & Interpellation"
+}

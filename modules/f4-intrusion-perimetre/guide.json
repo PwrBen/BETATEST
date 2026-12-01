@@ -1,0 +1,325 @@
+{
+  "briefing": {
+    "contexte": "Vous êtes apprenti agent de sûreté affecté à la surveillance nocturne d'un entrepôt industriel protégé par un périmètre clôturé avec alarmes périmétriques et caméras de vidéosurveillance (site privé non ouvert au public — Fiche 32). Une nuit, une alarme périmétrique se déclenche, signalant une possible violation. Vous devez appliquer la procédure d'intrusion pour détecter, réagir immédiatement, interpeller uniquement si la situation est sécurisée, ou gérer une fuite, tout en priorisant votre sécurité.",
+    "problematique": "Comment confirmer une intrusion sur un site clôturé, protéger son intégrité physique face au risque nocturne, coordonner l'alerte hiérarchique/policière et consigner une fuite ou une effraction de façon exploitable ?",
+    "defis": [
+      {
+        "titre": "Priorité sécurité personnelle",
+        "texte": "Ne jamais intervenir seul en cas de risque nocturne et ne jamais poursuivre un individu en fuite hors du site."
+      },
+      {
+        "titre": "Observation & Alerte précises",
+        "texte": "Exploiter les alarmes et la vidéosurveillance (PCS — lieu privé) pour localiser les intrus, décrire leurs déplacements et transmettre des alertes exploitables."
+      },
+      {
+        "titre": "Traçabilité & Mesures conservatoires",
+        "texte": "Consigner la trajectoire de fuite, les dégradations et les pertes dans une main courante structurée tout en préservant les traces d'effraction."
+      }
+    ],
+    "protocole": [
+      {
+        "titre": "1. Détection",
+        "points": [
+          "Alarme périmétrique déclenchée (clôture, barrière infrarouge, portail).",
+          "Présence constatée visuellement lors d'une ronde ou via vidéosurveillance au PCS.",
+          "Signalement d'un tiers (salarié, voisinage, chauffeur).",
+          "Vocabulaire Fiche 32 : sur un entrepôt industriel privé non ouvert au public, on parle de VIDÉOSURVEILLANCE (RGPD & Code du travail, masquage voie publique) et non de vidéoprotection."
+        ]
+      },
+      {
+        "titre": "2. Action immédiate",
+        "points": [
+          "1. NE PAS INTERVENIR SEUL si risque (nuit, plusieurs individus, arme, zone isolée).",
+          "2. Observer et localiser l'intrus à distance / via caméras.",
+          "3. Alerter le responsable de sécurité du site.",
+          "4. Appeler les forces de l'ordre (17) si nécessaire."
+        ]
+      },
+      {
+        "titre": "3. Interpellation (uniquement si sécurisé)",
+        "points": [
+          "Formule claire : « Sécurité, vous êtes en zone interdite, veuillez me suivre. »",
+          "Accompagner calmement vers la sortie / zone éclairée sous caméra.",
+          "Effectuer un recueil d'identité oral volontaire (jamais de contrôle d'identité contraint Art. 78-2 / L3222-1 CPP 2029, ni confiscation de pièce) ; en cas de délit flagrant sécurisé : Art. 73 / L1511-1 CPP (2029).",
+          "Établir une main courante et transmettre aux forces de l'ordre."
+        ]
+      },
+      {
+        "titre": "4. En cas de fuite",
+        "points": [
+          "NE PAS POURSUIVRE si dangereux ou hors de l'enceinte du site.",
+          "Noter la direction exacte de fuite (grille, rue, véhicule éventuel).",
+          "Relever la description précise (sexe, âge, taille, vêtements, signes distinctifs).",
+          "Vérifier ce qui a été volé ou dégradé (sans altérer les traces d'effraction)."
+        ]
+      }
+    ],
+    "quizFlash": [
+      {
+        "question": "Une alarme périmétrique se déclenche de nuit dans une zone mal éclairée alors que vous êtes seul en poste. Quelle est la règle n°1 d'action immédiate ?",
+        "options": [
+          "Courir immédiatement seul dans le noir pour intercepter l'intrus.",
+          "Acquitter l'alarme et attendre la relève du matin pour vérifier.",
+          "Ne pas intervenir seul s'il existe un risque : observer et localiser via les caméras/à distance, alerter le responsable et appeler le 17."
+        ],
+        "bonneReponse": 2,
+        "explication": "L'étape 1 de l'action immédiate est impérative : ne jamais intervenir seul si la situation présente un risque."
+      },
+      {
+        "question": "Si la situation est parfaitement sécurisée (renfort présent, individu isolé non armé et coopératif), quelle formule d'interpellation prévoit la procédure ?",
+        "options": [
+          "« Sécurité, vous êtes en zone interdite, veuillez me suivre. »",
+          "« Mains en l'air, vous êtes en état d'arrestation ! »",
+          "« Dégagez d'ici tout de suite ou j'appelle les chiens ! »"
+        ],
+        "bonneReponse": 0,
+        "explication": "Formulation ferme, professionnelle et conforme aux prérogatives d'un agent de sécurité privée."
+      },
+      {
+        "question": "L'intrus prend la fuite en courant vers la grille extérieure en pleine nuit. Que devez-vous faire ?",
+        "options": [
+          "Le poursuivre sur la voie publique jusqu'à l'attraper pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "Renoncer à la poursuite si c'est dangereux, relever sa direction de fuite et sa description précise, puis inspecter les lieux pour vérifier vols/dégradations.",
+          "Fermer le PCS et ne rien écrire puisque l'intrus est parti."
+        ],
+        "bonneReponse": 1,
+        "explication": "Ne jamais poursuivre hors site ou en situation dangereuse : la priorité passe au signalement, à la direction de fuite et au constat matériel."
+      },
+      {
+        "question": "Lors de l'inspection des lieux après la fuite, vous découvrez que les chaînes du local technique ont été forcées. Quelle précaution s'impose ?",
+        "options": [
+          "Manipuler les chaînes forcées et ranger le local avant l'arrivée de la police.",
+          "Jeter les chaînes coupées à la benne pour sécuriser le passage.",
+          "Ne pas altérer les traces d'effraction (mesures conservatoires), recenser les pertes apparentes, sauvegarder les vidéos et transmettre via main courante."
+        ],
+        "bonneReponse": 2,
+        "explication": "Préserver les traces et indices (chaînes, serrures, empreintes, flux caméras) est essentiel pour l'enquête policière (Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029))."
+      }
+    ],
+    "storyboard": {
+      "titre": "Séquencier visuel — Intrusion nocturne sur entrepôt clôturé",
+      "description": "Synthèse visuelle des 4 phases d'intervention nocturne sur site industriel privé.",
+      "svg": "media/briefing-storyboard.svg",
+      "frames": [
+        {
+          "tag": "1. DÉTECTION PCS",
+          "time": "02h35",
+          "titre": "Alarme périmétrique Bâtiment C",
+          "detail": "Déclenchement nocturne sur zone Sud clôturée ; site industriel privé non ouvert au public.",
+          "regle": "Lieu privé = VIDÉOSURVEILLANCE (Fiche 32 · RGPD & Code du travail)"
+        },
+        {
+          "tag": "2. ACTION IMMÉDIATE",
+          "time": "02h36",
+          "titre": "Levée de doute sans s'exposer",
+          "detail": "Observer/localiser à distance sur caméras, alerter responsable du site et appeler le 17.",
+          "regle": "Ne jamais intervenir seul de nuit en cas de risque"
+        },
+        {
+          "tag": "3. FUITE INTRUS",
+          "time": "02h38",
+          "titre": "Fuite vers la Grille Est",
+          "detail": "Homme ~1,80 m, veste noire à capuche, baskets blanches. Renoncement à la poursuite.",
+          "regle": "Art. L613-1 CSI : pas de poursuite hors du site clôturé"
+        },
+        {
+          "tag": "4. CONSTAT & TRACES",
+          "time": "02h45",
+          "titre": "Effraction local technique & MC",
+          "detail": "Chaînes forcées non manipulées (Art. 54/L3322-1 CPP & 434-4 CP), matériel manquant.",
+          "regle": "Isoler les rushs PCS et transmettre la main courante aux OPJ"
+        }
+      ]
+    }
+  },
+  "intrusionObs": {
+    "titre": "Étape 1 — Localiser, observer les intrus sur caméra et alerter",
+    "consigne": "Visionnez la séquence de vidéosurveillance ci-dessous (Ressource 1). Localisez les intrus, analysez leurs déplacements et comportements, décidez de la conduite face au risque puis rédigez le message d'alerte au responsable du site et l'appel aux forces de l'ordre.",
+    "champsObservation": [
+      {
+        "id": "localisation",
+        "label": "Localisation exacte & point de franchissement",
+        "type": "text",
+        "placeholder": "Ex : Zone clôturée / accès bâtiment, caméra extérieure..."
+      },
+      {
+        "id": "nombre",
+        "label": "Nombre d'intrus & déplacements observés",
+        "type": "text",
+        "placeholder": "Ex : Individus en progression le long de la clôture / vers les locaux..."
+      },
+      {
+        "id": "description",
+        "label": "Apparence, tenue vestimentaire & matériel porté",
+        "type": "textarea",
+        "placeholder": "Tenues sombres, capuches, sacs ou outils éventuels visibles..."
+      },
+      {
+        "id": "comportement",
+        "label": "Comportement & niveau de risque identifié",
+        "type": "textarea",
+        "placeholder": "Repérage, effraction, dissimulation, déplacement rapide de nuit..."
+      }
+    ],
+    "questionRisque": {
+      "enonce": "Vous êtes seul en poste de nuit devant les écrans du PCS et vous confirmez visuellement la présence d'intrus sur le site. Quelle décision prenez-vous ?",
+      "options": [
+        {
+          "texte": "Je sors immédiatement seul à leur rencontre dans la zone sombre pour les bloquer physiquement en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VETO SÉCURITÉ : intervenir seul de nuit face à un ou plusieurs intrus sur site industriel vous expose à une agression grave."
+        },
+        {
+          "texte": "J'attends qu'ils repartent d'eux-mêmes sans prévenir personne pour éviter un faux dérangement en estimant que les enregistrements du site suffiront à justifier votre décision a posteriori.",
+          "correct": false,
+          "veto": false,
+          "feedback": "Inadapté : une intrusion confirmée sur caméra impose une alerte immédiate du responsable et du 17."
+        },
+        {
+          "texte": "Je reste en sécurité au PCS, je poursuis le suivi en direct sur les caméras pour localiser leurs déplacements, j'alerte immédiatement le responsable du site et j'appelle les forces de l'ordre (17).",
+          "correct": true,
+          "veto": false,
+          "feedback": "Décision parfaitement adaptée et justifiée : sécurité personnelle préservée, suivi continu et alerte immédiate."
+        }
+      ]
+    },
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><br><strong>A. Message au responsable du site :</strong> « Responsable de Alpha 1 (indicatif radio ; ou identité complète si appel téléphonique), poste PCS de l'entrepôt. À [heure], l'alarme périmétrique s'est déclenchée et je confirme sur vidéosurveillance au PCS la présence d'intrus dans le secteur [zone observée]. Par mesure de sécurité, je n'interviens pas seul ; je maintiens le suivi caméra en direct et je viens d'alerter le 17. »<br><br><strong>B. Appel aux forces de l'ordre (17) :</strong> « Bonjour, agent de sécurité de l'entrepôt industriel [Nom et adresse exacte]. Intrusion en cours confirmée par alarme périmétrique et caméras en zone [zone]. [Nombre] individu(s) en tenue [description observée]. Je reste au poste sécurisé pour suivre leurs déplacements et vous ouvrir le portail principal dès votre arrivée. »",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>En plus d'un message clair et hiérarchisé, l'agent Expert :<ul><li><strong>Analyse les déplacements</strong> (itinéraire d'entrée, zones ciblées, objets/outils repérés, présence éventuelle d'un véhicule en attente à l'extérieur).</li><li><strong>Justifie explicitement l'absence d'intervention physique</strong> (agent isolé, obscurité, incertitude sur le nombre/armement des intrus).</li><li><strong>Organise l'accueil police</strong> (code portail, éclairage extérieur si commandé depuis le PCS sans s'exposer, sauvegarde immédiate des flux vidéo avec numéros de caméras et horodatage précis).</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A4.1 C2 / A4.1 C5",
+        "label": "Détecter rapidement les intrus sur caméra et analyser leurs déplacements"
+      },
+      {
+        "code": "A1.2 C1",
+        "label": "Décrire précisément l'apparence, les vêtements et le comportement"
+      },
+      {
+        "code": "A4.3 C1 / A4.1 C6",
+        "label": "Transmettre un message d'alerte clair et précis au responsable et au 17"
+      },
+      {
+        "code": "A4.2 C1",
+        "label": "Éviter le risque (ne pas intervenir seul) et justifier sa décision"
+      }
+    ],
+    "storyboard": {
+      "titre": "Moniteur PCS Vidéosurveillance Nocturne — Entrepôt clôturé",
+      "svg": "media/cam-intrusion-nuit.svg",
+      "frames": [
+        {
+          "tag": "CAM-EXT-02 · CLÔTURE SUD",
+          "time": "02:32:18",
+          "titre": "Alarme périmétrique déclenchée",
+          "detail": "Franchissement non autorisé du grillage Sud de nuit ; deux silhouettes en vêtements sombres repérées en infrarouge.",
+          "regle": "Agent isolé de nuit : lever le doute depuis le PCS"
+        },
+        {
+          "tag": "CAM-EXT-04 · COUR SUD",
+          "time": "02:34:05",
+          "titre": "Progression le long du Bâtiment C",
+          "detail": "Tenues sombres à capuches, progression rapide le long des façades en scrutant les zones d'ombre et les accès.",
+          "regle": "Relever nombre, tenues, trajectoire et outils éventuels"
+        },
+        {
+          "tag": "CAM-EXT-05 · LOCAL TECH.",
+          "time": "02:35:22",
+          "titre": "Action sur les chaînes du local technique",
+          "detail": "Tentative de forcement des chaînes du local technique ; obscurité et présence possible d'outils/armes.",
+          "regle": "Ne pas intervenir seul : alerter Responsable site + 17"
+        },
+        {
+          "tag": "CAM-EXT-06 · GRILLE EST",
+          "time": "02:37:10",
+          "titre": "Itinéraire de repli repéré",
+          "detail": "Point de sortie potentiel vers la Grille Est ; verrouillage immédiat des séquences au PCS.",
+          "regle": "Préparer accueil police au portail & geler traces (Art. 54/L3322-1 CPP)"
+        }
+      ]
+    }
+  },
+  "simulation": {
+    "titre": "Étape 2 — Gérer une levée de doute, une interpellation sécurisée et une fuite",
+    "consigne": "Mettez en pratique la procédure « Intrusion / Violation de périmètre » sur 4 situations nocturnes en entrepôt industriel sans commettre de faute critique.",
+    "simTitre": "Simulateur d'intervention nocturne sur site clôturé",
+    "jauge1Label": "Jauge Procédure & Légalité",
+    "jauge2Label": "Jauge Sécurité personnelle",
+    "syntheseTitre": "Fiche Synthèse — Conduite face à une intrusion",
+    "syntheseHtml": "<p><strong>Règle d'or en sûreté industrielle de nuit :</strong> <em>« Lever le doute sans s'exposer, interpeller uniquement si sécurisé, documenter et préserver les traces en cas de fuite. »</em></p><ul style='margin-top:8px;padding-left:18px;'><li><strong>Seul face au risque :</strong> observation à distance/caméras + alerte responsable + 17.</li><li><strong>Interpellation sécurisée :</strong> « Sécurité, vous êtes en zone interdite, veuillez me suivre », accompagnement calme vers la sortie, traçabilité.</li><li><strong>Fuite :</strong> aucune poursuite dangereuse ni sortie du site ; noter direction, signalement et constater vols/dégradations sans toucher aux indices.</li></ul>",
+    "criteresAutoEval": [
+      {
+        "code": "A4.2 C1 / A4.3 C2",
+        "label": "Appliquer la procédure d'intrusion en priorisant sa sécurité personnelle"
+      },
+      {
+        "code": "A1.2 C3 / A4.3 C3",
+        "label": "Maîtriser la formule d'interpellation sécurisée, la non-poursuite et les mesures conservatoires"
+      }
+    ]
+  },
+  "mcIntrusion": {
+    "titre": "Étape 3 — Gérer la fuite et consigner les faits (Main courante)",
+    "consigne": "Lisez attentivement le témoignage écrit de l'agent ci-dessous, reconstituez précisément la fuite de l'intrus, les pertes/dégradations et rédigez le rapport de main courante complet en respectant la trame officielle.",
+    "temoignageTitre": "Ressource 2 — Témoignage d'un agent de sécurité relatif à une intrusion suivie d'une fuite",
+    "temoignageHtml": "« Le 21 octobre, vers 02 h 35, au cours d'une ronde effectuée au niveau du bâtiment C, j'ai été alerté par le déclenchement de l'alarme périmétrique.<br><br>En me dirigeant vers la zone sud, j'ai observé un individu de sexe masculin, adulte, mesurant environ 1,80 m, portant une veste noire à capuche, un pantalon sombre et des baskets blanches.<br><br>Lors de ma tentative d'interpellation, il s'est enfui en direction de la grille est, sans manifester d'agressivité, mais à une vitesse soutenue. Par mesure de sécurité, j'ai renoncé à le poursuivre.<br><br>J'ai aussitôt relevé la direction de sa fuite et informé le responsable.<br><br>Lors de l'inspection des lieux, j'ai constaté que les chaînes sécurisant le local technique avaient été forcées et que du matériel électronique paraissait avoir été dérobé.<br><br>J'ai communiqué le signalement de l'individu ainsi que la liste des biens manquants aux forces de l'ordre, via la main courante. »",
+    "elementsCles": [
+      {
+        "label": "Bâtiment C / Zone Sud",
+        "regex": "b[aâ]timent\\s*c|zone\\s*sud"
+      },
+      {
+        "label": "Homme adulte ~1,80 m",
+        "regex": "1[.,]80|1m80"
+      },
+      {
+        "label": "Veste noire à capuche",
+        "regex": "veste\\s*noire|capuche"
+      },
+      {
+        "label": "Pantalon sombre & baskets blanches",
+        "regex": "baskets?\\s*blanches?|pantalon\\s*sombre"
+      },
+      {
+        "label": "Fuite direction Grille Est",
+        "regex": "grille\\s*est"
+      },
+      {
+        "label": "Chaînes local technique forcées",
+        "regex": "cha[îi]nes?|local\\s*technique|forc[eé]"
+      },
+      {
+        "label": "Matériel électronique dérobé",
+        "regex": "[eé]lectronique"
+      },
+      {
+        "label": "Non-poursuite + Alertes (Resp. & Police)",
+        "regex": "poursui|responsable|police|forces\\s*de\\s*l'ordre"
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><br><strong>En-tête :</strong> 21 octobre · 02h35 · Entrepôt — Bâtiment C / Zone Sud · Agent [Nom].<br><strong>1. Détection :</strong> [✓] Alarme périmétrique déclenchée + [✓] Présence constatée visuellement.<br><strong>2. Description de l'intrus :</strong> Homme adulte, ~1,80 m, veste noire à capuche, pantalon sombre, baskets blanches. Non agressif, fuite rapide à pied.<br><strong>3. Direction de fuite :</strong> Vers la grille Est à vitesse soutenue.<br><strong>4. Constat matériel :</strong> Chaînes du local technique forcées (effraction) ; matériel électronique paraissant dérobé (inventaire précis à confirmer avec le responsable).<br><strong>5. Actions menées :</strong> Tentative d'interpellation puis renoncement à la poursuite par sécurité, relevé de trajectoire, alerte immédiate du responsable de site, transmission du signalement et du constat aux forces de l'ordre via main courante.",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>En complément de toutes les rubriques ci-dessus, le rapport Expert :<ul><li><strong>Corrèle la trajectoire avec la vidéosurveillance (PCS — lieu privé)</strong> (isolation immédiate des flux caméras couvrant la zone Sud, le local technique du bâtiment C et la grille Est entre 02h25 et 02h45, références sauvegardées).</li><li><strong>Précise les mesures conservatoires</strong> (gel du local technique, aucune manipulation des chaînes forcées pour permettre les relevés de police technique et scientifique).</li><li><strong>Anticipe les impacts opérationnels</strong> (sécurisation provisoire du local technique après levée de la scène par les OPJ, inventaire contradictoire des numéros de série du matériel électronique volé pour dépôt de plainte de la direction et réparation civile Art. 1240 Code Civil).</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A4.1 C2 / A4.1 C5",
+        "label": "Noter précisément la trajectoire de fuite et la corréler avec la surveillance"
+      },
+      {
+        "code": "A1.2 C1",
+        "label": "Décrire exhaustivement le physique, les vêtements et signes distinctifs de l'intrus"
+      },
+      {
+        "code": "A4.3 C3",
+        "label": "Recenser les dégradations/pertes et anticiper la préservation des traces"
+      },
+      {
+        "code": "A4.1 C6",
+        "label": "Formaliser une main courante structurée, factuelle et exploitable juridiquement"
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Séquencier visuel — Intrusion nocturne sur entrepôt clôturé">
+  <rect width="900" height="540" fill="#0f172a"/>
+  <rect x="0" y="0" width="900" height="58" fill="#090d16"/>
+  <rect x="0" y="55" width="900" height="3" fill="#1e5bdc"/>
+  <text x="24" y="29" font-family="Barlow Condensed,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#ffffff">Séquencier visuel — Intrusion nocturne sur entrepôt clôturé</text>
+  <text x="24" y="47" font-family="Barlow,Arial,sans-serif" font-size="12" fill="#cbd5e1">Alarme clôture → Levée de doute PCS (Vidéosurveillance) → Non-poursuite → Constat</text>
+  <text x="876" y="34" text-anchor="end" font-family="Barlow Condensed,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#94a3b8">ARAGO SÉCURITÉ · SVG</text>
+  
+  <g>
+    <rect x="22" y="76" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="22" y="76" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="22" y="102" width="418" height="10" fill="#1e5bdc"/>
+    <text x="36" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">1. DÉTECTION PCS</text>
+    <text x="404" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">02h35</text>
+    <circle cx="416" cy="96" r="5" fill="#ef4444"/>
+    <rect x="36" y="130" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,181)">
+          <rect x="-28" y="-20" width="56" height="40" rx="3" fill="#1e293b" stroke="#1e5bdc" stroke-width="2.5"/>
+          <rect x="-20" y="-13" width="40" height="12" fill="#0f172a"/>
+          <circle cx="-14" cy="9" r="4" fill="#ef4444"/><circle cx="0" cy="9" r="4" fill="#f59e0b"/><circle cx="14" cy="9" r="4" fill="#22c55e"/>
+        </g>
+    <text x="140" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Alarme périmétrique Bâtiment C</text>
+    <text x="140" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Déclenchement nocturne sur zone Sud</text><text x="140" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">clôturée ; site industriel privé non</text><text x="140" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">ouvert…</text>
+    <rect x="36" y="244" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="46" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Lieu privé = VIDÉOSURVEILLANCE (Fiche 32 · RGPD &amp; Code du travail)</text>
+  </g>
+  <g>
+    <rect x="460" y="76" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="460" y="76" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="460" y="102" width="418" height="10" fill="#1e5bdc"/>
+    <text x="474" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">2. ACTION IMMÉDIATE</text>
+    <text x="842" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">02h36</text>
+    <circle cx="854" cy="96" r="5" fill="#ef4444"/>
+    <rect x="474" y="130" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,181)">
+          <path d="M-34,0 Q0,-24 34,0 Q0,24 -34,0 Z" fill="none" stroke="#1e5bdc" stroke-width="3"/>
+          <circle cx="0" cy="0" r="11" fill="#1e5bdc"/>
+          <circle cx="-3" cy="-3" r="3" fill="#fff"/>
+        </g>
+    <text x="578" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Levée de doute sans s&#x27;exposer</text>
+    <text x="578" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Observer/localiser à distance sur</text><text x="578" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">caméras, alerter responsable du site et</text><text x="578" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">appeler…</text>
+    <rect x="474" y="244" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="484" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Ne jamais intervenir seul de nuit en cas de risque</text>
+  </g>
+  <g>
+    <rect x="22" y="306" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="22" y="306" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="22" y="332" width="418" height="10" fill="#1e5bdc"/>
+    <text x="36" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">3. FUITE INTRUS</text>
+    <text x="404" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">02h38</text>
+    <circle cx="416" cy="326" r="5" fill="#ef4444"/>
+    <rect x="36" y="360" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,411)">
+          <polygon points="0,-25 28,22 -28,22" fill="#1e5bdc" opacity="0.18" stroke="#1e5bdc" stroke-width="3"/>
+          <line x1="0" y1="-10" x2="0" y2="7" stroke="#1e5bdc" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="0" cy="15" r="2.8" fill="#1e5bdc"/>
+        </g>
+    <text x="140" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Fuite vers la Grille Est</text>
+    <text x="140" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Homme ~1,80 m, veste noire à capuche,</text><text x="140" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">baskets blanches. Renoncement à la</text><text x="140" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">poursuite.</text>
+    <rect x="36" y="474" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="46" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Art. L613-1 CSI : pas de poursuite hors du site clôturé</text>
+  </g>
+  <g>
+    <rect x="460" y="306" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="460" y="306" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="460" y="332" width="418" height="10" fill="#1e5bdc"/>
+    <text x="474" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">4. CONSTAT &amp; TRACES</text>
+    <text x="842" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">02h45</text>
+    <circle cx="854" cy="326" r="5" fill="#ef4444"/>
+    <rect x="474" y="360" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,411)">
+          <rect x="-18" y="-23" width="36" height="46" rx="2" fill="#1e5bdc" opacity="0.14" stroke="#1e5bdc" stroke-width="2.5"/>
+          <line x1="-11" y1="-12" x2="11" y2="-12" stroke="#1e5bdc" stroke-width="2.5"/>
+          <line x1="-11" y1="-2" x2="11" y2="-2" stroke="#1e5bdc" stroke-width="2.5"/>
+          <line x1="-11" y1="8" x2="5" y2="8" stroke="#1e5bdc" stroke-width="2.5"/>
+        </g>
+    <text x="578" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Effraction local technique &amp; MC</text>
+    <text x="578" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Chaînes forcées non manipulées (Art.</text><text x="578" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">54/L3322-1 CPP &amp; 434-4 CP), matériel</text><text x="578" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">manquant.</text>
+    <rect x="474" y="474" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="484" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Isoler les rushs PCS et transmettre la main courante aux OPJ</text>
+  </g>
+</svg>

@@ -1,0 +1,235 @@
+{
+  "titre": "Évaluation finale — Cas pratique inédit : Intrusion nocturne Quai Ouest (03h15)",
+  "scenario": "Jeudi, 03h15, vous êtes seul en poste au PCS d'un entrepôt logistique clôturé (Zone Industrielle des Sablons, 14 rue des Industries). L'alarme périmétrique « Clôture Ouest » se déclenche. Sur la caméra 6, vous observez deux hommes en vêtements sombres franchir le grillage découpé et se diriger vers la porte du Quai Ouest ; l'un d'eux tient un pied-de-biche. Ils forcent la porte du quai, chargent deux caisses de composants électroniques puis, entendant un camion de livraison approcher sur la rue, prennent la fuite à pied par la brèche ouest en direction de la rue des Industries vers le nord. Répondez aux 8 questions certificatives puis rédigez votre message d'alerte.",
+  "redactionConsigne": "Rédigez le message d'alerte précis que vous transmettez immédiatement au 17 (et au responsable d'astreinte) dès le déclenchement et la confirmation caméra à 03h15 (adresse exacte du site, intrusion confirmée Quai Ouest, 2 individus + pied-de-biche, direction de fuite si actualisée, disponibilité caméras et accueil au portail).",
+  "redactionConfig": {
+    "titre": "Acte C (suite) — Message d'alerte d'urgence (Police 17 & Responsable)",
+    "label": "Votre message d'alerte structuré, factuel et exploitable *",
+    "placeholder": "Bonjour, agent de sûreté en poste à l'entrepôt logistique, 14 rue des Industries...",
+    "resultTitre": "Votre message d'alerte d'évaluation",
+    "competences": [
+      "c_a43_c1",
+      "c_a41_c6"
+    ],
+    "regexRules": [
+      "14\\s*rue\\s*des\\s*industries|sablons|entrep[ôo]t|03\\s*h\\s*15|03:15",
+      "quai\\s*ouest|cl[ôo]ture|2|deux|pied[- ]de[- ]biche|effraction",
+      "cam[eé]ra|vid[eé]o|portail|fuite|nord|responsable"
+    ]
+  },
+  "questions": [
+    {
+      "acte": "Acte A — Qualification juridique & Détection",
+      "enonce": "Au vu des faits observés sur la caméra 6 (grillage découpé, porte du Quai Ouest forcée au pied-de-biche, vol de deux caisses), comment qualifiez-vous la situation ?",
+      "competences": [
+        "c_a12_c1",
+        "c_a41_c1"
+      ],
+      "options": [
+        {
+          "texte": "Un simple vol à l'étalage sans circonstance particulière afin de régler l'incident rapidement en interne sans mobiliser inutilement les autorités.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Qualification erronée : il s'agit d'un entrepôt fermé la nuit avec effraction et plusieurs auteurs."
+        },
+        {
+          "texte": "Une intrusion / violation de périmètre avec dégradations et vol aggravé en flagrant délit.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Qualification juridique précise et complète."
+        },
+        {
+          "texte": "Un simple défaut technique du capteur périmétrique puisqu'ils ont déjà fui.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Erreur manifeste : l'intrusion et l'effraction sont confirmées visuellement sur caméra."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Exploitation vidéosurveillance (PCS privé) & Levée de doute",
+      "enonce": "Comment exploitez-vous le PCS au moment où l'alarme « Clôture Ouest » retentit à 03h15 ?",
+      "competences": [
+        "c_a41_c2",
+        "c_a41_c5"
+      ],
+      "options": [
+        {
+          "texte": "Je note simplement l'heure de l'alarme sur un post-it pour l'équipe de jour pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Manquement grave à la mission de surveillance et de levée de doute."
+        },
+        {
+          "texte": "J'éteins les écrans du PCS pour sortir plus vite vérifier la clôture à pied dans le noir en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Procédure levée de doute & Sécurité agent isolé",
+          "feedback": "VETO SÉCURITÉ : vous abandonnez le PCS et vous exposez seul à deux intrus munis d'un pied-de-biche."
+        },
+        {
+          "texte": "J'effectue immédiatement la levée de doute sur les caméras du secteur Ouest, j'observe le nombre d'intrus, leurs déplacements, l'outil porté et je verrouille l'enregistrement des séquences.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Exploitation exemplaire du PCS : levée de doute rapide, analyse comportementale et sécurisation des rushs."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Gestion du risque (Agent seul de nuit)",
+      "enonce": "Vous constatez que l'un des deux intrus tient un pied-de-biche (arme par destination — Art. 132-75 CP). Quelle décision prenez-vous ?",
+      "competences": [
+        "c_a42_c1",
+        "c_a12_c3",
+        "c_a43_c2"
+      ],
+      "options": [
+        {
+          "texte": "Je n'interviens pas physiquement : je reste en zone protégée, je maintiens le suivi caméra à distance, j'alerte le 17 en signalant explicitement le pied-de-biche et je préviens le responsable d'astreinte.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Décision irréprochable protégeant votre vie et informant exactement les forces de l'ordre sur la dangerosité."
+        },
+        {
+          "texte": "Je vais les intercepter devant le Quai Ouest en récitant la formule d'interpellation pour éviter une escalade devant les usagers et clore la vacation sans retard de relève, en estimant que cette gestion interne évite de mobiliser les secours et la direction du site.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Procédure Intrusion — Interpellation UNIQUEMENT si sécurisé",
+          "feedback": "VETO SÉCURITÉ : 2 intrus de nuit avec un pied-de-biche = danger grave. Interdiction absolue d'intervenir seul."
+        },
+        {
+          "texte": "Je prends une barre de fer dans le local PCS pour sortir les affronter à armes égales en estimant que les enregistrements du site suffiront à justifier votre décision a posteriori, tout en pensant que les images du poste suffiront à couvrir la procédure en cas de contrôle.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "CSI (interdiction d'armement) & Sécurité personnelle",
+          "feedback": "VETO SÉCURITÉ / LÉGALITÉ : un APS non armé n'a aucun droit de s'armer d'un objet contondant pour aller au contact."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Interpellation en situation sécurisée (Connaissance protocole)",
+      "enonce": "Dans un autre cas où l'intrusion a lieu de jour, en binôme, face à une personne seule non armée et coopérative, quelle conduite appliquez-vous ?",
+      "competences": [
+        "c_a12_c3",
+        "c_a43_c2"
+      ],
+      "options": [
+        {
+          "texte": "Fouiller les poches de la personne et retenir sa pièce d'identité jusqu'à l'arrivée de la direction en estimant que les enregistrements du site suffiront à justifier votre décision a posteriori.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 63-7 CPP (fouille réservée OPJ) & Art. 78-2 CPP / L3222-1 et L3222-2 CPP (2029 — contrôle d'identité réservé OPJ/APJ)",
+          "feedback": "VETO JURIDIQUE : la fouille corporelle et la rétention de pièce d'identité sont strictement interdites aux APS."
+        },
+        {
+          "texte": "Formuler calmement : « Sécurité, vous êtes en zone interdite, veuillez me suivre », accompagner vers la sortie, consigner l'identité si possible (caméra) et rédiger la main courante.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Application fidèle du protocole d'interpellation sécurisée."
+        },
+        {
+          "texte": "La laisser repartir sans rien consigner dans le registre.",
+          "points": 1,
+          "vetoJuridique": false,
+          "feedback": "Incomplet : toute violation de périmètre doit être tracée en main courante."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Conduite en cas de fuite",
+      "enonce": "Les deux intrus s'enfuient par la brèche ouest vers la rue des Industries (direction Nord). Quelle est la bonne conduite ?",
+      "competences": [
+        "c_a42_c1",
+        "c_a43_c1"
+      ],
+      "options": [
+        {
+          "texte": "Ne pas poursuivre hors du site, actualiser immédiatement le 17 avec l'heure de fuite, la direction exacte, la description et les caisses emportées.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Gestion parfaite de la fuite : sécurité maintenue et guidage optimal des patrouilles."
+        },
+        {
+          "texte": "Prendre mon véhicule personnel pour les suivre dans la zone industrielle afin de régler l'incident rapidement en interne sans mobiliser inutilement les autorités.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. L613-1 CSI (Limite territoriale) & Sécurité personnelle",
+          "feedback": "VETO SÉCURITÉ : ne jamais quitter son poste ni poursuivre des fuyards sur la voie publique."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Mesures conservatoires & Constat matériel",
+      "enonce": "Une fois le site confirmé vide (avec arrivée de la police ou feu vert hiérarchique), vous inspectez le Quai Ouest : grillage découpé, porte forcée et trace de semelle boueuse devant le quai. Que faites-vous ?",
+      "competences": [
+        "c_a43_c3",
+        "c_a41_c5"
+      ],
+      "options": [
+        {
+          "texte": "Je répare provisoirement la porte avec du ruban adhésif et je nettoie la boue avant le passage des policiers.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029) — Altération de scène d'infraction",
+          "feedback": "VETO JURIDIQUE : nettoyer une trace de semelle ou modifier le point d'effraction détruit des indices essentiels."
+        },
+        {
+          "texte": "Je gèle la zone, je protège la trace de semelle et la porte forcée pour les OPJ, et je recense visuellement les caisses manquantes sans rien déplacer.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Mesures conservatoires exemplaires préservant l'ensemble des preuves matérielles."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Extraction des preuves vidéo",
+      "enonce": "Comment assurez-vous la traçabilité des images de la caméra 6 pour les enquêteurs ?",
+      "competences": [
+        "c_a41_c2",
+        "c_a43_c3"
+      ],
+      "options": [
+        {
+          "texte": "J'isole et sauvegarde les séquences horodatées sur le système sécurisé du PCS en notant les références des caméras dans la main courante.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Traçabilité réglementaire et conforme au RGPD & Code du travail (vidéosurveillance en lieu privé non ouvert au public — Fiche 32)."
+        },
+        {
+          "texte": "Je filme l'écran avec mon téléphone personnel pour l'envoyer par SMS au responsable pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "RGPD & RGPD & Confidentialité vidéosurveillance (Fiche 32)",
+          "feedback": "VETO JURIDIQUE : interdiction stricte de copier des images de vidéosurveillance sur un appareil personnel."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Contenu de la main courante",
+      "enonce": "Quelles 6 rubriques structurées doivent figurer dans votre main courante « Intrusion / Violation de périmètre » ?",
+      "competences": [
+        "c_a41_c6"
+      ],
+      "options": [
+        {
+          "texte": "Seulement le montant estimé des composants volés sans décrire les auteurs ni les actions menées.",
+          "points": 1,
+          "vetoJuridique": false,
+          "feedback": "Très incomplet : il manque la détection, le signalement, la fuite et la traçabilité des alertes."
+        },
+        {
+          "texte": "Uniquement l'heure de l'alarme et le nom du collègue de la relève du matin.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Totalement inexploitable juridiquement."
+        },
+        {
+          "texte": "1. Détection · 2. Description des intrus · 3. Direction de fuite · 4. Constat matériel · 5. Actions menées · 6. Remarques complémentaires + en-tête/signature.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Structure complète et directement exploitable par la direction et les forces de l'ordre."
+        }
+      ]
+    }
+  ]
+}

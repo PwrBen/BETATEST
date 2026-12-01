@@ -1,0 +1,291 @@
+{
+  "briefing": {
+    "contexte": "Un magasin d'habillement généraliste accueille chaque jour un flux constant de clients. Vous êtes agent de sécurité nouvellement diplômé, affecté à la surveillance du point de vente. Votre mission : appliquer en autonomie le protocole de gestion des vols à l'étalage dans le strict respect du cadre légal et de la dignité des personnes.",
+    "problematique": "Comment détecter, interpeller et documenter efficacement un vol à l'étalage tout en respectant le cadre légal, les procédures de l'établissement et la dignité de la personne ?",
+    "defis": [
+      {
+        "titre": "Défi technique",
+        "texte": "Repérer des indicateurs comportementaux objectifs et convergents sans aucun profilage discriminatoire."
+      },
+      {
+        "titre": "Défi juridique",
+        "texte": "Intervenir uniquement après franchissement de la ligne de caisse et respecter les limites strictes de vos prérogatives."
+      },
+      {
+        "titre": "Défi éthique",
+        "texte": "Préserver la dignité, la confidentialité et la présomption d'innocence tout au long de l'intervention."
+      }
+    ],
+    "protocole": [
+      {
+        "titre": "Phase 1 · Détection",
+        "points": [
+          "Observer discrètement le comportement suspect via vidéoprotection ou en rayon.",
+          "Relever en temps réel l'heure, la description physique, la tenue et les gestes (méthode DESAC).",
+          "Ne JAMAIS intervenir avant le franchissement effectif de la ligne de caisse."
+        ]
+      },
+      {
+        "titre": "Phase 2 · Action",
+        "points": [
+          "Attendre le franchissement de la ligne de caisse sans paiement.",
+          "Interpeller poliment à distance de sécurité : « Bonjour, service sécurité, puis-je vous parler un instant ? »",
+          "Présenter sa fonction / carte pro et demander une vérification volontaire du sac ou des poches.",
+          "Proposer un local discret avec présence d'un témoin en cas d'acceptation."
+        ]
+      },
+      {
+        "titre": "Phase 3 · Cadre légal & Protocole interne",
+        "points": [
+          "Interdiction absolue de fouille corporelle (réservée OPJ — art. 63-7 CPP).",
+          "Cadre légal vs consigne interne : bien que l'Art. 73 CPP / L1511-1 CPP (2029) autorise l'appréhension d'un auteur supposé en flagrant délit puni d'emprisonnement (contrainte nécessaire et proportionnée), la consigne interne de ce magasin impose la non-rétention physique en cas de refus (risque de séquestration Art. 224-1 CP en cas d'erreur).",
+          "Aucune poursuite sur la voie publique hors de l'établissement (Art. L613-1 CSI : exercice limité aux lieux dont l'agent a la garde).",
+          "Appel immédiat au 17 en cas de refus de coopération ou si préjudice > seuil interne."
+        ]
+      },
+      {
+        "titre": "Phase 4 · Traçabilité",
+        "points": [
+          "Rédiger une main courante factuelle (méthode QQOQCP), chronologique, signée et sans jugement dès la fin d'intervention.",
+          "Isoler et sauvegarder immédiatement les séquences de vidéoprotection.",
+          "Informer la direction et transmettre le dossier complet aux forces de l'ordre."
+        ]
+      }
+    ],
+    "quizFlash": [
+      {
+        "question": "À quel moment précis l'agent de sécurité est-il autorisé à interpeller une personne ayant dissimulé un article ?",
+        "options": [
+          "Dès qu'elle glisse l'article sous sa veste dans le rayon afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "Uniquement après le franchissement effectif de la ligne de caisse sans paiement.",
+          "Dès qu'elle manifeste de la nervosité près des cabines d'essayage."
+        ],
+        "bonneReponse": 1,
+        "explication": "Tant que la ligne de caisse n'est pas franchie, le client peut encore renoncer ou payer. L'infraction de vol (art. 311-1 CP) est caractérisée au franchissement sans règlement."
+      },
+      {
+        "question": "Un client refuse d'ouvrir son sac et souhaite quitter le magasin. Quelle est la règle du protocole ?",
+        "options": [
+          "Le retenir par le bras en attendant l'arrivée de la police.",
+          "Le fouiller soi-même pour vérifier s'il détient l'article.",
+          "Le laisser partir sans contrainte, noter sa direction/signalement, sécuriser la vidéo et appeler le 17."
+        ],
+        "bonneReponse": 2,
+        "explication": "La fouille corporelle est strictement réservée aux OPJ (art. 63-7 CPP) et le protocole interne interdit toute rétention physique (risque pénal de séquestration, art. 224-1 CP)."
+      },
+      {
+        "question": "Lors d'une vérification acceptée par la personne, quelle précaution protège à la fois l'agent et le client ?",
+        "options": [
+          "Inviter la personne dans un local discret en présence d'un témoin et lui demander de vider elle-même son sac.",
+          "Effectuer la vérification au milieu de l'allée principale devant les clients pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site.",
+          "Rester seul avec la personne dans la réserve porte fermée à clé en considérant que la situation sur place autorise exceptionnellement cette dérogation interne."
+        ],
+        "bonneReponse": 0,
+        "explication": "Un espace discret préserve la dignité, le témoin protège contre toute contestation, et faire vider par la personne elle-même évite toute accusation de fouille."
+      },
+      {
+        "question": "Quelle est la maxime professionnelle qui résume la traçabilité d'une intervention ?",
+        "options": [
+          "« Mieux vaut attendre le lendemain pour rédiger à tête reposée. »",
+          "« Ce qui n'est pas écrit n'existe pas juridiquement. »",
+          "« Les impressions personnelles suffisent si la caméra tourne. »"
+        ],
+        "bonneReponse": 1,
+        "explication": "La main courante doit être rédigée immédiatement, de manière factuelle et précise, pour être exploitable par la direction et les forces de l'ordre."
+      }
+    ],
+    "storyboard": {
+      "titre": "Séquencier visuel — Protocole Vol à l'étalage (Magasin d'habillement)",
+      "description": "Consultez la planche complète SVG ou lancez la lecture pas-à-pas des 4 phases clés.",
+      "svg": "media/briefing-storyboard.svg",
+      "frames": [
+        {
+          "tag": "PHASE 1 · DÉTECTION",
+          "time": "15h55–15h59",
+          "titre": "Observation DESAC sans profilage",
+          "detail": "Allers-retours sans panier, balayage visuel, dissimulation de vêtements sous la veste.",
+          "regle": "Ne jamais intervenir avant la ligne de caisse (Art. 311-1 CP)"
+        },
+        {
+          "tag": "PHASE 2 · INTERPELLATION",
+          "time": "16h00",
+          "titre": "Contact courtois après caisse",
+          "detail": "Franchissement sans règlement : approche à 1,5 m, carte pro CNAPS, demande volontaire.",
+          "regle": "Vérification volontaire avec témoin en local discret (Art. L613-2 CSI)"
+        },
+        {
+          "tag": "PHASE 3 · REFUS",
+          "time": "16h02",
+          "titre": "Gestion du refus sans contrainte",
+          "detail": "Aucune fouille corporelle (OPJ) ni rétention contraire à la consigne interne du site.",
+          "regle": "Noter direction de fuite, alerter le 17 et isoler les vidéos (Art. L613-1 CSI)"
+        },
+        {
+          "tag": "PHASE 4 · TRAÇABILITÉ",
+          "time": "16h15",
+          "titre": "Main courante QQOQCP & Preuves",
+          "detail": "Rédaction factuelle immédiate, sauvegarde vidéoprotection (L251-2 CSI), remise OPJ.",
+          "regle": "Ce qui n'est pas écrit n'existe pas juridiquement"
+        }
+      ]
+    }
+  },
+  "observation": {
+    "titre": "Étape 1 — Observer, décrire (DESAC) et qualifier un comportement suspect",
+    "consigne": "Inspectez le séquencier multi-caméras PCS ci-dessous. Relevez les éléments factuels selon la méthode DESAC puis justifiez en quoi le faisceau d'indices caractérise une suspicion légitime.",
+    "champsDesac": [
+      {
+        "id": "heure",
+        "label": "Horodatage constaté",
+        "type": "text",
+        "placeholder": "Ex : 15h59"
+      },
+      {
+        "id": "description",
+        "label": "D — Description physique (sexe, âge estimé, taille, corpulence)",
+        "type": "text",
+        "placeholder": "Homme, 45-50 ans environ, 1m75, corpulence moyenne"
+      },
+      {
+        "id": "etat",
+        "label": "E — État & tenue vestimentaire complète",
+        "type": "text",
+        "placeholder": "Chemise blanche manches longues, pantalon habillé noir, veste sur l'épaule gauche..."
+      },
+      {
+        "id": "signes",
+        "label": "S — Signes comportementaux et physiologiques",
+        "type": "textarea",
+        "placeholder": "Regard fuyant, balayage visuel vers le personnel, gestes saccadés..."
+      },
+      {
+        "id": "actions",
+        "label": "A — Actions observées (chronologie précise)",
+        "type": "textarea",
+        "placeholder": "Allers-retours sans panier, prise d'articles sur portant, enroulement et dissimulation sous la veste..."
+      },
+      {
+        "id": "contexte",
+        "label": "C — Contexte & justification du faisceau d'indices",
+        "type": "textarea",
+        "placeholder": "Expliquez de manière factuelle pourquoi ces indices convergent vers une suspicion de vol..."
+      }
+    ],
+    "triFaits": [
+      {
+        "enonce": "À 15h59, l'individu saisit trois vêtements sur le portant, les enroule et les glisse sous la veste portée sur son épaule gauche.",
+        "categorie": "fait",
+        "explication": "C'est un acte observable, horodaté et vérifiable sur les images vidéo."
+      },
+      {
+        "enonce": "C'est clairement un habitué du vol qui avait prémédité son coup depuis le début.",
+        "categorie": "interpretation",
+        "explication": "Jugement de valeur et supposition d'intention : totalement interdit dans un relevé professionnel."
+      },
+      {
+        "enonce": "La personne effectue quatre allers-retours dans le rayon sans panier et tourne la tête vers les caisses à trois reprises.",
+        "categorie": "fait",
+        "explication": "Comportement descriptible et mesurable sans prêter d'intention."
+      },
+      {
+        "enonce": "Il a l'air louche avec sa veste sur l'épaule.",
+        "categorie": "interpretation",
+        "explication": "Formulation subjective (« louche ») inexploitable juridiquement."
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><br><strong>Heure :</strong> 15h59.<br><strong>Description (DESAC) :</strong> Homme, environ 45–50 ans, taille moyenne (~1m75), corpulence normale. Tenue : chemise blanche à manches longues, pantalon habillé noir, chaussures de ville noires, veste large posée sur l'épaule gauche.<br><strong>Comportement observé :</strong> Allers-retours répétés dans le même rayon, manipulation d'articles sans panier ni caddie, surveillance fréquente du personnel et des caméras. À 15h59, prise de plusieurs vêtements, dissimulation rapide sous la veste puis déplacement vers la sortie.<br><strong>Justification :</strong> Faisceau d'indices convergents (absence de logique d'achat, surveillance excessive de l'environnement, gestes de dissimulation, signes de stress, orientation vers la sortie sans passer en caisse).",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br><br><strong>D — Description :</strong> Masculin, 45–50 ans estimés, ~1m75, corpulence moyenne, aucun signe distinctif apparent.<br><strong>E — État/Tenue :</strong> Chemise blanche manches longues, pantalon habillé noir, chaussures de ville noires, veste ample sur l'épaule gauche utilisée comme écran visuel.<br><strong>S — Signes :</strong> Balayage visuel répété vers le personnel/caméras, gestes saccadés, positionnement du buste pour masquer les mains.<br><strong>A — Actions (chronologie) :</strong> 15h55 entrée rayon et allers-retours → 15h56–15h58 manipulations sans panier → 15h59 enroulement et dissimulation sous la veste → 16h00 direction sortie en contournant la ligne de caisse.<br><strong>Qualification juridique :</strong> Vol simple (art. 311-1 CP) en flagrant délit (Art. 53 CPP / L3312-1 CPP (2029) / L3312-1 CPP (2029)), caractérisé uniquement au franchissement effectif de la ligne de caisse sans paiement.",
+      "synthese": "<strong>Phrase clé :</strong> <em>« J'observe des FAITS objectifs et traçables, pas des impressions subjectives. J'interviens sur des ACTES constitutifs d'infraction, pas sur des apparences. »</em><br><br><strong>Pièges à éviter :</strong><ul><li>Profilage discriminatoire basé sur la tenue ou l'apparence.</li><li>Intervention prématurée avant la ligne de caisse.</li><li>Vocabulaire subjectif (« il a l'air suspect/louche »).</li><li>Oubli de l'horodatage précis et de la traçabilité vidéo.</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A1.2 C1",
+        "label": "Observer, qualifier le comportement suspect et distinguer fait vs interprétation"
+      },
+      {
+        "code": "A4.1 C2",
+        "label": "Exploiter les images de vidéoprotection avec rigueur et déontologie (méthode DESAC)"
+      }
+    ],
+    "storyboard": {
+      "titre": "Moniteur PCS Vidéoprotection — Séquences CAM-01 / CAM-03 / CAM-05",
+      "svg": "media/cam-vol-etalage.svg",
+      "frames": [
+        {
+          "tag": "CAM-03 · RAYON HOMME",
+          "time": "15:55:12",
+          "titre": "Homme 45–50 ans · ~1m75 · Sans panier",
+          "detail": "Chemise blanche manches longues, pantalon habillé noir, chaussures ville noires, veste large pliée sur l'épaule gauche. Effectue des allers-retours répétés sans panier ni caddie.",
+          "regle": "Absence de logique d'achat normale"
+        },
+        {
+          "tag": "CAM-03 · PORTANT",
+          "time": "15:57:40",
+          "titre": "Surveillance environnement & stress visible",
+          "detail": "Regard fuyant vers les caméras et le personnel, gestes saccadés, transpiration au front, positionnement du buste pour masquer ses mains lors des manipulations.",
+          "regle": "Signes comportementaux et physiologiques convergents"
+        },
+        {
+          "tag": "CAM-05 · DISSIMULATION",
+          "time": "15:59:08",
+          "titre": "Dissimulation de 3 vêtements sous la veste",
+          "detail": "Saisit 3 vêtements (2 chemises, 1 pantalon) sur le portant, les enroule rapidement et les glisse sous la veste portée sur son épaule gauche.",
+          "regle": "Attendre le franchissement de la ligne de caisse avant d'intervenir"
+        },
+        {
+          "tag": "CAM-01 · LIGNE DE CAISSE",
+          "time": "16:00:04",
+          "titre": "Franchissement des caisses sans paiement",
+          "detail": "Contourne les caisses et franchit la ligne vers la sortie principale sans régler les 3 articles dissimulés.",
+          "regle": "Infraction caractérisée (Art. 311-1 CP & Art. 53 / L3312-1 CPP 2029)"
+        }
+      ]
+    }
+  },
+  "simulation": {
+    "titre": "Étape 2 — Conduire l'interpellation et gérer un refus de coopération",
+    "consigne": "Prenez connaissance du témoignage de l'Agent K, puis réalisez la simulation d'intervention sans commettre de faute juridique (veto).",
+    "temoinNom": "Agent K — 5 ans d'expérience",
+    "temoignageHtml": "<p>« Ce matin, vers 10h30, alors que je surveillais discrètement les rayons, j'ai repéré une personne qui semblait nerveuse et observait les alentours à plusieurs reprises. J'ai noté sa description et son attitude suspecte, puis je l'ai suivie discrètement via les caméras.</p><p style='margin-top:8px;'>Arrivée à la caisse, la personne n'a pas réglé un article dissimulé et a franchi la ligne de caisse sans payer. Je me suis approché avec une posture calme et polie : <em>« Bonjour, je fais partie du service sécurité du magasin, puis-je vous parler un instant ? »</em> Je me suis présenté puis j'ai demandé : <em>« Seriez-vous d'accord pour me montrer le contenu de votre sac et de vos poches, s'il vous plaît ? »</em></p><p style='margin-top:8px;'>La personne a accepté. Avec son accord, nous nous sommes rendus dans un local discret à l'arrière du magasin en présence d'un témoin. J'ai pu effectuer une vérification complète de la concordance du ticket de caisse et des articles, informé la direction, sauvegardé les preuves vidéo et rédigé le rapport d'incident dans le respect constant de la dignité de la personne. »</p>",
+    "syntheseHtml": "<p><strong>Phrase clé :</strong> <em>« Je propose, je n'impose pas. Face au refus, je documente et je transmets aux autorités compétentes. Ma mission s'arrête où commence la contrainte. »</em></p><ul style='margin-top:8px;padding-left:18px;'><li><strong>Approche :</strong> distance respectueuse (1,5 m), posture ouverte, vouvoiement, présentation de la carte pro.</li><li><strong>Vérification volontaire :</strong> demander à la personne de vider elle-même son sac en présence d'un témoin dans un local discret.</li><li><strong>Refus de coopération :</strong> laisser partir sans obstacle physique, relever direction / véhicule, isoler la vidéo, appeler le 17, informer la direction et rédiger la main courante.</li></ul>",
+    "criteresAutoEval": [
+      {
+        "code": "A1.2 C3",
+        "label": "Appliquer les étapes exactes du protocole d'interpellation"
+      },
+      {
+        "code": "A1.2 C4",
+        "label": "Adopter une posture professionnelle, une distance de sécurité et un ton courtois"
+      },
+      {
+        "code": "A1.2 C2 / A4.2 C2",
+        "label": "Connaître le rôle des acteurs et garder sa maîtrise face au refus ou à la tension"
+      }
+    ]
+  },
+  "ecritPro": {
+    "titre": "Étape 3 — Documenter et tracer : rédiger la main courante d'incident",
+    "consigne": "En reprenant les observations de l'étape 1 (vidéo de 15h59) et en considérant que la personne a coopéré lors de votre interpellation, rédigez une main courante complète, chronologique et juridiquement exploitable.",
+    "cochesLegales": [
+      "Flagrant délit constaté après franchissement de la ligne de caisse (Art. 53 CPP / L3312-1 CPP (2029) / L3312-1 CPP (2029))",
+      "Respect de la liberté d'aller et venir à tout moment (aucune contrainte)",
+      "Aucune fouille corporelle effectuée (art. 63-7 CPP)",
+      "Vérification volontaire consentie par la personne (Art. L613-2 CSI — méthode DESC en cas de tension)",
+      "Intervention discrète, courtoise et respectueuse de la dignité",
+      "Présence d'un témoin de l'établissement lors de la vérification",
+      "Enregistrements de vidéoprotection isolés et sauvegardés"
+    ],
+    "modeleHtml": "<strong>Modèle de référence — Main courante (niveau Maîtrise/Expert) :</strong><br><br><strong>1. Faits observés :</strong> À 15h55, lors de la surveillance par vidéoprotection, observation d'un client effectuant des allers-retours sans panier dans le rayon habillement et vérifiant fréquemment l'environnement. À 15h59, dissimulation de trois vêtements (2 chemises, 1 pantalon — préjudice 89,97 €) sous la veste portée sur l'épaule gauche. À 16h00, franchissement effectif de la ligne de caisse sans paiement.<br><strong>2. Description DESAC :</strong> Homme, 45–50 ans estimés, ~1m75, corpulence moyenne, chemise blanche manches longues, pantalon noir, chaussures de ville noires, veste sombre sur l'épaule gauche.<br><strong>3. Actions entreprises :</strong> Interpellation courtoise à 16h00 après la ligne de caisse, présentation de ma carte pro CNAPS, demande de vérification volontaire acceptée. Accompagnement en local discret en présence d'un témoin (Mme Laurent, responsable de caisse). Alerte du chef d'équipe à 16h02, appel au 17 à 16h05, isolation des séquences CAM-01/03/05 (15h55–16h00).<br><strong>4. Suites données :</strong> Arrivée de l'équipage de Police Nationale à 16h20, prise en charge de l'auteur dans le cadre d'une procédure pénale (PV n° 2025-1107-2847), remise des séquences vidéo sur support sécurisé et dépôt de plainte de la direction (réparation du préjudice : Art. 1240 Code Civil ; GAV éventuelle décidée par OPJ : Art. 62-2 CPP / L3523-1 CPP 2029).",
+    "criteresAutoEval": [
+      {
+        "code": "A4.1 C6",
+        "label": "Rédiger un compte rendu factuel, chronologique et en vocabulaire professionnel"
+      },
+      {
+        "code": "A4.3 C3",
+        "label": "Mentionner explicitement la préservation des preuves (vidéo, témoins) et le cadre légal"
+      }
+    ]
+  }
+}

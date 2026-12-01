@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Séquencier visuel — Rixe en centre commercial (Niveau 2 Restauration)">
+  <rect width="900" height="540" fill="#0f172a"/>
+  <rect x="0" y="0" width="900" height="58" fill="#090d16"/>
+  <rect x="0" y="55" width="900" height="3" fill="#8a3020"/>
+  <text x="24" y="29" font-family="Barlow Condensed,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#ffffff">Séquencier visuel — Rixe en centre commercial (Niveau 2 Restauration)</text>
+  <text x="24" y="47" font-family="Barlow,Arial,sans-serif" font-size="12" fill="#cbd5e1">Approche groupe → Escalators Caméra 1 → Galerie Caméra 2 → Gel de scène</text>
+  <text x="876" y="34" text-anchor="end" font-family="Barlow Condensed,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#94a3b8">ARAGO SÉCURITÉ · SVG</text>
+  
+  <g>
+    <rect x="22" y="76" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="22" y="76" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="22" y="102" width="418" height="10" fill="#8a3020"/>
+    <text x="36" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">CAM 01 · APPROCHE</text>
+    <text x="404" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">15h28</text>
+    <circle cx="416" cy="96" r="5" fill="#ef4444"/>
+    <rect x="36" y="130" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,181)">
+          <path d="M-34,0 Q0,-24 34,0 Q0,24 -34,0 Z" fill="none" stroke="#8a3020" stroke-width="3"/>
+          <circle cx="0" cy="0" r="11" fill="#8a3020"/>
+          <circle cx="-3" cy="-3" r="3" fill="#fff"/>
+        </g>
+    <text x="140" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Mouvement rapide vers la restauration</text>
+    <text x="140" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Deux individus tendus convergent près</text><text x="140" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">des escalators au milieu des clients du</text><text x="140" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">samedi.</text>
+    <rect x="36" y="244" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="46" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ Anticiper et informer le PCS par indicatif radio</text>
+  </g>
+  <g>
+    <rect x="460" y="76" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="460" y="76" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="460" y="102" width="418" height="10" fill="#8a3020"/>
+    <text x="474" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">CAM 02 · RIXE ACTIVE</text>
+    <text x="842" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">15h30</text>
+    <circle cx="854" cy="96" r="5" fill="#ef4444"/>
+    <rect x="474" y="130" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,181)">
+          <polygon points="0,-25 28,22 -28,22" fill="#8a3020" opacity="0.18" stroke="#8a3020" stroke-width="3"/>
+          <line x1="0" y1="-10" x2="0" y2="7" stroke="#8a3020" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="0" cy="15" r="2.8" fill="#8a3020"/>
+        </g>
+    <text x="578" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Affrontement violent &amp; 8 curieux</text>
+    <text x="578" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Coups échangés au niveau 2 ; plusieurs</text><text x="578" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">clients filment à moins de 2 mètres.</text>
+    <rect x="474" y="244" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="484" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ Phase 1 : Périmètre 5 m → Renfort radio → Police 17/112</text>
+  </g>
+  <g>
+    <rect x="22" y="306" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="22" y="306" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="22" y="332" width="418" height="10" fill="#8a3020"/>
+    <text x="36" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">PHASE 2 · RISQUE ARME</text>
+    <text x="404" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">15h32</text>
+    <circle cx="416" cy="326" r="5" fill="#ef4444"/>
+    <rect x="36" y="360" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,411)">
+          <path d="M0,-26 L24,-16 L20,8 Q0,26 0,26 Q0,26 -20,8 L-24,-16 Z" fill="#8a3020" opacity="0.16" stroke="#8a3020" stroke-width="3"/>
+          <path d="M-9,0 L-2,8 L11,-8" fill="none" stroke="#8a3020" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+    <text x="140" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Verbal (2–3 m) vs Arme présente</text>
+    <text x="140" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Voix forte sans s&#x27;intercaler ; si</text><text x="140" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">couteau/arme (132-75 CP) : mise à l&#x27;abri</text><text x="140" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">absolue.</text>
+    <rect x="36" y="474" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="46" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ SI ARME PRÉSENTE : NE PAS INTERVENIR physiquement</text>
+  </g>
+  <g>
+    <rect x="460" y="306" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="460" y="306" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="460" y="332" width="418" height="10" fill="#8a3020"/>
+    <text x="474" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">PHASE 3 · APRÈS-INCIDENT</text>
+    <text x="842" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">15h40</text>
+    <circle cx="854" cy="326" r="5" fill="#ef4444"/>
+    <rect x="474" y="360" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,411)">
+          <rect x="-18" y="-23" width="36" height="46" rx="2" fill="#8a3020" opacity="0.14" stroke="#8a3020" stroke-width="2.5"/>
+          <line x1="-11" y1="-12" x2="11" y2="-12" stroke="#8a3020" stroke-width="2.5"/>
+          <line x1="-11" y1="-2" x2="11" y2="-2" stroke="#8a3020" stroke-width="2.5"/>
+          <line x1="-11" y1="8" x2="5" y2="8" stroke="#8a3020" stroke-width="2.5"/>
+        </g>
+    <text x="578" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Gel des lieux, Témoins &amp; Secours</text>
+    <text x="578" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Interdire l&#x27;accès, ne rien toucher</text><text x="578" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">(54/L3322-1 CPP &amp; 434-4 CP), soins SST</text><text x="578" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">(15/18).</text>
+    <rect x="474" y="474" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="484" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ Sécuriser la zone avant les soins et préserver traces/vidéos</text>
+  </g>
+</svg>

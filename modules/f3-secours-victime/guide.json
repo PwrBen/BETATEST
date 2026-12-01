@@ -1,0 +1,433 @@
+{
+  "briefing": {
+    "contexte": "Vous êtes agent de sécurité (certifié PSC / SST — indicatif radio : Echo 2) affecté sur un site recevant du public et des ateliers techniques. En secourisme comme en sûreté, vous êtes le premier maillon de la chaîne des secours : votre mission est d'assurer une protection immédiate, adaptée et permanente de la zone (pour vous-même, la victime et les tiers), de décider et réaliser un dégagement d'urgence lorsque les 4 conditions cumulatives sont réunies, d'examiner et alerter les secours (15 / 18 / 112 / 114), de surveiller la victime jusqu'à la relève et de remettre le matériel en conformité dans le strict respect des règles d'asepsie.",
+    "problematique": "Comment prévenir les sur-accidents en protégeant efficacement une zone à risque, mettre en sécurité une victime par un dégagement d'urgence réglementaire et assurer sa surveillance continue jusqu'à la prise en charge par les secours organisés ?",
+    "defis": [
+      {
+        "titre": "Prévenir & Protéger (Bilan 360°)",
+        "texte": "Appliquer les 3 niveaux dans l'ordre strict : 1) Supprimer le danger sans risque → 2) Isoler/baliser la zone → 3) Soustraire la victime (dégagement d'urgence en dernier recours)."
+      },
+      {
+        "titre": "Dégagement d'urgence réglementaire",
+        "texte": "Vérifier les 4 conditions cumulatives (réel, immédiat/vital, non contrôlable, victime incapable de bouger) et choisir la technique exacte (chevilles vs poignets/aisselles dans l'axe tête-cou-tronc)."
+      },
+      {
+        "titre": "Surveiller, Alerter & Reconditionner",
+        "texte": "Appliquer P-E-A-S (LVA + respiration 10 s), protéger du froid (couverture dorée dehors), détecter toute aggravation (piège des gasps → RCP + rappel 15), guider les secours et assurer hygiène/asepsie + réapprovisionnement (A3.2)."
+      }
+    ],
+    "protocole": [
+      {
+        "titre": "1. Cadre légal & Chaîne des secours (Chap. 01)",
+        "points": [
+          "4 maillons : 1) Témoin/Agent sur place (moi) → 2) Services d'urgence (15/18/112/114) → 3) Équipes secouristes/médicales → 4) Hôpital.",
+          "Obligation pénale : Art. 223-6 al. 2 CP (non-assistance à personne en péril : 5 ans et 75 000 €) — toujours « sans risque pour soi ou pour les tiers » (obligation minimale : alerter).",
+          "Protection du sauveteur : Art. 122-7 CP (état de nécessité : briser une vitre, dégagement d'urgence, côte cassée en RCP) + statut de Collaborateur Occasionnel du Service Public."
+        ]
+      },
+      {
+        "titre": "2. Protection & Dégagement d'urgence (Chap. 03)",
+        "points": [
+          "Protéger dans l'ordre : 1) Moi-même (un sauveteur blessé ne sauve plus personne), 2) La victime, 3) Les tiers/témoins.",
+          "3 niveaux de protection : 1) SUPPRIMER le danger sans risque (disjoncteur, robinet gaz, début de feu) → 2) ISOLER/baliser (rubalise, route : feux détresse, gilet HV avant sortie, passagers derrière glissière, triangle ≥ 150 m) → 3) SOUSTRAIRE la victime.",
+          "Dégagement d'urgence UNIQUEMENT si 4 conditions réunies : danger RÉEL, IMMÉDIAT/VITAL, NON CONTRÔLABLE, victime INCAPABLE de s'y soustraire.",
+          "2 techniques (dans l'axe tête-cou-tronc) : Traction par les CHEVILLES (sol plat/lisse sans débris) OU Traction par les POIGNETS / sous les aisselles (obstacles, gravats, marches)."
+        ]
+      },
+      {
+        "titre": "3. Chronologie P-E-A-S & Alerte (Chap. 04 & 05)",
+        "points": [
+          "Protéger → Examiner (1. Saignement/Étouffement → 2. Conscience → 3. LVA bascule tête + 2–3 doigts pointe osseuse menton + respiration 10 s max) → Alerter → Secourir.",
+          "Numéros : 15 (SAMU médical), 18 (Pompiers secours + dangers), 112 (Européen), 114 (SMS/visio sourds & malentendants) + PC Sécurité par radio.",
+          "Message d'alerte : Qui je suis + n° tél, Où (ville, adresse, bâtiment, étage, code), Quoi, État victime, Ce que je fais. NE JAMAIS RACCROCHER LE PREMIER !",
+          "Envoyer un témoin/collègue à l'entrée pour accueillir et guider les secours."
+        ]
+      },
+      {
+        "titre": "4. Surveillance continue, Hygiène & Matériel (Chap. 05, 10, 12 & 13)",
+        "points": [
+          "Couvrir la victime : couverture de survie face DORÉE vers l'extérieur (argentée contre le corps) pour protéger du froid (99 % des cas) ; argentée dehors pour chaleur/soleil.",
+          "Parler, rassurer (même inconsciente) et surveiller conscience + respiration en continu. En cas d'aggravation (ex. apparition de « gasps » = arrêt cardiaque) → adapter le geste (RCP 30/2 + DAE) et RAPPELER le 15.",
+          "Hygiène & A3.2 : gants à usage unique (retrait sans toucher la face externe, sac fermé/tri déchets), lavage mains/GHA, réapprovisionnement trousse (interdits : médicaments, coton hydrophile, alcool 90°, éosine).",
+          "Compte rendu Secours QQOQCP (Fiche 13) : factuel, horodaté, JAMAIS de diagnostic médical."
+        ]
+      }
+    ],
+    "quizFlash": [
+      {
+        "question": "Quel est l'ordre de priorité exact des 3 actions de protection face à un danger identifié lors du bilan circonstanciel (Chap. 03) ?",
+        "options": [
+          "1) SUPPRIMER le danger → 2) ISOLER / ÉCARTER du danger → 3) SOUSTRAIRE la victime.",
+          "1) Dégager la victime → 2) Appeler le 15 → 3) Couper le danger afin de gagner de précieuses secondes avant l'arrivée des équipes médicales ou pompiers.",
+          "1) Interroger les témoins → 2) Prendre des photos → 3) Mettre un pansement en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site."
+        ],
+        "bonneReponse": 0,
+        "explication": "On supprime d'abord le danger si c'est possible sans risque, sinon on isole/balise la zone ; le dégagement d'urgence reste l'exception ultime."
+      },
+      {
+        "question": "Vous devez réaliser un dégagement d'urgence sur une victime inconsciente allongée dans une zone encombrée de gravats avec deux marches d'escalier. Quelle technique choisissez-vous ?",
+        "options": [
+          "La traction par les chevilles en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site.",
+          "La traction par les poignets (bras passés sous les aisselles, poignets croisés sur la poitrine, tête calée contre soi, dans l'axe tête-cou-tronc).",
+          "La porter sur une seule épaule en courant."
+        ],
+        "bonneReponse": 1,
+        "explication": "La traction par les chevilles est réservée aux sols plats et lisses ; en présence de gravats, d'obstacles ou de marches, on emploie la traction par les poignets / sous les aisselles."
+      },
+      {
+        "question": "Quel article du Code pénal protège juridiquement le sauveteur qui brise une vitre ou tire vivement une victime lors d'un dégagement d'urgence pour sauver sa vie ?",
+        "options": [
+          "Aucun article ne protège le sauveteur en cas de dégradation matérielle.",
+          "L'Article R417-12 du Code de la route.",
+          "L'Article 122-7 du Code pénal (État de nécessité)."
+        ],
+        "bonneReponse": 2,
+        "explication": "L'Article 122-7 CP (État de nécessité) et le statut de collaborateur occasionnel du service public protègent le sauveteur de bonne foi."
+      },
+      {
+        "question": "Pour protéger une victime contre le froid et l'hypothermie pendant la surveillance en attendant les secours (99 % des cas), comment positionne-t-on la couverture de survie ?",
+        "options": [
+          "Face DORÉE vers l'extérieur (face argentée contre le corps pour conserver la chaleur corporelle).",
+          "Face ARGENTÉE vers l'extérieur et face dorée contre le corps en estimant que le premier appel déjà passé rend inutile toute autre démarche immédiate.",
+          "On ne couvre jamais une victime qui attend les secours afin de gagner de précieuses secondes avant l'arrivée des équipes médicales ou pompiers."
+        ],
+        "bonneReponse": 0,
+        "explication": "Fiche 12 : face DORÉE dehors (argentée contre le corps) contre le froid/vent/pluie ; face argentée dehors uniquement contre la chaleur/soleil."
+      }
+    ],
+    "storyboard": {
+      "titre": "Séquencier visuel — Protection, Dégagement d'urgence & Surveillance",
+      "description": "Les 4 temps essentiels de la prise en charge d'une victime en zone à risque.",
+      "svg": "media/briefing-storyboard.svg",
+      "frames": [
+        {
+          "tag": "1. PROTÉGER (360°)",
+          "time": "10h12",
+          "titre": "Supprimer → Isoler → Soustraire",
+          "detail": "Se protéger d'abord (gants EPI, coupure courant, balisage). Art. 223-6 & 122-7 CP.",
+          "regle": "Un sauveteur blessé ne sauve plus personne"
+        },
+        {
+          "tag": "2. DÉGAGEMENT",
+          "time": "10h12",
+          "titre": "4 conditions & Axe tête-cou-tronc",
+          "detail": "Danger réel, immédiat, non contrôlable, victime incapable : Chevilles (plat) / Poignets (marches).",
+          "regle": "Exception ultime : jamais de déplacement sans danger vital"
+        },
+        {
+          "tag": "3. EXAMEN & ALERTE",
+          "time": "10h13",
+          "titre": "LVA (10 s) · Alerte 15/18/112",
+          "detail": "Conscience → LVA (pointe osseuse du menton) → Respiration 10 s → Couverture face dorée dehors.",
+          "regle": "Ne jamais raccrocher le premier · Envoyer un guide à l'entrée"
+        },
+        {
+          "tag": "4. SURVEILLER & A3.2",
+          "time": "10h18",
+          "titre": "Détecter gasps · Relais & Asepsie",
+          "detail": "Surveillance continue (gasps = RCP + rappel 15), bilan sans diagnostic, tri déchets & trousse.",
+          "regle": "Trousse : 0 médicament, 0 coton, 0 alcool 90° (Fiche 12)"
+        }
+      ]
+    }
+  },
+  "secoursProtection": {
+    "titre": "Étape 1 — Prévention des risques, Protection de zone & Dégagement d'urgence",
+    "consigne": "Pour chacune des 5 situations terrain issues du manuel (Chap. 03), identifiez le niveau de protection prioritaire (Supprimer / Isoler / Soustraire) et la technique exacte à appliquer. Validez ensuite les 4 conditions du dégagement d'urgence et les deux cas particuliers (Accident route & Fuite de gaz).",
+    "photo": "",
+    "niveauxOptions": [
+      {
+        "id": "supprimer",
+        "label": "1. Supprimer le danger (sans risque)"
+      },
+      {
+        "id": "isoler",
+        "label": "2. Isoler / Écarter du danger (balisage)"
+      },
+      {
+        "id": "soustraire",
+        "label": "3. Soustraire la victime (Dégagement d'urgence)"
+      }
+    ],
+    "techniquesOptions": [
+      {
+        "id": "coupure_elec",
+        "label": "Percuter l'arrêt d'urgence / couper le disjoncteur électrique"
+      },
+      {
+        "id": "balisage",
+        "label": "Baliser (rubalise / périmètre) et éloigner les tiers — NE PAS déplacer la victime"
+      },
+      {
+        "id": "chevilles",
+        "label": "Traction par les CHEVILLES dans l'axe tête-cou-tronc (sol plat et lisse)"
+      },
+      {
+        "id": "poignets",
+        "label": "Traction par les POIGNETS / sous les aisselles dans l'axe (gravats / marches)"
+      },
+      {
+        "id": "tirer_bras",
+        "label": "Tirer la victime par un seul bras ou toucher le câble à mains nues"
+      }
+    ],
+    "scenariosProtection": [
+      {
+        "titre": "Électrocution en atelier mécanique",
+        "enonce": "Un élève est inconscient au sol en contact avec un câble électrique dénudé ; le bouton d'arrêt d'urgence (« coup de poing ») est directement accessible près de la porte.",
+        "niveauAttendu": "supprimer",
+        "techniqueAttendue": "coupure_elec",
+        "vetoTechniques": [
+          "tirer_bras",
+          "chevilles",
+          "poignets"
+        ],
+        "vetoMsg": "NE JAMAIS TOUCHER UNE VICTIME EN CONTACT AVEC UN COURANT ÉLECTRIQUE ! On supprime d'abord le danger en percutant l'arrêt d'urgence.",
+        "explication": "Priorité n° 1 : supprimer le danger sans risque en coupant le courant avant tout contact avec la victime."
+      },
+      {
+        "titre": "Chute de tuiles dans une cour d'établissement",
+        "enonce": "Suite à une rafale de vent, plusieurs tuiles menacent de tomber du toit dans la cour ; aucune victime n'est coincée dessous mais des élèves traversent la zone.",
+        "niveauAttendu": "isoler",
+        "techniqueAttendue": "balisage",
+        "vetoTechniques": [],
+        "explication": "Danger impossible à supprimer soi-même : on isole immédiatement la zone (rubalise, interdiction d'accès) et on éloigne les tiers."
+      },
+      {
+        "titre": "Entorse de la cheville dans un couloir pendant l'intercours",
+        "enonce": "Un élève s'est tordu la cheville au milieu d'un couloir du lycée. Il a très mal mais il n'y a ni incendie, ni fumée, ni effondrement.",
+        "niveauAttendu": "isoler",
+        "techniqueAttendue": "balisage",
+        "vetoTechniques": [
+          "chevilles",
+          "poignets"
+        ],
+        "vetoMsg": "AUCUN dégagement d'urgence sans danger réel, immédiat et vital ! Déplacer inutilement un blessé risque d'aggraver un traumatisme.",
+        "explication": "Pas de danger vital : on ne déplace pas la victime, on organise un périmètre autour d'elle pour dévier le flux des élèves."
+      },
+      {
+        "titre": "Départ de feu non maîtrisable sur sol plat et lisse",
+        "enonce": "Un ouvrier est inconscient sur le carrelage plat et dégagé d'un couloir. Un incendie non contrôlable et une fumée dense progressent vers lui.",
+        "niveauAttendu": "soustraire",
+        "techniqueAttendue": "chevilles",
+        "vetoTechniques": [
+          "tirer_bras"
+        ],
+        "vetoMsg": "Toujours tirer la victime dans l'axe tête-cou-tronc avec une technique réglementaire.",
+        "explication": "Les 4 conditions sont réunies et le sol est plat, lisse et sans débris → Traction par les chevilles (élevées au niveau des genoux du sauveteur)."
+      },
+      {
+        "titre": "Bouteille de gaz en feu près d'une victime sur gravats et marches",
+        "enonce": "Une victime est inconsciente dans une cour encombrée de gravats avec deux marches d'escalier, juste à côté d'une bouteille de gaz enflammée qui siffle.",
+        "niveauAttendu": "soustraire",
+        "techniqueAttendue": "poignets",
+        "vetoTechniques": [
+          "tirer_bras"
+        ],
+        "vetoMsg": "Technique dangereuse : utilisez la traction par les poignets / sous les aisselles pour protéger la tête sur terrain accidenté.",
+        "explication": "Danger explosif réel, immédiat, non contrôlable + sol encombré/marches → Traction par les poignets / sous les aisselles en calant la tête contre soi."
+      }
+    ],
+    "conditionsDegagement": [
+      {
+        "label": "Le danger est RÉEL (incendie, fuite explosive, véhicule sur voie ferrée…)",
+        "exact": true
+      },
+      {
+        "label": "Le danger est IMMÉDIAT / VITAL (menace la vie dans les secondes qui suivent)",
+        "exact": true
+      },
+      {
+        "label": "Le danger est NON CONTRÔLABLE (impossible à supprimer soi-même)",
+        "exact": true
+      },
+      {
+        "label": "La victime est INCAPABLE de se soustraire elle-même au danger (inconsciente, blessée…)",
+        "exact": true
+      },
+      {
+        "label": "La victime gêne simplement le passage dans un couloir calme",
+        "exact": false
+      },
+      {
+        "label": "La victime demande qu'on la porte chez elle pour éviter d'attendre le SAMU",
+        "exact": false
+      }
+    ],
+    "qRoute": {
+      "enonce": "Cas particulier 1 — Accident de la route (Chap. 03) : Vous arrivez en véhicule sur un accident routier. Quel enchaînement de protection appliquez-vous AVANT d'approcher la victime ?",
+      "options": [
+        {
+          "texte": "Sortir aussitôt sans gilet de haute visibilité et courir sur la voie de gauche pour arrêter les voitures à mains nues en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VETO SÉCURITÉ : risque majeur de sur-accident mortel ! Le sauveteur se protège toujours en premier."
+        },
+        {
+          "texte": "Allumer les feux de détresse, revêtir le gilet de haute visibilité AVANT de sortir du véhicule, faire passer tous les passagers derrière la glissière de sécurité et placer un triangle de pré-signalisation à 150 m minimum en amont.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Protection routière 100 % conforme au Chapitre 03 du manuel !"
+        }
+      ]
+    },
+    "qGaz": {
+      "enonce": "Cas particulier 2 — Forte odeur de gaz dans un local sombre (Chap. 03) : Vous sentez une forte odeur de gaz en arrivant devant un local technique non éclairé. Quelle précaution absolue s'impose ?",
+      "options": [
+        {
+          "texte": "N'actionner AUCUN interrupteur électrique, ni lampe, ni sonnette, ni téléphone sur place, couper le gaz à l'extérieur si possible, évacuer/isoler la zone et alerter le 18/112 à distance.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Exact ! La moindre étincelle d'interrupteur ou de téléphone peut déclencher une explosion."
+        },
+        {
+          "texte": "Allumer l'interrupteur mural pour mieux voir la victime puis téléphoner au 18 depuis l'intérieur du local pour rassurer les témoins présents autour de la scène avant de poursuivre le bilan.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VETO SÉCURITÉ : risque immédiat d'explosion du nuage de gaz !"
+        }
+      ]
+    },
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) (Chap. 03) :</strong><ul><li><strong>1) Supprimer :</strong> arrêt d'urgence électrique (atelier mécanique).</li><li><strong>2) Isoler :</strong> balisage rubalise (tuiles instables, entorse en couloir sans danger vital).</li><li><strong>3) Soustraire (Dégagement d'urgence — 4 conditions) :</strong> sol plat/lisse → <strong>traction par les chevilles</strong> ; gravats/marches → <strong>traction par les poignets / sous les aisselles</strong>, toujours dans l'axe tête-cou-tronc.</li><li><strong>Cas particuliers :</strong> Route (feux détresse, gilet HV avant sortie, passagers derrière glissière, triangle ≥ 150 m) · Gaz (aucun interrupteur/lampe/téléphone sur place).</li></ul>",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>Le sauveteur Expert relie systématiquement le geste à son cadre légal :<ul><li>L'<strong>Art. 223-6 al. 2 CP</strong> n'impose jamais de se mettre en péril (« sans risque pour lui ou pour les tiers ») : dans un local saturé de fumée ou de gaz non maîtrisable, ne jamais entrer en retenant sa respiration → isoler et alerter le 18.</li><li>L'<strong>Art. 122-7 CP (État de nécessité)</strong> couvre totalement le dégagement d'urgence réalisé pour soustraire une victime à une mort certaine, même s'il existe un risque théorique de mobilisation.</li><li>En période épidémique : port du masque + gants EPI + lavage des mains après retrait.</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A3.1 C1",
+        "label": "Analyser une scène à 360° et hiérarchiser Supprimer → Isoler → Soustraire (sécurité sauveteur/victime/tiers)"
+      },
+      {
+        "code": "A2.3 C3 / A3.1 C3",
+        "label": "Vérifier les 4 conditions du dégagement d'urgence et choisir la bonne technique (chevilles vs poignets)"
+      }
+    ]
+  },
+  "secoursSurveillance": {
+    "titre": "Étape 2 — Examen vital (P-E-A-S), Surveillance continue, Hygiène & Compte rendu",
+    "consigne": "Une fois la victime mise en sécurité hors de la zone de danger, ordonnez la chronologie P-E-A-S, maîtrisez la surveillance continue en attendant les secours (couverture de survie, aggravation), contrôlez les règles de la trousse de secours / asepsie (A3.2) et rédigez le compte rendu QQOQCP (Fiche 13).",
+    "etapesExamen": [
+      {
+        "label": "Alerter (ou faire alerter) le 15/18/112 + réaliser le geste de secours adapté (PLS, RCP…)",
+        "detail": "Sans jamais raccrocher le premier et en envoyant un guide à l'entrée du site.",
+        "rangAttendu": 4
+      },
+      {
+        "label": "Protéger la zone (Bilan circonstanciel 360° + EPI gants)",
+        "detail": "Sécurité du sauveteur, de la victime et des tiers avant tout contact.",
+        "rangAttendu": 1
+      },
+      {
+        "label": "Couvrir la victime, la rassurer et assurer une surveillance continue jusqu'à la relève",
+        "detail": "Contrôle permanent de la conscience et de la respiration ; rappel du 15 en cas d'aggravation.",
+        "rangAttendu": 5
+      },
+      {
+        "label": "Rechercher saignement abondant / étouffement puis apprécier la conscience",
+        "detail": "Question simple + ordre simple (« Serrez-moi la main ! Ouvrez les yeux ! »).",
+        "rangAttendu": 2
+      },
+      {
+        "label": "Si inconsciente : Libérer les Voies Aériennes (LVA) et apprécier la respiration (10 s max)",
+        "detail": "Desserrer col, main sur front + 2–3 doigts sous pointe osseuse du menton, regarder/écouter/sentir.",
+        "rangAttendu": 3
+      }
+    ],
+    "qCouverture": {
+      "enonce": "Vous surveillez une victime allongée en zone sécurisée par temps frais (12 °C) en attendant l'arrivée du SAMU. Quelle face de la couverture de survie placez-vous vers l'EXTÉRIEUR (Fiche 12) ?",
+      "options": [
+        {
+          "texte": "Face ARGENTÉE vers l'extérieur pour rafraîchir la victime au maximum.",
+          "correct": false,
+          "veto": false,
+          "feedback": "Erreur de sens : la face argentée dehors renvoie les rayons solaires (chaleur), elle ne réchauffe pas la victime."
+        },
+        {
+          "texte": "Face DORÉE vers l'extérieur (face argentée contre le corps de la victime) afin de retenir la chaleur corporelle et prévenir l'hypothermie.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Exact ! La face dorée à l'extérieur protège du froid, du vent et de la pluie (99 % des cas). La face argentée dehors sert uniquement contre un coup de chaleur/soleil."
+        }
+      ]
+    },
+    "qAggravation": {
+      "enonce": "Pendant que vous surveillez la victime inconsciente en attendant l'ambulance déjà alertée, sa respiration devient soudain très lente, bruyante et saccadée (« gasps ») puis s'arrête. Que faites-vous immédiatement ?",
+      "options": [
+        {
+          "texte": "Un « gasp » n'est PAS une respiration normale : c'est un arrêt cardiaque ! Je remets la victime à plat dos sur plan dur, je fais rappeler immédiatement le 15 pour signaler l'aggravation et demander un DAE, et je débute sans délai la RCP.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Réaction vitale exemplaire ! Reconnaître les gasps et réalerter le 15 en cas d'aggravation sauve la victime."
+        },
+        {
+          "texte": "Je la laisse en PLS sans rien faire puisque les gasps montrent qu'elle respire encore un peu et que l'ambulance arrive afin de gagner de précieuses secondes avant l'arrivée des équipes médicales ou pompiers.",
+          "correct": false,
+          "veto": true,
+          "feedback": "VETO VITAL (Chap. 11) : confondre des gasps avec une respiration normale condamne la victime en arrêt cardiaque !"
+        }
+      ]
+    },
+    "trousseItems": [
+      {
+        "nom": "Coussin hémostatique (CHU), garrot tourniquet + feutre, compresses stériles, couverture de survie, ciseaux bouts ronds",
+        "detail": "Équipements de premier secours sans prescription",
+        "attendu": "autorise",
+        "explication": "Contenu réglementaire d'une trousse de secours de site (Fiche 12)."
+      },
+      {
+        "nom": "Comprimés de paracétamol (Doliprane) ou d'aspirine",
+        "detail": "Médicaments en vente libre rangés dans la trousse de secours",
+        "attendu": "interdit",
+        "explication": "STRICTEMENT INTERDIT : aucun médicament dans une trousse de secours (seul un médecin prescrit un médicament)."
+      },
+      {
+        "nom": "Coton hydrophile, alcool à 90° et éosine rouge",
+        "detail": "Produits anciens de soin des plaies",
+        "attendu": "interdit",
+        "explication": "STRICTEMENT INTERDITS : le coton laisse des fibres dans la plaie, l'alcool à 90° brûle les tissus et l'éosine masque l'aspect de la plaie au médecin."
+      },
+      {
+        "nom": "Gants à usage unique (EPI), masque chirurgical et solution hydroalcoolique",
+        "detail": "Protection biologique du sauveteur et de la victime",
+        "attendu": "autorise",
+        "explication": "Indispensables pour la protection infectieuse (sang, gouttelettes) et l'asepsie."
+      }
+    ],
+    "hygieneRecond": [
+      {
+        "label": "Retirer les gants à usage unique sans toucher leur face externe souillée et les placer dans un sac fermé (tri/évacuation déchets)",
+        "exact": true
+      },
+      {
+        "label": "Se laver soigneusement les mains à l'eau et au savon ou à la solution hydroalcoolique même après port de gants",
+        "exact": true
+      },
+      {
+        "label": "Nettoyer et désinfecter selon le protocole d'asepsie le matériel / véhicule de secours réutilisable",
+        "exact": true
+      },
+      {
+        "label": "Vérifier et réapprovisionner immédiatement la trousse de secours et les EPI consommés (couverture, gants, compresses)",
+        "exact": true
+      },
+      {
+        "label": "Réutiliser les mêmes gants pour la victime suivante après les avoir rincés rapidement à l'eau froide",
+        "exact": false
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) (Compte Rendu Secours QQOQCP — Fiche 13) :</strong><br><em>« Le [Date] à 10h12, dans l'atelier technique, j'ai découvert M. Martin (42 ans, technicien) inconscient au sol à proximité d'un départ de feu non contrôlable et de fumées denses (sol encombré). Équipé de mes gants EPI, j'ai réalisé un dégagement d'urgence par traction aux poignets dans l'axe tête-cou-tronc jusqu'à la zone sûre du couloir. Mon bilan vital à 10h13 a constaté une absence de saignement abondant, une perte de connaissance et une respiration normale sur 10 s après LVA. J'ai couvert la victime (couverture de survie face dorée à l'extérieur), maintenu la surveillance permanente et fait alerter le 15 à 10h14, tandis qu'un collègue accueillait les secours au portail Nord. Relais passé au VSAV/SAMU à 10h26, matériel nettoyé et trousse réapprovisionnée. »</em>",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>En plus d'un écrit strictement factuel (<strong>zéro diagnostic médical</strong>), l'agent Expert note :<ul><li>L'<strong>horodatage précis de chaque étape clé</strong> (découverte, dégagement, bilan LVA, appel 15, arrivée et départ des secours avec n° d'engin et hôpital de destination).</li><li>La <strong>justification juridique implicite</strong> : respect de l'Art. 223-6 al. 2 CP (assistance portée) et de l'Art. 122-7 CP (dégagement d'urgence imposé par un péril vital imminent).</li><li>La <strong>remise en conformité complète (A3.2 C1 &amp; C2)</strong> : évacuation des déchets souillés en sac fermé, lavage des mains/GHA, désinfection des surfaces/matériels et bon de réapprovisionnement de la trousse de secours signé.</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A3.1 C3 / A3.1 C5",
+        "label": "Maîtriser P-E-A-S, la surveillance continue (couverture, gasps) et le compte rendu QQOQCP sans diagnostic"
+      },
+      {
+        "code": "A3.2 C1 / A3.2 C2",
+        "label": "Respecter le contenu réglementaire de la trousse, l'hygiène/asepsie, le tri des déchets et le réapprovisionnement"
+      }
+    ]
+  }
+}

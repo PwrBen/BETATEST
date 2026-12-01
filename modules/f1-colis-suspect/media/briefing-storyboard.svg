@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Séquencier visuel — Colis suspect au Lycée François Arago">
+  <rect width="900" height="540" fill="#f7f5f0"/>
+  <rect x="0" y="0" width="900" height="58" fill="#1a1a1a"/>
+  <rect x="0" y="55" width="900" height="3" fill="#8a3020"/>
+  <text x="24" y="29" font-family="Barlow Condensed,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#ffffff">Séquencier visuel — Colis suspect au Lycée François Arago</text>
+  <text x="24" y="47" font-family="Barlow,Arial,sans-serif" font-size="12" fill="#cbd5e1">Découverte devant CDI (Salle 104) → Isolement 100–200 m → Alerte 17 → Démineurs</text>
+  <text x="876" y="34" text-anchor="end" font-family="Barlow Condensed,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#94a3b8">ARAGO SÉCURITÉ · SVG</text>
+  
+  <g>
+    <rect x="22" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="76" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="22" y="102" width="418" height="10" fill="#8a3020"/>
+    <text x="36" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">1. DÉCOUVERTE</text>
+    <text x="426" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">10h17</text>
+    
+    <rect x="36" y="130" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,181)">
+          <rect x="-22" y="-16" width="44" height="34" fill="#8a3020" opacity="0.18" stroke="#8a3020" stroke-width="2.5"/>
+          <line x1="-22" y1="0" x2="22" y2="0" stroke="#8a3020" stroke-width="2.5"/>
+          <line x1="0" y1="-16" x2="0" y2="18" stroke="#8a3020" stroke-width="2.5"/>
+          <circle cx="18" cy="-16" r="8" fill="#dc2626"/><text x="18" y="-12" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">!</text>
+        </g>
+    <text x="140" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Carton suspect devant le CDI</text>
+    <text x="140" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">40×30×30 cm, adhésif croisé excessif,</text><text x="140" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">traces humides, étiquette illisible,</text><text x="140" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">abandonné.</text>
+    <rect x="36" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ ACTION ABSOLUE : NE JAMAIS TOUCHER — Pas de radio/GSM près du colis</text>
+  </g>
+  <g>
+    <rect x="460" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="76" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="460" y="102" width="418" height="10" fill="#8a3020"/>
+    <text x="474" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">2. ISOLER</text>
+    <text x="864" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">10h19</text>
+    
+    <rect x="474" y="130" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,181)">
+          <polygon points="0,-25 28,22 -28,22" fill="#8a3020" opacity="0.18" stroke="#8a3020" stroke-width="3"/>
+          <line x1="0" y1="-10" x2="0" y2="7" stroke="#8a3020" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="0" cy="15" r="2.8" fill="#8a3020"/>
+        </g>
+    <text x="578" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Périmètre 100 m minimum</text>
+    <text x="578" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Intercepter les 3 élèves du couloir,</text><text x="578" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">évacuer CDI (29 pers.), salle profs et</text><text x="578" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">étages.</text>
+    <rect x="474" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ Ouvrir fenêtres (effet de souffle) · Ne toucher AUCUN interrupteur</text>
+  </g>
+  <g>
+    <rect x="22" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="306" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="22" y="332" width="418" height="10" fill="#8a3020"/>
+    <text x="36" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">3. ALERTER (17)</text>
+    <text x="426" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">10h22</text>
+    
+    <rect x="36" y="360" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,411)">
+          <rect x="-13" y="-12" width="26" height="36" rx="4" fill="#8a3020" opacity="0.16" stroke="#8a3020" stroke-width="2.5"/>
+          <line x1="7" y1="-12" x2="7" y2="-28" stroke="#8a3020" stroke-width="3"/>
+          <rect x="-8" y="-6" width="16" height="10" fill="#8a3020"/>
+          <path d="M16,-20 Q26,-12 16,-4" fill="none" stroke="#8a3020" stroke-width="2.5"/>
+          <path d="M22,-25 Q35,-12 22,1" fill="none" stroke="#8a3020" stroke-width="2"/>
+        </g>
+    <text x="140" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Appel 17 à distance (120 m)</text>
+    <text x="140" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Trame JE SUIS / JE VOIS / JE FAIS / JE</text><text x="140" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">DEMANDE avec les 7 informations clés.</text>
+    <rect x="36" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ Adresse exacte, salle 104, 10h17, description, absence son/odeur, effectif</text>
+  </g>
+  <g>
+    <rect x="460" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="306" width="418" height="36" rx="4" fill="#8a3020"/>
+    <rect x="460" y="332" width="418" height="10" fill="#8a3020"/>
+    <text x="474" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">4. ATTENDRE</text>
+    <text x="864" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">10h30</text>
+    
+    <rect x="474" y="360" width="88" height="102" rx="4" fill="#8a3020" opacity="0.08" stroke="#8a3020" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,411)">
+          <path d="M0,-26 L24,-16 L20,8 Q0,26 0,26 Q0,26 -20,8 L-24,-16 Z" fill="#8a3020" opacity="0.16" stroke="#8a3020" stroke-width="3"/>
+          <path d="M-9,0 L-2,8 L11,-8" fill="none" stroke="#8a3020" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+    <text x="578" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Périmètre hermétique &amp; Démineurs</text>
+    <text x="578" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Interdire tout retour en zone</text><text x="578" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">d&#x27;exclusion et accueillir la police avec</text><text x="578" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">les…</text>
+    <rect x="474" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#8a3020">▶ Gel des lieux (Art. 54/L3322-1 CPP 2029) jusqu&#x27;au feu vert démineurs</text>
+  </g>
+</svg>

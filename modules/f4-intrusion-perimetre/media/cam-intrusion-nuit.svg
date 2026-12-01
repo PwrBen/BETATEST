@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="PCS VIDÉOSURVEILLANCE NOCTURNE — ENTREPÔT INDUSTRIEL CLÔTURÉ (SITE PRIVÉ)">
+  <rect width="900" height="540" fill="#0f172a"/>
+  <rect x="0" y="0" width="900" height="58" fill="#090d16"/>
+  <rect x="0" y="55" width="900" height="3" fill="#2563eb"/>
+  <text x="24" y="29" font-family="Barlow Condensed,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#ffffff">PCS VIDÉOSURVEILLANCE NOCTURNE — ENTREPÔT INDUSTRIEL CLÔTURÉ (SITE PRIVÉ)</text>
+  <text x="24" y="47" font-family="Barlow,Arial,sans-serif" font-size="12" fill="#cbd5e1">Déclenchement alarme périmétrique Zone Sud · Fiche 32 (Vidéosurveillance RGPD / Code du travail)</text>
+  <text x="876" y="34" text-anchor="end" font-family="Barlow Condensed,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#94a3b8">ARAGO SÉCURITÉ · SVG</text>
+  
+  <g>
+    <rect x="22" y="76" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="22" y="76" width="418" height="36" rx="4" fill="#2563eb"/>
+    <rect x="22" y="102" width="418" height="10" fill="#2563eb"/>
+    <text x="36" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">CAM-EXT-02 · CLÔTURE SUD</text>
+    <text x="404" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">02:32:18</text>
+    <circle cx="416" cy="96" r="5" fill="#ef4444"/>
+    <rect x="36" y="130" width="88" height="102" rx="4" fill="#2563eb" opacity="0.08" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,181)">
+          <rect x="-28" y="-20" width="56" height="40" rx="3" fill="#1e293b" stroke="#2563eb" stroke-width="2.5"/>
+          <rect x="-20" y="-13" width="40" height="12" fill="#0f172a"/>
+          <circle cx="-14" cy="9" r="4" fill="#ef4444"/><circle cx="0" cy="9" r="4" fill="#f59e0b"/><circle cx="14" cy="9" r="4" fill="#22c55e"/>
+        </g>
+    <text x="140" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Alarme périmétrique déclenchée</text>
+    <text x="140" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Franchissement non autorisé du grillage</text><text x="140" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Sud de nuit ; deux silhouettes sombres</text><text x="140" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">repérées…</text>
+    <rect x="36" y="244" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="46" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2563eb">▶ Agent seul de nuit : rester au PCS et lever le doute par caméras</text>
+  </g>
+  <g>
+    <rect x="460" y="76" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="460" y="76" width="418" height="36" rx="4" fill="#2563eb"/>
+    <rect x="460" y="102" width="418" height="10" fill="#2563eb"/>
+    <text x="474" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">CAM-EXT-04 · COUR SUD</text>
+    <text x="842" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">02:34:05</text>
+    <circle cx="854" cy="96" r="5" fill="#ef4444"/>
+    <rect x="474" y="130" width="88" height="102" rx="4" fill="#2563eb" opacity="0.08" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,181)">
+          <path d="M-34,0 Q0,-24 34,0 Q0,24 -34,0 Z" fill="none" stroke="#2563eb" stroke-width="3"/>
+          <circle cx="0" cy="0" r="11" fill="#2563eb"/>
+          <circle cx="-3" cy="-3" r="3" fill="#fff"/>
+        </g>
+    <text x="578" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Progression le long du Bâtiment C</text>
+    <text x="578" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Tenues sombres à capuches, déplacements</text><text x="578" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">rapides le long des façades, repérage</text><text x="578" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">des…</text>
+    <rect x="474" y="244" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="484" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2563eb">▶ Relever nombre, tenues, trajectoire et outils éventuels</text>
+  </g>
+  <g>
+    <rect x="22" y="306" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="22" y="306" width="418" height="36" rx="4" fill="#2563eb"/>
+    <rect x="22" y="332" width="418" height="10" fill="#2563eb"/>
+    <text x="36" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">CAM-EXT-05 · LOCAL TECH.</text>
+    <text x="404" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">02:35:22</text>
+    <circle cx="416" cy="326" r="5" fill="#ef4444"/>
+    <rect x="36" y="360" width="88" height="102" rx="4" fill="#2563eb" opacity="0.08" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,411)">
+          <polygon points="0,-25 28,22 -28,22" fill="#2563eb" opacity="0.18" stroke="#2563eb" stroke-width="3"/>
+          <line x1="0" y1="-10" x2="0" y2="7" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="0" cy="15" r="2.8" fill="#2563eb"/>
+        </g>
+    <text x="140" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Action sur les chaînes du local technique</text>
+    <text x="140" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Tentative de forcement des chaînes</text><text x="140" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">sécurisant l&#x27;accès au local technique ;</text><text x="140" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">visibilité…</text>
+    <rect x="36" y="474" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="46" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2563eb">▶ NE PAS INTERVENIR SEUL : alerter Responsable site + 17</text>
+  </g>
+  <g>
+    <rect x="460" y="306" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="460" y="306" width="418" height="36" rx="4" fill="#2563eb"/>
+    <rect x="460" y="332" width="418" height="10" fill="#2563eb"/>
+    <text x="474" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">CAM-EXT-06 · GRILLE EST</text>
+    <text x="842" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">02:37:10</text>
+    <circle cx="854" cy="326" r="5" fill="#ef4444"/>
+    <rect x="474" y="360" width="88" height="102" rx="4" fill="#2563eb" opacity="0.08" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,411)">
+          <rect x="-13" y="-12" width="26" height="36" rx="4" fill="#2563eb" opacity="0.16" stroke="#2563eb" stroke-width="2.5"/>
+          <line x1="7" y1="-12" x2="7" y2="-28" stroke="#2563eb" stroke-width="3"/>
+          <rect x="-8" y="-6" width="16" height="10" fill="#2563eb"/>
+          <path d="M16,-20 Q26,-12 16,-4" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+          <path d="M22,-25 Q35,-12 22,1" fill="none" stroke="#2563eb" stroke-width="2"/>
+        </g>
+    <text x="578" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Itinéraire de repli identifié</text>
+    <text x="578" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Point de sortie potentiel vers la Grille</text><text x="578" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Est ; verrouillage immédiat des</text><text x="578" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">enregistrements…</text>
+    <rect x="474" y="474" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="484" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2563eb">▶ Préparer l&#x27;accueil police au portail et préserver les traces (434-4 CP)</text>
+  </g>
+</svg>

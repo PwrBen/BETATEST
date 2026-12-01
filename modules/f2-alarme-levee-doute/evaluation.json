@@ -1,0 +1,209 @@
+{
+  "titre": "Évaluation finale — Exploitation SSI (Alarme DM, Levée de doute, Réarmement DAS & Accueil Secours)",
+  "scenario": "Samedi, 21h10, au PCS d'un ERP de 1ère catégorie (complexe cinéma + restaurants, 8 avenue Jean Jaurès — SSI catégorie A). Deux séquences s'enchaînent : (1) À 21h10, un DM (DM n° 07, Zone 02 — Rez-de-chaussée Hall Nord) est déclenché accidentellement par un spectateur bousculé ; votre agent lève le doute (aucun feu ni fumée) et vous devez piloter le réarmement complet du bâtiment. (2) À 22h30, une seconde alarme feu retentit sur la Zone 09 (Niveau 2 local projection) : la caméra montre de la fumée grise qui se répand dans le couloir. Répondez aux 8 questions certificatives sans mémo puis rédigez votre compte rendu.",
+  "redactionConsigne": "Rédigez l'entrée de main courante et compte rendu oral QQOQCP relatif au déclenchement intempestif du DM n° 07 à 21h10 (Zone 02, Hall Nord) : détection, acquittement, levée de doute négative, réarmement du DM à la clé, réarmement ECS puis CMSI, remise en position d'attente des portes coupe-feu et de tous les DAS, et contrôle du retour en veille.",
+  "redactionConfig": {
+    "titre": "Acte C (suite) — Main courante & Compte rendu oral QQOQCP (Gestion d'alarme DM)",
+    "label": "Votre consignation chronologique complète (QQOQCP) *",
+    "placeholder": "21h10 : Alarme feu Zone 02 (DM n° 07, RDC Hall Nord). Acquittement ECS, envoi agent en levée de doute...",
+    "resultTitre": "Votre compte rendu SSI / Réarmement DAS d'évaluation",
+    "competences": [
+      "c_a24_c3",
+      "c_a41_c5"
+    ],
+    "regexRules": [
+      "21\\s*h\\s*10|21:10|zone\\s*0?2|dm\\s*n?°?\\s*0?7|hall\\s*nord",
+      "acquitt|lev[eé]e\\s*de\\s*doute|cl[eé]|r[eé]arm|ecs|cmsi",
+      "porte|das|d[eé]senfumage|clapet|cta|ascenseur|veille|attente"
+    ]
+  },
+  "questions": [
+    {
+      "acte": "Acte A — Architecture SSI & Interprétation d'alarme",
+      "enonce": "À 21h10, l'ECS passe en alarme feu sur le DM n° 07 (Zone 02). Quelle interprétation et quelle action immédiate sont conformes ?",
+      "competences": [
+        "c_a22_c1",
+        "c_a21_c1",
+        "c_a41_c1"
+      ],
+      "options": [
+        {
+          "texte": "Réarmer immédiatement l'ECS avant la fin de la temporisation pour ne pas couper la séance de cinéma en estimant que les automatismes du bâtiment suffisent à sécuriser le reste de l'étage.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 08 — Toute alarme est vraie jusqu'à preuve du contraire",
+          "feedback": "VETO SÉCURITÉ : réarmer sans levée de doute peut masquer un incendie réel."
+        },
+        {
+          "texte": "Lire la nature, l'origine, localiser la Zone 02 sur le plan des zones, acquitter le buzzer local sans réarmer, consulter les caméras et engager immédiatement la levée de doute.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Interprétation et premier réflexe au PCS parfaitement maîtrisés."
+        },
+        {
+          "texte": "Neutraliser (Hors service) la Zone 02 sans consigne hiérarchique.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 06 & Art. 223-1 CP",
+          "feedback": "VETO PÉNAL : mise hors service interdite sans accord écrit et mesure compensatoire."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Organisation de la levée de doute",
+      "enonce": "Avec quel équipement et quelle consigne de sécurité envoyez-vous l'agent de ronde effectuer la levée de doute en Zone 02 ?",
+      "competences": [
+        "c_a22_c2",
+        "c_a41_c5"
+      ],
+      "options": [
+        {
+          "texte": "Les mains vides et sans radio pour courir plus vite jusqu'au Hall Nord en estimant que les automatismes du bâtiment suffisent à sécuriser le reste de l'étage.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Inadapté : sans radio ni matériel, l'agent ne peut ni rendre compte ni réarmer le DM ni agir sur un départ de feu."
+        },
+        {
+          "texte": "Radio chargée, lampe, passe + clé de réarmement DM, plan et extincteur adapté ; consigne de tester toute porte fermée du dos de la main (backdraft) et de rendre compte immédiatement par radio.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Préparation et sécurité de la levée de doute irréprochables."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Ordre strict de réarmement (DM → ECS → CMSI)",
+      "enonce": "La levée de doute en Zone 02 est confirmée négative (bousculade accidentelle sur le DM n° 07, aucun feu ni fumée). Quel est l'ordre technique exact de réarmement ?",
+      "competences": [
+        "c_a41_c1",
+        "c_a22_c4"
+      ],
+      "options": [
+        {
+          "texte": "1) Réarmer physiquement le DM n° 07 sur place avec sa clé dédiée → 2) Réarmer l'ECS (SDI) au PCS → 3) Réarmer l'UGA / CMSI → 4) Remettre en position d'attente les portes coupe-feu et tous les DAS → 5) Vérifier le tableau en état Veille (0 défaut).",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Chronologie de réarmement SSI exactement conforme aux règles métier."
+        },
+        {
+          "texte": "1) Réarmer l'ECS → 2) Laisser le DM n° 07 enfoncé jusqu'au passage annuel du mainteneur → 3) Caler les portes coupe-feu pour éviter d'inquiéter inutilement les occupants et reprendre le service le plus vite possible, en supposant que les équipements automatiques du bâtiment prendront le relais sans autre action.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Procédure SSI & Interdiction de caler les portes CF (Art. 223-1 CP)",
+          "feedback": "VETO TECHNIQUE & SÉCURITÉ : l'ECS ne peut pas rester réarmé tant que le DM est enfoncé, et caler les portes CF est interdit."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Remise en position d'attente de tous les DAS",
+      "enonce": "Après le réarmement du CMSI, quels dispositifs (DAS) devez-vous contrôler et remettre en position d'attente pour rendre le bâtiment totalement opérationnel ?",
+      "competences": [
+        "c_a22_c4",
+        "c_a41_c1"
+      ],
+      "options": [
+        {
+          "texte": "Uniquement rouvrir les portes coupe-feu, les autres équipements (désenfumage, clapets, CTA, ascenseurs) n'ont pas besoin d'être vérifiés.",
+          "points": 1,
+          "vetoJuridique": false,
+          "feedback": "Très incomplet : laisser un clapet fermé ou un exutoire ouvert laisse le bâtiment en défaut de sécurité."
+        },
+        {
+          "texte": "Portes coupe-feu, volets et exutoires de désenfumage, clapets coupe-feu, relance ventilation (CTA), contrôle et remise en service des ascenseurs, et retour normal du contrôle d'accès des issues.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Inventaire complet et exact de l'ensemble des DAS d'un SSI catégorie A."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Gestion d'un DAS restant en défaut (dérangement)",
+      "enonce": "Lors de la remise en attente, un clapet coupe-feu reste signalé en défaut jaune sur le CMSI. Quelle est la conduite réglementaire (Chap. 06) ?",
+      "competences": [
+        "c_a22_c4",
+        "c_a24_c3"
+      ],
+      "options": [
+        {
+          "texte": "Ne jamais neutraliser sans consigne : signaler immédiatement le dérangement au mainteneur SSI et à l'exploitant, mettre en place une mesure compensatoire, consigner en main courante et suivre la remise en service.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Gestion réglementaire exemplaire d'un défaut SSI."
+        },
+        {
+          "texte": "Couper l'alimentation générale du CMSI pour éteindre le voyant jaune afin de limiter les dégâts matériels sans attendre la confirmation de l'équipe ou du PC, en supposant que les équipements automatiques du bâtiment prendront le relais sans autre action.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 223-1 CP & Chap. 06 — Interdiction de couper le SSI",
+          "feedback": "VETO SÉCURITÉ : couper le CMSI prive tout l'ERP de sa mise en sécurité incendie !"
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Seconde alarme (22h30) : Fumée visible sur caméra",
+      "enonce": "À 22h30, une seconde alarme feu sonne sur la Zone 09 (Niveau 2 local projection) et la caméra montre de la fumée grise envahissant le couloir. Que faites-vous immédiatement ?",
+      "competences": [
+        "c_a22_c3",
+        "c_a22_c2"
+      ],
+      "options": [
+        {
+          "texte": "Comme l'alarme générale sonne déjà dans le bâtiment, il est inutile d'appeler le 18 car les pompiers sont automatiquement prévenus.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 06 — Alarme ≠ Alerte (l'alarme ne remplace jamais l'appel 18/112)",
+          "feedback": "VETO SÉCURITÉ : une alarme sonore n'alerte pas automatiquement les sapeurs-pompiers !"
+        },
+        {
+          "texte": "Feu/fumée confirmés : je déclenche immédiatement l'alarme générale d'évacuation, j'appelle le 18/112 et je ne raccroche que sur ordre de l'opérateur.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Exact ! Distinction Alarme (occupants) + Alerte (18/112) et règle d'or : ne jamais retarder l'alarme générale."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Mesures de sécurité pour guider les secours (A2.2 C5)",
+      "enonce": "Pendant que les sapeurs-pompiers sont en route pour la Zone 09, quelles mesures de sécurisation du site assurez-vous avant leur arrivée ?",
+      "competences": [
+        "c_a22_c5",
+        "c_a21_c1"
+      ],
+      "options": [
+        {
+          "texte": "Vérifier que tous les DAS de la Zone 09 ont basculé, dégager et ouvrir les accès pompiers, empêcher toute ré-entrée du public et préparer les coupures d'énergies (TGBT/gaz).",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Sécurisation du site complète et efficace."
+        },
+        {
+          "texte": "Laisser les barrières du parking fermées pour éviter que des curieux n'entrent et garder les ascenseurs en service pour les secours pour éviter d'inquiéter inutilement les occupants et reprendre le service le plus vite possible.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Erreurs graves : les accès engins doivent être ouverts/dégagés et les ascenseurs rappelés au niveau de référence."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Accueil, renseignement et orientation des secours (A2.2 C6)",
+      "enonce": "Les engins des sapeurs-pompiers arrivent à l'entrée du 8 avenue Jean Jaurès. Quel est votre rôle exact auprès du Commandant des Opérations de Secours (COS) ?",
+      "competences": [
+        "c_a22_c6"
+      ],
+      "options": [
+        {
+          "texte": "Rester assis au PCS sans envoyer de guide et laisser les pompiers chercher eux-mêmes le local projection et les clés en considérant que votre première évaluation visuelle suffit à écarter tout danger résiduel.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Faute grave : les pompiers ne connaissent pas le site ; l'agent est leur guide indispensable."
+        },
+        {
+          "texte": "Accueillir et guider les secours dès l'entrée, remettre les plans d'intervention, les clés/passes et la liste des locaux à risques, faire un point factuel, indiquer colonnes/points d'eau et obéir aux instructions du COS.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Accueil et passage de relais au COS irréprochables (4e A : ACCUEILLIR)."
+        }
+      ]
+    }
+  ]
+}

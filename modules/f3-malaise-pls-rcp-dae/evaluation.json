@@ -1,0 +1,203 @@
+{
+  "titre": "Évaluation finale — Centre sportif : Malaise évolutif → PLS → Arrêt cardiaque (RCP & DAE)",
+  "scenario": "Jeudi, 16h10, à l'accueil du centre sportif (12 rue des Sports). M. Dupuis (54 ans) s'assoit soudain sur un siège en se tenant la poitrine (douleur constrictive depuis 5 min, sueurs abondantes, pâleur). Un collègue témoin est présent à vos côtés. À 16h12, après le 1er appel au 15, M. Dupuis perd connaissance mais respire normalement (PLS). À 16h15, pendant la surveillance, il ne respire plus : vous débutez la RCP, faites rappeler le 15 et chercher le DAE (peau très humide de sueur + cicatrice de pacemaker sous la clavicule droite). Le DAE délivre 1 choc à 16h17, vous reprenez la RCP et le SAMU prend le relais à 16h22. Répondez aux 8 questions sans mémo puis rédigez le Compte Rendu Majeur de Réanimation.",
+  "redactionConsigne": "Rédigez le Compte Rendu d'Intervention Secours QQOQCP (Fiche 13) à remettre à votre chef de site après le relais au SAMU à 16h22 (horodatage complet 16h10 → 16h12 PLS → 16h15 arrêt respiratoire / 2e appel 15 / RCP 30/2 → 16h17 DAE + 1 choc → 16h22 relais SAMU, accueil/guidage, remise en conformité DAE/hygiène — sans aucun diagnostic médical).",
+  "redactionConfig": {
+    "titre": "Acte C (suite) — Compte Rendu Majeur de Réanimation (QQOQCP — Fiche 13)",
+    "label": "Votre compte rendu chronologique et factuel (zéro diagnostic médical) *",
+    "placeholder": "Jeudi à 16h10, accueil du centre sportif (12 rue des Sports), M. Dupuis (54 ans) pris d'un malaise...",
+    "resultTitre": "Votre compte rendu Majeur de Réanimation QQOQCP",
+    "competences": [
+      "c_a31_c5",
+      "c_a32_c1"
+    ],
+    "regexRules": [
+      "16\\s*h\\s*10|16:10|dupuis|centre\\s*sportif",
+      "pls|16\\s*h\\s*12|16\\s*h\\s*15|rcp|30|dae|choc|16\\s*h\\s*17",
+      "15|samu|16\\s*h\\s*22|relais|guid|[eé]lectrode|gant|hygi[eè]ne|trousse"
+    ]
+  },
+  "questions": [
+    {
+      "acte": "Acte A — Bilan du malaise & Rôle du témoin (16h10)",
+      "enonce": "À 16h10, M. Dupuis (54 ans) est conscient, assis, pâle, en sueur avec douleur thoracique depuis 5 minutes. Quelles actions menez-vous avec votre témoin ?",
+      "competences": [
+        "c_a31_c1",
+        "c_a31_c2",
+        "c_a31_c4"
+      ],
+      "options": [
+        {
+          "texte": "Protection + gants EPI, maintien au repos, 4 questions du secouriste, zéro médicament de mon chef, et envoi du témoin appeler le 15.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Prise en charge du malaise conscient et coordination du témoin irréprochables."
+        },
+        {
+          "texte": "Donner un comprimé de paracétamol de la trousse et attendre 15 minutes avant d'appeler le 15 pour voir si la douleur passe afin de gagner de précieuses secondes avant l'arrivée des équipes médicales ou pompiers.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 09 & Fiche 12 — Douleur thoracique = appel 15 immédiat & Zéro médicament",
+          "feedback": "Veto vital et réglementaire."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Perte de connaissance & PLS (16h12)",
+      "enonce": "À 16h12, M. Dupuis perd connaissance. Après LVA (pointe osseuse du menton) et contrôle sur 10 s, il respire normalement. Pourquoi le placez-vous en PLS et quelles finitions sont obligatoires ?",
+      "competences": [
+        "c_a31_c3"
+      ],
+      "options": [
+        {
+          "texte": "Le laisser sur le dos pour pouvoir plus facilement lui donner de l'eau s'il se réveille en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 10 — Danger mortel du décubitus dorsal sur victime inconsciente",
+          "feedback": "Veto vital."
+        },
+        {
+          "texte": "Pour empêcher la chute de la langue et l'inhalation de vomissements : après retournement en bloc, ajuster la jambe du dessus à 90°, ouvrir la bouche vers le sol, couvrir et surveiller en continu sa respiration.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Finalité, technique et surveillance de la PLS parfaitement maîtrisées."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Aggravation en surveillance & 2ème appel 15 (16h15)",
+      "enonce": "À 16h15, pendant la surveillance en PLS, M. Dupuis cesse de respirer. Quelles actions enchaînez-vous immédiatement avec le témoin ?",
+      "competences": [
+        "c_a31_c2",
+        "c_a31_c3"
+      ],
+      "options": [
+        {
+          "texte": "Remettre aussitôt la victime sur le dos sur plan dur (sol), demander au témoin d'aller chercher le DAE ET de repasser un 2ème appel au 15, et débuter sans attendre la RCP Adulte (30/2).",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Enchaînement exact des 3 maillons de la survie immédiate !"
+        },
+        {
+          "texte": "Ne pas rappeler le 15 puisque le premier appel a déjà été fait à 16h10, et attendre le DAE avant de commencer le massage cardiaque pour rassurer les témoins présents autour de la scène avant de poursuivre le bilan.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 05 & 11 — Réalerter le 15 en cas d'aggravation & Masser sans attendre le DAE",
+          "feedback": "Veto vital : chaque minute sans massage cardiaque réduit la survie de 10 % et le SAMU doit savoir immédiatement que la victime est passée en arrêt cardiaque."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Technique de la RCP Adulte",
+      "enonce": "Quels sont les paramètres techniques réglementaires de la RCP Adulte (et l'alternative si le bouche-à-bouche est impossible) ?",
+      "competences": [
+        "c_a31_c3"
+      ],
+      "options": [
+        {
+          "texte": "15 compressions de 2 cm à 60/min sur le côté gauche des côtes, puis arrêt complet si le bouche-à-bouche est impossible.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Paramètres totalement erronés et inefficaces."
+        },
+        {
+          "texte": "2 mains, 30 compressions / 2 insufflations ; si le bouche-à-bouche est impossible, compressions thoraciques en continu.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Paramètres RCP Adulte 100 % conformes au Chapitre 11."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Pose du DAE avec double précaution (Sueur + Pacemaker)",
+      "enonce": "Le témoin apporte le DAE à 16h17. Le torse de M. Dupuis est ruisselant de sueur et vous repérez une bosse dure de pacemaker juste sous sa clavicule droite. Comment collez-vous les électrodes ?",
+      "competences": [
+        "c_a31_c1",
+        "c_a31_c3"
+      ],
+      "options": [
+        {
+          "texte": "Allumer le DAE, dénuder et essuyer soigneusement le thorax, coller l'électrode droite à environ 8 cm à côté/en dessous du boîtier du pacemaker et l'autre sous l'aisselle gauche.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Double précaution (thorax mouillé + pacemaker) parfaitement maîtrisée !"
+        },
+        {
+          "texte": "Coller directement l'électrode sur le boîtier du pacemaker sans essuyer la sueur pour gagner 5 secondes en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 11 — 4 précautions de sécurité du DAE",
+          "feedback": "Veto technique : le courant risque de glisser sur la sueur et d'endommager le pacemaker ou d'être bloqué."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Conduite immédiatement après le choc DAE",
+      "enonce": "Le DAE délivre 1 choc électrique à 16h17. Quelle est votre action dans la seconde qui suit ?",
+      "competences": [
+        "c_a31_c3",
+        "c_a31_c4"
+      ],
+      "options": [
+        {
+          "texte": "Laisser la victime reposer 2 minutes sans massage pour voir si le choc a fonctionné.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 11 — Reprise immédiate des compressions après choc",
+          "feedback": "Veto vital : jamais de pause après un choc DAE."
+        },
+        {
+          "texte": "Reprendre immédiatement la RCP (30/2) sans attendre, laisser le DAE allumé/branché et envoyer le témoin à l'entrée du centre sportif pour accueillir et guider le SAMU.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Réflexe vital exact + organisation fluide de l'accueil des secours."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Accueil & Renseignement des secours organisés (16h22)",
+      "enonce": "L'équipe médicale du SAMU arrive dans le hall à 16h22 guidée par le témoin. Quand stoppez-vous la RCP et que transmettez-vous au médecin ?",
+      "competences": [
+        "c_a31_c5"
+      ],
+      "options": [
+        {
+          "texte": "Je poursuis la RCP jusqu'à ce que l'équipe médicale prenne physiquement le relais et je transmets un bilan oral factuel et horodaté, sans diagnostic médical.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Passage de relais au SAMU parfaitement professionnel."
+        },
+        {
+          "texte": "J'arrête la RCP dès que j'entends l'ambulance entrer sur le parking et j'éteins le DAE pour rassurer les témoins présents autour de la scène avant de poursuivre le bilan.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 11 — Continuité absolue de la RCP jusqu'à la relève",
+          "feedback": "Veto vital : ne jamais interrompre la RCP avant la relève physique des secours."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Remise en conformité matériels & Asepsie (A3.2 C1 & C2)",
+      "enonce": "Après l'évacuation de M. Dupuis par le SAMU, quelles actions post-intervention assurent la conformité opérationnelle et l'asepsie du site ?",
+      "competences": [
+        "c_a32_c1",
+        "c_a32_c2"
+      ],
+      "options": [
+        {
+          "texte": "Replacer le DAE sur le mur sans remplacer les électrodes utilisées et sans lavage de mains en estimant que le premier appel déjà passé rend inutile toute autre démarche immédiate.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "A3.2 C1 & C2 — Remise en conformité DAE & Asepsie",
+          "feedback": "Veto matériel et hygiène : un DAE sans électrodes neuves est inutilisable pour la prochaine urgence."
+        },
+        {
+          "texte": "Retirer les gants EPI sans toucher la face externe, se laver les mains (savon/GHA), nettoyer/désinfecter la zone et les matériels réutilisables, signaler immédiatement le DAE pour remplacement de la paire d'électrodes usagées et réapprovisionner la trousse.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Maîtrise complète de l'activité A3.2 (remise en conformité DAE/trousse et protocoles d'asepsie)."
+        }
+      ]
+    }
+  ]
+}

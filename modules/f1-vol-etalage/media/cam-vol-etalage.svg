@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="PCS VIDÉOPROTECTION — MAGASIN D&#x27;HABILLEMENT (CAM-01 / CAM-03 / CAM-05)">
+  <rect width="900" height="540" fill="#0f172a"/>
+  <rect x="0" y="0" width="900" height="58" fill="#090d16"/>
+  <rect x="0" y="55" width="900" height="3" fill="#2563eb"/>
+  <text x="24" y="29" font-family="Barlow Condensed,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#ffffff">PCS VIDÉOPROTECTION — MAGASIN D&#x27;HABILLEMENT (CAM-01 / CAM-03 / CAM-05)</text>
+  <text x="24" y="47" font-family="Barlow,Arial,sans-serif" font-size="12" fill="#cbd5e1">Séquence d&#x27;observation DESAC · Art. L251-2 CSI · Relevez horodatage, tenue, signes et actes</text>
+  <text x="876" y="34" text-anchor="end" font-family="Barlow Condensed,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#94a3b8">ARAGO SÉCURITÉ · SVG</text>
+  
+  <g>
+    <rect x="22" y="76" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="22" y="76" width="418" height="36" rx="4" fill="#2563eb"/>
+    <rect x="22" y="102" width="418" height="10" fill="#2563eb"/>
+    <text x="36" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">CAM-03 · RAYON HOMME</text>
+    <text x="404" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">15:55:12</text>
+    <circle cx="416" cy="96" r="5" fill="#ef4444"/>
+    <rect x="36" y="130" width="88" height="102" rx="4" fill="#2563eb" opacity="0.08" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,181)">
+          <path d="M-34,0 Q0,-24 34,0 Q0,24 -34,0 Z" fill="none" stroke="#2563eb" stroke-width="3"/>
+          <circle cx="0" cy="0" r="11" fill="#2563eb"/>
+          <circle cx="-3" cy="-3" r="3" fill="#fff"/>
+        </g>
+    <text x="140" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Homme 45-50 ans · ~1m75 · Sans panier</text>
+    <text x="140" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Chemise blanche manches longues,</text><text x="140" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">pantalon habillé noir, chaussures ville</text><text x="140" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">noires,…</text>
+    <rect x="36" y="244" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="46" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2563eb">▶ Allers-retours répétés sans logique d&#x27;achat ni panier</text>
+  </g>
+  <g>
+    <rect x="460" y="76" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="460" y="76" width="418" height="36" rx="4" fill="#2563eb"/>
+    <rect x="460" y="102" width="418" height="10" fill="#2563eb"/>
+    <text x="474" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">CAM-03 · PORTANT</text>
+    <text x="842" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">15:57:40</text>
+    <circle cx="854" cy="96" r="5" fill="#ef4444"/>
+    <rect x="474" y="130" width="88" height="102" rx="4" fill="#2563eb" opacity="0.08" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,181)">
+          <polygon points="0,-25 28,22 -28,22" fill="#2563eb" opacity="0.18" stroke="#2563eb" stroke-width="3"/>
+          <line x1="0" y1="-10" x2="0" y2="7" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="0" cy="15" r="2.8" fill="#2563eb"/>
+        </g>
+    <text x="578" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Surveillance environnement &amp; stress</text>
+    <text x="578" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Regard fuyant vers caméras et personnel,</text><text x="578" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">gestes saccadés, transpiration visible,</text><text x="578" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">buste…</text>
+    <rect x="474" y="244" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="484" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2563eb">▶ Indicateurs comportementaux et physiologiques convergents</text>
+  </g>
+  <g>
+    <rect x="22" y="306" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="22" y="306" width="418" height="36" rx="4" fill="#2563eb"/>
+    <rect x="22" y="332" width="418" height="10" fill="#2563eb"/>
+    <text x="36" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">CAM-05 · DISSIMULATION</text>
+    <text x="404" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">15:59:08</text>
+    <circle cx="416" cy="326" r="5" fill="#ef4444"/>
+    <rect x="36" y="360" width="88" height="102" rx="4" fill="#2563eb" opacity="0.08" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,411)">
+          <rect x="-22" y="-16" width="44" height="34" fill="#2563eb" opacity="0.18" stroke="#2563eb" stroke-width="2.5"/>
+          <line x1="-22" y1="0" x2="22" y2="0" stroke="#2563eb" stroke-width="2.5"/>
+          <line x1="0" y1="-16" x2="0" y2="18" stroke="#2563eb" stroke-width="2.5"/>
+          <circle cx="18" cy="-16" r="8" fill="#dc2626"/><text x="18" y="-12" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">!</text>
+        </g>
+    <text x="140" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Dissimulation sous la veste à l&#x27;épaule</text>
+    <text x="140" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Saisit 3 vêtements (2 chemises, 1</text><text x="140" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">pantalon), les enroule vite et les</text><text x="140" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">glisse…</text>
+    <rect x="36" y="474" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="46" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2563eb">▶ NE PAS INTERVENIR ENCORE : attendre la ligne de caisse</text>
+  </g>
+  <g>
+    <rect x="460" y="306" width="418" height="210" rx="4" fill="#172033" stroke="#334155" stroke-width="1.5"/>
+    <rect x="460" y="306" width="418" height="36" rx="4" fill="#2563eb"/>
+    <rect x="460" y="332" width="418" height="10" fill="#2563eb"/>
+    <text x="474" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">CAM-01 · LIGNE DE CAISSE</text>
+    <text x="842" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">16:00:04</text>
+    <circle cx="854" cy="326" r="5" fill="#ef4444"/>
+    <rect x="474" y="360" width="88" height="102" rx="4" fill="#2563eb" opacity="0.08" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,411)">
+          <path d="M0,-26 L24,-16 L20,8 Q0,26 0,26 Q0,26 -20,8 L-24,-16 Z" fill="#2563eb" opacity="0.16" stroke="#2563eb" stroke-width="3"/>
+          <path d="M-9,0 L-2,8 L11,-8" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+    <text x="578" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">Franchissement des caisses sans payer</text>
+    <text x="578" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">Contourne les caisses et franchit la</text><text x="578" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">ligne vers la sortie principale sans</text><text x="578" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#cbd5e1">régler…</text>
+    <rect x="474" y="474" width="390" height="28" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+    <text x="484" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2563eb">▶ Flagrant délit caractérisé (Art. 311-1 CP &amp; 53/L3312-1 CPP 2029)</text>
+  </g>
+</svg>

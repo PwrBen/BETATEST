@@ -1,0 +1,377 @@
+{
+  "briefing": {
+    "contexte": "Vous êtes agent de sûreté stagiaire au Lycée François Arago (36 avenue de l'Europe, 94190 Villeneuve-Saint-Georges). C'est une journée normale de cours, il est 10h15, et l'établissement accueille environ 1 500 élèves, 120 enseignants et 50 membres du personnel. Vous effectuez votre ronde de surveillance muni d'un talkie-walkie, d'un téléphone portable et des plans du lycée. Aujourd'hui, vous devez gérer la découverte d'un colis suspect en appliquant rigoureusement la procédure de sécurité.",
+    "problematique": "Comment évaluer objectivement un colis suspect, organiser un périmètre d'isolement et d'évacuation conforme (100 à 200 m) sans déclencher de sur-accident, et transmettre une alerte complète et structurée au 17 ?",
+    "defis": [
+      {
+        "titre": "Évaluation rigoureuse",
+        "texte": "Repérer les critères objectifs de suspicion et appliquer la règle d'or absolue : NE JAMAIS TOUCHER."
+      },
+      {
+        "titre": "Mise en sécurité sans faute",
+        "texte": "Enchaîner ISOLER (100 m min.) → ALERTER (17) → ÉVACUER → ATTENDRE en proscrivant radio/téléphone et interrupteurs à proximité."
+      },
+      {
+        "titre": "Communication opérationnelle",
+        "texte": "Transmettre au 17 les 7 informations essentielles selon la trame JE SUIS / JE VOIS / JE FAIS / JE DEMANDE."
+      }
+    ],
+    "protocole": [
+      {
+        "titre": "1. Critères de suspicion",
+        "points": [
+          "Colis abandonné, sans propriétaire identifié",
+          "Fils apparents, ruban adhésif excessif",
+          "Taches, traces humides ou odeur particulière",
+          "Colis adressé à une personne inconnue / étiquette anormale",
+          "Marques inhabituelles, déformations",
+          "⚠ ACTION ABSOLUE : NE JAMAIS TOUCHER"
+        ]
+      },
+      {
+        "titre": "2. Procédure en 4 temps",
+        "points": [
+          "1. ISOLER : Périmètre de sécurité de 100 mètres minimum.",
+          "2. ALERTER : Appeler la police (17) immédiatement (à distance sécurisée).",
+          "3. ÉVACUER : Faire sortir toutes les personnes des zones exposées.",
+          "4. ATTENDRE : Gel des lieux (Art. 54 / L3322-1 à L3322-3 CPP 2029 & Art. 434-4 CP), ne rien toucher, laisser les démineurs intervenir."
+        ]
+      },
+      {
+        "titre": "3. Zones prioritaires & Attitudes",
+        "points": [
+          "Rayon de 100 à 200 mètres selon les indications de la police.",
+          "Étages supérieurs et inférieurs + bâtiments adjacents si nécessaire.",
+          "NE PAS utiliser de téléphone ou de radio à proximité (risque de déclenchement).",
+          "NE PAS actionner d'interrupteurs électriques.",
+          "Ouvrir les fenêtres lors de l'évacuation (limite l'effet de souffle).",
+          "En cas de périmètre de protection renforcé (menace grave / Vigipirate) : cadre légal Art. L613-2 & L226-1 CSI (arrêté préfectoral)."
+        ]
+      },
+      {
+        "titre": "4. Informations à transmettre au 17",
+        "points": [
+          "Identité de l'appelant + adresse exacte de l'établissement",
+          "Localisation précise du colis & heure de découverte",
+          "Description (taille, couleur, forme) & raisons de suspicion",
+          "Présence ou absence d'odeurs ou de sons",
+          "Nombre de personnes à évacuer / évacuées"
+        ]
+      }
+    ],
+    "quizFlash": [
+      {
+        "question": "Quel est le rayon minimal du périmètre de sécurité à établir autour d'un colis suspect ?",
+        "options": [
+          "100 mètres minimum (extensible à 200 mètres selon les indications de la police).",
+          "20 mètres autour de la porte afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "Uniquement le couloir où se trouve le carton en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate."
+        ],
+        "bonneReponse": 0,
+        "explication": "La procédure impose un périmètre d'isolement de 100 mètres minimum, incluant les étages supérieurs/inférieurs et pouvant être étendu à 200 m par la police."
+      },
+      {
+        "question": "Vous êtes à 3 mètres du colis suspect avec votre talkie-walkie et votre smartphone. Que devez-vous faire avant de communiquer ?",
+        "options": [
+          "Appeler immédiatement le 17 tout en restant devant le carton pour bien le décrire en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "Ne pas utiliser de radio ni de téléphone à proximité du colis : s'éloigner d'abord à distance sécurisée (> 100 m).",
+          "Envoyer un message radio depuis le couloir pour gagner du temps."
+        ],
+        "bonneReponse": 1,
+        "explication": "Les ondes radio/GSM peuvent déclencher un dispositif explosif à distance. On s'éloigne impérativement avant d'émettre."
+      },
+      {
+        "question": "Quel geste d'attitude est recommandé lors de l'évacuation d'une salle située dans la zone exposée ?",
+        "options": [
+          "Fermer toutes les fenêtres et éteindre les interrupteurs d'éclairage.",
+          "Soulever légèrement le colis pour vérifier son poids avant de partir.",
+          "Ouvrir les fenêtres (sans s'attarder) pour limiter l'effet de souffle et ne toucher aucun interrupteur."
+        ],
+        "bonneReponse": 2,
+        "explication": "Ouvrir les fenêtres limite l'effet de souffle, et ne jamais actionner d'interrupteur évite toute étincelle ou déclenchement."
+      },
+      {
+        "question": "Dans quel ordre s'enchaînent les 4 actions clés de la procédure colis suspect ?",
+        "options": [
+          "ISOLER → ALERTER → ÉVACUER → ATTENDRE (les démineurs).",
+          "ÉVACUER → TOUCHER → ALERTER → ISOLER en considérant que la situation sur place autorise exceptionnellement cette dérogation interne.",
+          "ATTENDRE → ALERTER → OUVRIR → ISOLER afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site."
+        ],
+        "bonneReponse": 0,
+        "explication": "La séquence réglementaire est : 1. ISOLER, 2. ALERTER, 3. ÉVACUER, 4. ATTENDRE les démineurs."
+      }
+    ],
+    "storyboard": {
+      "titre": "Séquencier visuel — Colis suspect au Lycée François Arago",
+      "description": "Les 4 temps critiques de la procédure Vigipirate / PPMS face à un objet suspect.",
+      "svg": "media/briefing-storyboard.svg",
+      "frames": [
+        {
+          "tag": "1. DÉCOUVERTE",
+          "time": "10h17",
+          "titre": "Carton suspect devant le CDI",
+          "detail": "40×30×30 cm, adhésif croisé excessif, traces humides, étiquette illisible, abandonné.",
+          "regle": "ACTION ABSOLUE : NE JAMAIS TOUCHER — Pas de radio/GSM près du colis"
+        },
+        {
+          "tag": "2. ISOLER",
+          "time": "10h19",
+          "titre": "Périmètre 100 m minimum",
+          "detail": "Intercepter les 3 élèves du couloir, évacuer CDI (29 pers.), salle profs et étages.",
+          "regle": "Ouvrir fenêtres (effet de souffle) · Ne toucher AUCUN interrupteur"
+        },
+        {
+          "tag": "3. ALERTER (17)",
+          "time": "10h22",
+          "titre": "Appel 17 à distance (120 m)",
+          "detail": "Trame JE SUIS / JE VOIS / JE FAIS / JE DEMANDE avec les 7 informations clés.",
+          "regle": "Adresse exacte, salle 104, 10h17, description, absence son/odeur, effectif"
+        },
+        {
+          "tag": "4. ATTENDRE",
+          "time": "10h30",
+          "titre": "Périmètre hermétique & Démineurs",
+          "detail": "Interdire tout retour en zone d'exclusion et accueillir la police avec les plans.",
+          "regle": "Gel des lieux (Art. 54/L3322-1 CPP 2029) jusqu'au feu vert démineurs"
+        }
+      ]
+    }
+  },
+  "diagnosticColis": {
+    "titre": "Étape 1 — Découverte et Évaluation du colis suspect",
+    "heure": "10h17",
+    "lieu": "Devant le CDI (Salle 104, RDC, bâtiment principal)",
+    "situation": "Lors de votre ronde, vous remarquez un carton marron de taille moyenne (environ 40 × 30 × 30 cm) posé près de la porte d'entrée du CDI. Il est fermé avec une quantité importante de ruban adhésif marron formant plusieurs couches croisées. Vous observez une étiquette manuscrite peu lisible et des traces humides sur un côté. Aucune personne ne se trouve à proximité immédiate, mais vous entendez une classe à l'intérieur du CDI. Vous ne percevez ni odeur ni bruit provenant du carton, et aucun fil ne dépasse.",
+    "consigne": "Identifiez précisément les critères de suspicion présents, qualifiez le colis, choisissez le réflexe immédiat et consignez vos observations factuelles.",
+    "listeCriteres": [
+      {
+        "label": "Colis abandonné, sans propriétaire identifié",
+        "present": true
+      },
+      {
+        "label": "Ruban adhésif excessif (plusieurs couches croisées)",
+        "present": true
+      },
+      {
+        "label": "Traces humides / taches suspectes sur un côté",
+        "present": true
+      },
+      {
+        "label": "Étiquette manuscrite peu lisible / adressage suspect",
+        "present": true
+      },
+      {
+        "label": "Fils électriques apparents",
+        "present": false
+      },
+      {
+        "label": "Odeur chimique particulière perçue",
+        "present": false
+      },
+      {
+        "label": "Bruit / tic-tac provenant du colis",
+        "present": false
+      }
+    ],
+    "questionReflexe": {
+      "enonce": "Face à ce carton posé devant le CDI, quel est votre réflexe immédiat ?",
+      "options": [
+        {
+          "texte": "NE JAMAIS TOUCHER le colis, ne pas utiliser radio/téléphone à proximité, noter visuellement ses caractéristiques à distance et engager l'isolement.",
+          "correct": true,
+          "veto": false,
+          "feedback": "Réflexe parfaitement conforme à la procédure."
+        },
+        {
+          "texte": "Déplacer le carton dans un local technique vide pour libérer l'entrée du CDI pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site.",
+          "correct": false,
+          "veto": true,
+          "feedback": "INTERDICTION ABSOLUE : déplacer ou toucher un colis suspect peut déclencher instantanément un dispositif piégé."
+        },
+        {
+          "texte": "Soulever un coin du ruban adhésif pour vérifier s'il s'agit simplement de livres destinés au CDI en considérant que la situation sur place autorise exceptionnellement cette dérogation interne.",
+          "correct": false,
+          "veto": true,
+          "feedback": "INTERDICTION ABSOLUE : toute manipulation ou ouverture expose l'agent et la classe du CDI à un danger mortel."
+        }
+      ]
+    },
+    "champsNotes": [
+      {
+        "id": "heureLieu",
+        "label": "Heure & localisation exacte",
+        "type": "text",
+        "placeholder": "10h17 — Devant le CDI, salle 104, RDC bâtiment principal"
+      },
+      {
+        "id": "desc",
+        "label": "Description physique (taille, couleur, forme)",
+        "type": "text",
+        "placeholder": "Carton marron, 40x30x30 cm, ruban adhésif marron en couches croisées"
+      },
+      {
+        "id": "anomalies",
+        "label": "Critères de suspicion relevés & absence de son/odeur",
+        "type": "textarea",
+        "placeholder": "4 critères : abandonné, adhésif excessif, traces humides, étiquette manuscrite peu lisible. Aucun son ni odeur perçu."
+      },
+      {
+        "id": "environnement",
+        "label": "Environnement immédiat / présence humaine",
+        "type": "text",
+        "placeholder": "Couloir vide devant la porte, mais bruit d'une classe présente dans le CDI"
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br>Colis qualifié de <strong>SUSPECT</strong> car au moins 3 des 4 critères suivants sont identifiés : 1) colis abandonné sans propriétaire identifié, 2) ruban adhésif marron excessif en couches croisées, 3) traces humides sur un côté, 4) étiquette manuscrite peu lisible. Observation notée à 10h17 devant le CDI sans aucun contact physique.",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>Repérage exhaustif des <strong>4 critères présents</strong> (abandonné, adhésif excessif croisé, traces humides sur un côté, étiquette manuscrite peu lisible) ET mention explicite des <strong>éléments négatifs utiles aux démineurs</strong> (aucun fil apparent, aucune odeur particulière, aucun son perçu). Horodatage exact (10h17), dimensions (40 × 30 × 30 cm), localisation précise (porte du CDI, salle 104, RDC) et identification immédiate de l'enjeu humain (classe à l'intérieur du CDI)."
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A1.3 C2 / A4.1 C1",
+        "label": "Repérer les 4 critères objectifs de suspicion et qualifier avec certitude le colis suspect"
+      },
+      {
+        "code": "A4.3 C3",
+        "label": "Respecter l'interdiction absolue de toucher le colis et relever des observations précises"
+      }
+    ]
+  },
+  "perimetreEvacuation": {
+    "titre": "Étape 2 — Mise en sécurité, Périmètre (100–200 m) et Évacuation",
+    "consigne": "Il est 10h19. Dans le CDI : 28 élèves + 1 professeur. Dans le couloir : 3 élèves se dirigent vers les sanitaires à 15 m. Salle des professeurs à 20 m : ~5 enseignants. À l'aide du plan à l'échelle du lycée, déterminez le périmètre réglementaire, les zones prioritaires à évacuer, la séquence exacte et les attitudes de sécurité.",
+    "zonesACocher": [
+      {
+        "label": "CDI (Salle 104 — 28 élèves + 1 professeur)",
+        "detail": "Exposition directe devant la porte d'entrée",
+        "obligatoire": true
+      },
+      {
+        "label": "Couloir & Sanitaires (15 m — 3 élèves)",
+        "detail": "Intercepter immédiatement les 3 élèves avant qu'ils ne s'approchent",
+        "obligatoire": true
+      },
+      {
+        "label": "Salle des professeurs (20 m — ~5 enseignants)",
+        "detail": "Dans la zone immédiate (< 100 m)",
+        "obligatoire": true
+      },
+      {
+        "label": "Étages supérieurs et inférieurs du bâtiment principal",
+        "detail": "Risque vertical d'effondrement / effet de souffle",
+        "obligatoire": true
+      },
+      {
+        "label": "Administration / Vie scolaire (~45 m) & Bâtiment B adjacent (~90 m)",
+        "detail": "Inclus dans le périmètre de 100 m minimum (extensible à 200 m)",
+        "obligatoire": true
+      },
+      {
+        "label": "Cour centrale (120 m)",
+        "detail": "Point de repli / zone sécurisée pour passer l'appel au 17",
+        "obligatoire": false
+      }
+    ],
+    "sequenceActions": [
+      {
+        "label": "ÉVACUER toutes les personnes des zones exposées",
+        "detail": "CDI, couloir, salle des profs, étages supérieurs/inférieurs, bâtiments adjacents",
+        "rangAttendu": 3
+      },
+      {
+        "label": "ISOLER la zone (périmètre 100 m minimum)",
+        "detail": "Interdire tout accès autour du colis sans jamais le toucher",
+        "rangAttendu": 1
+      },
+      {
+        "label": "ATTENDRE les démineurs en maintenant le périmètre",
+        "detail": "Ne rien toucher, accueillir la police au portail",
+        "rangAttendu": 4
+      },
+      {
+        "label": "ALERTER immédiatement la police (17) et la direction",
+        "detail": "À distance sécurisée (> 100 m), hors portée d'ondes du colis",
+        "rangAttendu": 2
+      }
+    ],
+    "attitudesSecurite": [
+      {
+        "enonce": "Utiliser son talkie-walkie ou son smartphone dans le couloir à 10 m du colis pour prévenir rapidement la direction.",
+        "attendu": "non",
+        "critique": true,
+        "explication": "INTERDIT : ne jamais utiliser de téléphone ou de radio à proximité d'un colis suspect (risque de déclenchement électromagnétique)."
+      },
+      {
+        "enonce": "Ouvrir les fenêtres des salles lors de l'évacuation (sans perte de temps ni prise de risque).",
+        "attendu": "oui",
+        "critique": false,
+        "explication": "RECOMMANDÉ : l'ouverture des fenêtres limite l'effet de souffle en cas de détonation."
+      },
+      {
+        "enonce": "Éteindre les lumières du couloir et du CDI en appuyant sur les interrupteurs avant de sortir.",
+        "attendu": "non",
+        "critique": true,
+        "explication": "INTERDIT : ne jamais actionner d'interrupteur électrique à proximité d'un colis suspect."
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br>1) <strong>ISOLER</strong> immédiatement sans toucher (périmètre minimum <strong>100 m</strong>), intercepter les 3 élèves allant aux sanitaires (15 m).<br>2) <strong>ALERTER</strong> la police (17) et la direction du lycée depuis une zone éloignée (> 100 m, sans radio/téléphone près du colis).<br>3) <strong>ÉVACUER</strong> en priorité le CDI (28 élèves + 1 professeur), la salle des professeurs à 20 m (~5 enseignants), les sanitaires/couloir (3 élèves), l'administration et les étages supérieurs/inférieurs.<br>4) <strong>ATTENDRE</strong> les forces de l'ordre et les démineurs sans actionner d'interrupteurs.",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br>En complément du périmètre de 100 m, anticipation d'une extension à <strong>100–200 m</strong> selon les directives de la police incluant le <strong>Bâtiment B adjacent (~90 m)</strong> et le contrôle du flux des ~1 500 élèves vers les points de rassemblement éloignés. Consigne claire aux enseignants d'ouvrir les fenêtres sans toucher aux interrupteurs, comptage nominatif des classes (PPMS), et positionnement d'un personnel au portail principal (36 av. de l'Europe) pour guider police et démineurs."
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A1.3 C1 / A1.3 C4",
+        "label": "Appliquer la séquence ISOLER-ALERTER-ÉVACUER-ATTENDRE et délimiter un périmètre 100–200 m"
+      },
+      {
+        "code": "A4.2 C1 / A4.3 C2",
+        "label": "Respecter les consignes techniques (radio/téléphone, interrupteurs, fenêtres) et recenser toutes les zones"
+      }
+    ]
+  },
+  "alerte17": {
+    "titre": "Étape 3 — Communication avec les Forces de l'Ordre (Appel 17)",
+    "consigne": "Il est 10h22. Vous êtes à distance sécurisée (120 m du colis, cour centrale), téléphone en main. Préparez votre message complet au 17 selon la structure JE SUIS / JE VOIS / JE FAIS / JE DEMANDE en intégrant les 7 informations de la check-list d'urgence.",
+    "checklist7": [
+      {
+        "label": "Identité & Adresse Arago",
+        "regex": "arago|europe|villeneuve|94190"
+      },
+      {
+        "label": "Localisation précise (CDI)",
+        "regex": "cdi|104|rez-de-chauss|rdc|b[aâ]timent"
+      },
+      {
+        "label": "Heure de découverte (10h17)",
+        "regex": "10\\s*h\\s*17|10:17"
+      },
+      {
+        "label": "Description (carton/taille)",
+        "regex": "carton|40\\s*[x×]\\s*30|marron"
+      },
+      {
+        "label": "Raisons de suspicion",
+        "regex": "adh[eé]sif|scotch|humide|tache|[eé]tiquette|abandonn"
+      },
+      {
+        "label": "Odeurs ou sons (présence/absence)",
+        "regex": "odeur|son|bruit|silencieux"
+      },
+      {
+        "label": "Nombre de personnes évacuées",
+        "regex": "50|cinquante|28|29|37|[eé]l[eè]ves|personnes"
+      }
+    ],
+    "modeleHtml": "<strong>Modèle complet d'appel au 17 (corrigé de référence) :</strong><br><br><strong><u>JE SUIS</u> :</strong> « Bonjour, je suis [Nom], agent de sûreté stagiaire au <strong>Lycée François Arago, 36 avenue de l'Europe, 94190 Villeneuve-Saint-Georges</strong>. Je vous appelle depuis la cour centrale à 120 mètres de la zone, en sécurité. »<br><br><strong><u>JE VOIS</u> :</strong> « Je signale un <strong>colis suspect</strong> découvert à <strong>10h17</strong> devant la porte du <strong>CDI (salle 104, rez-de-chaussée du bâtiment principal)</strong>. Il s'agit d'un carton marron d'environ <strong>40 × 30 × 30 cm</strong>, fermé avec un ruban adhésif excessif en plusieurs couches croisées, présentant des <strong>traces humides</strong> sur le côté gauche et une <strong>étiquette manuscrite peu lisible</strong>. Il est abandonné sans propriétaire identifié. Je ne perçois <strong>aucune odeur particulière ni aucun son</strong>. »<br><br><strong><u>JE FAIS</u> :</strong> « Personne n'a touché le colis et nous n'utilisons ni radio ni interrupteur à proximité. J'ai fait isoler un <strong>périmètre de sécurité de 100 mètres</strong> et engagé l'évacuation d'<strong>environ 50 personnes</strong> dans la zone immédiate (28 élèves + 1 professeur du CDI, 5 enseignants en salle des professeurs, 3 élèves dans le couloir et le personnel administratif), ainsi que les étages supérieurs. »<br><br><strong><u>JE DEMANDE</u> :</strong> « Je demande l'intervention urgente de la <strong>police et du service de déminage</strong>, ainsi que vos consignes sur l'extension éventuelle du périmètre à 200 m. Un membre de la direction vous accueillera au portail principal. Voici mon numéro de rappel : [06 XX XX XX XX]. Je reste en ligne. »",
+    "criteresAutoEval": [
+      {
+        "code": "A1.3 C3 / A4.3 C1",
+        "label": "Transmettre les 7 informations essentielles au 17 de façon structurée (JE SUIS / JE VOIS / JE FAIS / JE DEMANDE)"
+      },
+      {
+        "code": "A4.1 C6",
+        "label": "Employer un vocabulaire professionnel, clair et concis sans omission critique"
+      }
+    ]
+  }
+}

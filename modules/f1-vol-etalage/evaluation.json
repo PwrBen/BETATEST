@@ -1,0 +1,236 @@
+{
+  "titre": "Évaluation finale — Cas pratique inédit : Refus de coopération en heure d'affluence",
+  "scenario": "Samedi, 17h40, dans un magasin d'habillement en période de forte affluence. Depuis le PCS (vidéoprotection), vous observez une femme (~30 ans, blouson kaki, sac à dos noir, casquette beige) manipuler 4 articles dans le rayon sport sans prendre de panier. Elle regarde à plusieurs reprises vers les caméras, entre dans une cabine avec les 4 articles et en ressort avec un seul article en main, son sac à dos nettement plus volumineux. À 17h45, elle contourne les caisses et franchit les portiques sans payer (les portiques ne sonnent pas). Répondez aux 8 situations ci-dessous puis rédigez le paragraphe de main courante.",
+  "redactionConsigne": "En supposant que la personne a refusé la vérification à 17h46 et a quitté le magasin vers l'avenue principale, rédigez un paragraphe synthétique et factuel pour la main courante (horodatage, faits constatés, réaction de la personne, alerte 17 et conservation des preuves).",
+  "questions": [
+    {
+      "acte": "Acte A — Qualification & Vidéoprotection",
+      "enonce": "Les portiques antivol n'ont pas sonné lorsque la personne a franchi la ligne de caisse. Pouvez-vous tout de même qualifier la situation et intervenir ?",
+      "competences": [
+        "c_a12_c1",
+        "c_a41_c2"
+      ],
+      "options": [
+        {
+          "texte": "Non, sans déclenchement de l'alarme antivol, aucun vol ne peut être constaté.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Inexact : l'infraction repose sur l'observation directe/vidéo continue de la dissimulation suivie du franchissement de caisse sans paiement, même si les antivols ont été retirés ou neutralisés."
+        },
+        {
+          "texte": "Oui, mais il aurait fallu entrer dans la cabine d'essayage pour vérifier son sac avant qu'elle ne sorte.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Respect de la vie privée & Franchissement de caisse",
+          "feedback": "Faute grave : aucune intrusion en cabine ni surveillance dans un espace privatif n'est autorisée."
+        },
+        {
+          "texte": "Oui, l'observation vidéo continue de la dissimulation puis le franchissement de la ligne de caisse sans paiement caractérisent un flagrant délit de vol).",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Exact : le faisceau d'indices observé en continu jusqu'au franchissement de caisse fonde légalement votre intervention."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Exploitation DESAC",
+      "enonce": "Parmi ces relevés destinés à la fiche d'observation, lequel est juridiquement exploitable ?",
+      "competences": [
+        "c_a12_c1",
+        "c_a41_c2"
+      ],
+      "options": [
+        {
+          "texte": "« Femme, ~30 ans, blouson kaki, casquette beige, sac à dos noir. Entrée cabine à 17h42 avec 4 articles, sortie à 17h44 avec 1 article en main et sac volumineux, franchissement caisse sans règlement à 17h45. »",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Parfait : description DESAC complète, horodatée et strictement factuelle."
+        },
+        {
+          "texte": "« Une jeune femme louche avec une casquette qui planque des fringues dans son sac. »",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Vocabulaire familier et subjectif, inexploitable en procédure."
+        },
+        {
+          "texte": "« Cliente de 30 ans qui a commis un vol prémédité de 3 articles de sport vers 18h. »",
+          "points": 1,
+          "vetoJuridique": false,
+          "feedback": "Imprécis sur l'heure et comporte une interprétation (« prémédité ») sans description physique ni vestimentaire."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Interpellation & Gestes professionnels",
+      "enonce": "Vous rejoignez la cliente juste après les caisses. Quelle posture et formulation adoptez-vous ?",
+      "competences": [
+        "c_a12_c3",
+        "c_a12_c4"
+      ],
+      "options": [
+        {
+          "texte": "Je lui barre brusquement la route à 30 cm et je lui dis : « Ouvrez votre sac à dos immédiatement ! »",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Distance dangereuse, ton impératif et absence de consentement volontaire : fort risque d'escalade."
+        },
+        {
+          "texte": "Je me place à distance de sécurité (1,5 m), mains visibles, voix calme : « Bonjour Madame, [Nom], agent de sécurité du magasin. Puis-je vous parler un instant à l'écart, s'il vous plaît ? »",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Maîtrise complète : posture de sécurité, présentation claire, courtoisie et souci de discrétion."
+        },
+        {
+          "texte": "Je saisis la bretelle de son sac à dos pour vérifier son poids avant de lui parler.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. L613-2 CSI & Intégrité physique",
+          "feedback": "Faute grave : tout contact physique sans consentement sur la personne ou ses effets est interdit."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Gestion de tension & Refus",
+      "enonce": "La cliente s'énerve devant d'autres acheteurs : « Vous m'accusez de vol ? Fichez-moi la paix, je m'en vais ! » Comment gérez-vous cette montée de tension ?",
+      "competences": [
+        "c_a12_c3",
+        "c_a42_c2"
+      ],
+      "options": [
+        {
+          "texte": "J'élève la voix plus fort qu'elle pour reprendre l'ascendant et je lui bloque le passage en considérant que la situation sur place autorise exceptionnellement cette dérogation interne.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 224-1 CP & Gestion de conflit",
+          "feedback": "Faute grave : escalade verbale et entrave à la liberté d'aller et venir."
+        },
+        {
+          "texte": "Je lui propose de rendre seulement un article sur les trois pour éviter un scandale afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Non conforme : l'agent n'est pas habilité à négocier ou transiger sur une infraction."
+        },
+        {
+          "texte": "Je recule d'un pas (2 m), garde un ton posé et neutre : « Je comprends que la situation soit désagréable. Vous êtes libre de refuser la vérification et de partir, mais j'ai l'obligation de transmettre les faits et les images vidéo à la police. »",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Excellente maîtrise de soi et désescalade conforme au protocole légal."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Rôle des acteurs & Alerte",
+      "enonce": "La personne quitte le magasin. Qui dispose du pouvoir de contrainte pour l'interpeller sur la voie publique et procéder à une fouille ?",
+      "competences": [
+        "c_a12_c2",
+        "c_a43_c1"
+      ],
+      "options": [
+        {
+          "texte": "Les forces de l'ordre, alertées immédiatement via le 17 avec des informations structurées.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Exact : distinction claire entre l'APS (Art. L613-1 / L613-2 CSI, Art. 73 / L1511-1 CPP 2029), la direction (dépôt de plainte & Art. 1240 CC) et les OPJ (Art. 63-7 & 62-2 / L3523-1 CPP 2029)."
+        },
+        {
+          "texte": "Le directeur du magasin, en tant que représentant légal de la victime en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Erreur sur le rôle des acteurs : la direction décide du dépôt de plainte, pas des mesures de contrainte policière."
+        },
+        {
+          "texte": "L'agent de sécurité, à condition qu'il porte sa carte CNAPS visible afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. L613-1 CSI (lieux d'exercice), Art. 63-7 CPP & Art. 62-2 / L3523-1 CPP (2029)",
+          "feedback": "Faute grave : l'APS n'exerce que dans la limite des lieux dont il a la garde (Art. L613-1 CSI) et n'a aucun pouvoir de fouille corporelle (Art. 63-7 CPP) ni de garde à vue (Art. 62-2 / L3523-1 CPP 2029)."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Qualité de l'alerte au 17",
+      "enonce": "Lorsque vous appelez le 17 après le départ de la personne, quel ensemble d'informations devez-vous transmettre en priorité ?",
+      "competences": [
+        "c_a12_c2",
+        "c_a43_c1"
+      ],
+      "options": [
+        {
+          "texte": "Simplement « Venez vite, une voleuse vient de partir en courant du magasin » puis raccrocher en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Alerte inexploitable : absence de lieu précis, de signalement et de direction de fuite."
+        },
+        {
+          "texte": "Nom/adresse du magasin, nature des faits, heure exacte, signalement DESAC complet, direction de fuite, estimation du préjudice et disponibilité des vidéos.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Alerte complète et hiérarchisée permettant un engagement rapide et ciblé d'une patrouille."
+        },
+        {
+          "texte": "Uniquement le montant estimé des articles manquants et le numéro SIRET du magasin.",
+          "points": 1,
+          "vetoJuridique": false,
+          "feedback": "Inadapté à l'urgence opérationnelle : les forces de l'ordre ont besoin avant tout du signalement et de la direction de fuite."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Mesures conservatoires",
+      "enonce": "Une fois l'alerte passée au 17, quelle mesure conservatoire est indispensable pour garantir la suite judiciaire ?",
+      "competences": [
+        "c_a43_c3"
+      ],
+      "options": [
+        {
+          "texte": "Filmer l'écran de vidéoprotection (Art. L251-2 CSI) avec son téléphone personnel et envoyer la vidéo sur un groupe WhatsApp de collègues.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "RGPD & Confidentialité vidéoprotection (CSI)",
+          "feedback": "Faute grave : violation du RGPD et de la confidentialité. Les images ne doivent jamais être copiées sur un appareil personnel."
+        },
+        {
+          "texte": "Attendre la fin de la semaine pour extraire les images si la police en fait la demande.",
+          "points": 1,
+          "vetoJuridique": false,
+          "feedback": "Risque de perte ou d'écrasement des images et d'oubli des détails par les témoins."
+        },
+        {
+          "texte": "Isoler et sauvegarder immédiatement les séquences vidéo horodatées sur le système sécurisé du PCS, relever les coordonnées des témoins éventuels et recenser les articles manquants.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Mesures conservatoires irréprochables garantissant l'intégrité et la recevabilité des preuves."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Audit d'une main courante",
+      "enonce": "Lisez cet extrait rédigé par un stagiaire et identifiez le principal défaut juridique à corriger :",
+      "extrait": "« Vers 17h45, j'ai chopé une voleuse qui sortait du magasin. Comme elle refusait d'ouvrir son sac, je l'ai obligée à rester dans le bureau jusqu'à l'arrivée de la police qui a fait une main courante et l'a placée en garde à vue. »",
+      "competences": [
+        "c_a41_c6",
+        "c_a12_c3"
+      ],
+      "options": [
+        {
+          "texte": "Cumul d'erreurs critiques : registre familier/accusateur, rétention contrainte contraire au protocole/à la loi, et confusion entre main courante police et procès-verbal de garde à vue.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Diagnostic expert : registre familier/accusateur, non-respect de la consigne interne (Art. 73 / L1511-1 CPP 2029 impose la remise immédiate à l'OPJ et la consigne magasin interdit la retenue) et confusion entre main courante police et GAV (Art. 62-2 / L3523-1 CPP 2029)."
+        },
+        {
+          "texte": "Seule la faute sur l'heure approximative (« vers 17h45 ») pose problème afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site, en pensant que le contexte de terrain autorise une adaptation souple de la consigne habituelle.",
+          "points": 1,
+          "vetoJuridique": false,
+          "feedback": "Très incomplet : il y a des manquements bien plus graves sur le fond juridique et le registre de langue."
+        },
+        {
+          "texte": "Aucun défaut majeur, le résumé est court et compréhensible en considérant que la situation sur place autorise exceptionnellement cette dérogation interne, tout en restant persuadé que votre réactivité sur place suffit à éviter une procédure lourde.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Incorrect : cet extrait cumule vocabulaire familier, jugement de culpabilité, aveu de rétention illégale et confusion juridique."
+        }
+      ]
+    }
+  ]
+}

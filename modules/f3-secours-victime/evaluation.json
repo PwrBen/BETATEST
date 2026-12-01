@@ -1,0 +1,200 @@
+{
+  "titre": "Évaluation finale — Accident sur zone de livraison : Protection, Dégagement & Surveillance",
+  "scenario": "Mardi, 15h20, sur la zone de livraison goudronnée (sol plat et lisse) d'un établissement. Un véhicule utilitaire vient de percuter un pylône : le compartiment moteur dégage des flammes vives qui s'étendent vers la cabine et une flaque de carburant brûle sous le véhicule (incendie non contrôlable par un seul extincteur). Le chauffeur (homme, ~50 ans) a été éjecté à 2 mètres du capot, il gît inconscient sur le goudron plat. Plusieurs passants accourent en criant et deux commencent à filmer. Répondez aux 8 questions certificatives sans mémo puis rédigez le compte rendu secours QQOQCP.",
+  "redactionConsigne": "Vous avez éloigné les passants, dégagé la victime sur 15 mètres jusqu'au trottoir protégé à 15h21, constaté à 15h22 qu'elle était inconsciente mais respirait normalement après LVA, couvert la victime, alerté le 18/15 à 15h23 et passé le relais au VSAV n° 04 à 15h34. Rédigez le Compte Rendu Secours complet (Fiche 13 — méthode QQOQCP, factuel, sans diagnostic médical, incluant remise en état matériel/hygiène).",
+  "redactionConfig": {
+    "titre": "Acte C (suite) — Compte Rendu d'Intervention Secours (QQOQCP — Fiche 13)",
+    "label": "Votre compte rendu factuel et horodaté (zéro diagnostic médical) *",
+    "placeholder": "Mardi à 15h20, zone de livraison, découverte d'un chauffeur (~50 ans) inconscient à 2 m d'un utilitaire en feu...",
+    "resultTitre": "Votre compte rendu Secours QQOQCP d'évaluation",
+    "competences": [
+      "c_a31_c5",
+      "c_a32_c1"
+    ],
+    "regexRules": [
+      "15\\s*h\\s*20|15:20|livraison|utilitaire|feu|carburant",
+      "d[eé]gagement|cheville|poignet|lva|respir|couvert",
+      "15|18|112|vsav|15\\s*h\\s*34|gant|hygi[eè]ne|trousse|r[eé]appro"
+    ]
+  },
+  "questions": [
+    {
+      "acte": "Acte A — Bilan circonstanciel & Cadre légal",
+      "enonce": "Face à cet utilitaire en flammes avec fuite de carburant et chauffeur inconscient à 2 m du capot, quel principe de protection et quel cadre légal guident votre action ?",
+      "competences": [
+        "c_a31_c1",
+        "c_a23_c3"
+      ],
+      "options": [
+        {
+          "texte": "Les 4 conditions du dégagement d'urgence sont réunies : je protège ma sécurité, fais alerter le 18/15 et réalise un dégagement d'urgence.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Maîtrise complète de la protection et du cadre juridique du sauveteur."
+        },
+        {
+          "texte": "Il est toujours interdit de toucher une victime d'accident de la route : je la laisse à 2 m du véhicule en feu jusqu'à l'arrivée des pompiers.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 03 (Dégagement d'urgence) & Art. 223-6 CP",
+          "feedback": "Veto vital : le dégagement d'urgence est justement l'exception qui prime lorsqu'un péril mortel imminent menace la victime."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Choix de la technique de dégagement d'urgence",
+      "enonce": "Le sol de la zone de livraison entre le chauffeur inconscient et le trottoir sûr est plat, lisse et dégagé de tout obstacle. Quelle technique est la plus rapide et la plus adaptée ?",
+      "competences": [
+        "c_a23_c3",
+        "c_a31_c3"
+      ],
+      "options": [
+        {
+          "texte": "Le soulever par un seul bras en le faisant pivoter sur le côté en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Technique non conforme et dangereuse pour la colonne vertébrale."
+        },
+        {
+          "texte": "La traction par les chevilles (chevilles saisies et élevées au niveau de mes genoux, traction rapide à reculons dans l'axe tête-cou-tronc jusqu'en zone sûre).",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Exact ! Sur sol plat et lisse sans obstacle, la traction par les chevilles est rapide et respecte l'axe du corps."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Maîtrise de soi & Gestion des témoins",
+      "enonce": "En zone sûre, des passants s'attroupent en criant et filment le chauffeur inconscient. Comment maintenez-vous votre maîtrise de soi et la sécurité de la scène ?",
+      "competences": [
+        "c_a31_c4",
+        "c_a31_c1"
+      ],
+      "options": [
+        {
+          "texte": "Voix calme, ferme et courtoise : j'éloigne les curieux à distance de sécurité, j'interdis de filmer et je missionne un témoin calme pour guider les secours à l'entrée.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Posture professionnelle exemplaire : le calme est contagieux et transforme un témoin en relais utile."
+        },
+        {
+          "texte": "Je crie sur les passants et j'arrache le smartphone des mains d'un curieux en abandonnant la victime pour rassurer les témoins présents autour de la scène avant de poursuivre le bilan.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Maîtrise de soi (A3.1 C4) & Atteinte aux biens",
+          "feedback": "Veto comportemental : perte de maîtrise et abandon de la victime."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Examen vital & LVA",
+      "enonce": "En zone sûre, vous n'observez aucune hémorragie externe et la victime ne répond ni aux questions ni aux ordres simples. Comment appréciez-vous sa respiration ?",
+      "competences": [
+        "c_a31_c3"
+      ],
+      "options": [
+        {
+          "texte": "Je mets un miroir devant son nez pendant 1 minute sans basculer la tête ni desserrer son col en estimant que le premier appel déjà passé rend inutile toute autre démarche immédiate.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Inefficace et dangereux : sans LVA, la langue obstrue les voies aériennes et 1 minute est beaucoup trop long."
+        },
+        {
+          "texte": "Je desserre son col/ceinture, place une main sur son front et 2–3 doigts sous la pointe OSSEUSE de son menton, bascule prudemment la tête en arrière, ouvre la bouche et regarde/écoute/sens la respiration pendant 10 secondes maximum.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Protocole LVA et examen respiratoire exactement conformes au Chapitre 05."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Alerte aux secours compétents (15 / 18 / 112)",
+      "enonce": "Quelles règles sont impératives lors de la transmission de votre alerte (18 / 15 / 112) pour ce véhicule en feu avec chauffeur inconscient ?",
+      "competences": [
+        "c_a31_c2"
+      ],
+      "options": [
+        {
+          "texte": "Communiquer : identité + n° de rappel, adresse exacte, nature, état précis, gestes faits — et NE JAMAIS RACCROCHER LE PREMIER.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Message d'alerte complet et conforme au Chapitre 04."
+        },
+        {
+          "texte": "Donner uniquement le nom de l'entreprise et raccrocher immédiatement pour ne pas perdre de temps en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 04 — Règle absolue : ne jamais raccrocher le premier",
+          "feedback": "Veto procédural : raccrocher le premier empêche les secours d'obtenir les précisions vitales."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Surveillance continue en attendant les secours",
+      "enonce": "La victime (origine traumatique : éjection d'un véhicule) est inconsciente et respire normalement. Comment la surveillez-vous jusqu'à l'arrivée des pompiers ?",
+      "competences": [
+        "c_a31_c3",
+        "c_a31_c4"
+      ],
+      "options": [
+        {
+          "texte": "Une fois l'appel passé, je m'éloigne discuter avec les témoins en attendant la sirène des pompiers en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Chap. 05 & 10 — Surveillance permanente obligatoire",
+          "feedback": "Veto vital : abandonner la surveillance empêche de détecter un passage en arrêt cardiaque ou un vomissement."
+        },
+        {
+          "texte": "Je la laisse sur le dos en surveillant en permanence sa respiration, je la couvre, je lui parle pour la rassurer, et si elle présente des gasps ou cesse de respirer, je rappelle le 15 et débute aussitôt la RCP + DAE.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Surveillance continue parfaitement conforme aux Chapitres 05, 10 et 11 !"
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Accueil & Renseignement des secours organisés (A3.1 C5)",
+      "enonce": "Les sapeurs-pompiers arrivent sur le site. Quelle attitude garantit un passage de relais efficace et conforme à la Fiche 13 ?",
+      "competences": [
+        "c_a31_c5"
+      ],
+      "options": [
+        {
+          "texte": "Les faire guider dès l'entrée jusqu'au lieu sûr, leur transmettre un bilan oral chronologique et strictement factuel sans poser de diagnostic médical, et signaler le véhicule en feu + fuite de carburant.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Accueil et transmission aux secours organisés irréprochables."
+        },
+        {
+          "texte": "Leur annoncer un diagnostic médical (« il a un traumatisme crânien avec hémorragie interne ») sans préciser l'heure ni le dégagement d'urgence effectué pour rassurer les témoins présents autour de la scène avant de poursuivre le bilan.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Non conforme (Fiche 13) : on ne pose jamais de diagnostic médical, on rapporte des faits horodatés."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Hygiène, Asepsie & Remise en conformité des matériels (A3.2 C1 & C2)",
+      "enonce": "Après le départ de l'ambulance, quels gestes d'hygiène et de remise en conformité devez-vous impérativement exécuter ?",
+      "competences": [
+        "c_a32_c1",
+        "c_a32_c2"
+      ],
+      "options": [
+        {
+          "texte": "Rien de particulier : il suffit de ranger la couverture utilisée dans la trousse et d'y ajouter une boîte d'aspirine pour la prochaine fois en estimant que le premier appel déjà passé rend inutile toute autre démarche immédiate.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Fiche 12 & A3.2 — Asepsie & Interdiction absolue de médicaments en trousse",
+          "feedback": "Veto hygiène & réglementation : matériel souillé non remplacé et ajout interdit de médicament."
+        },
+        {
+          "texte": "Retirer les gants EPI sans toucher leur face externe souillée, trier et évacuer les déchets en sac fermé, me laver soigneusement les mains, nettoyer/désinfecter le matériel réutilisable selon le protocole d'asepsie et réapprovisionner immédiatement la trousse.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Maîtrise complète de l'activité A3.2 (remise en conformité, tri des déchets et asepsie)."
+        }
+      ]
+    }
+  ]
+}

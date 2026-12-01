@@ -1,0 +1,56 @@
+{
+  "id": "f4-intrusion-perimetre",
+  "fonction": "f4",
+  "fonctionLabel": "Fonction 4 · Prévention & protection (Site industriel)",
+  "titre": "Intrusion / Violation de périmètre",
+  "duree": "4 heures",
+  "niveau": "Première BPMS · PCS Nuit",
+  "competencesCibles": [
+    "c_a41_c1",
+    "c_a41_c2",
+    "c_a41_c5",
+    "c_a41_c6",
+    "c_a42_c1",
+    "c_a43_c1",
+    "c_a43_c2",
+    "c_a43_c3",
+    "c_a12_c1",
+    "c_a12_c3"
+  ],
+  "etapes": [
+    {
+      "id": "briefing",
+      "type": "briefing",
+      "titre": "Contexte, Vidéo & Procédure"
+    },
+    {
+      "id": "intrusion_obs",
+      "type": "intrusion_obs",
+      "titre": "Localiser, Observer & Alerter"
+    },
+    {
+      "id": "ldvelh",
+      "type": "ldvelh",
+      "titre": "Aventure (LDVELH) : Nuit d'alerte"
+    },
+    {
+      "id": "mc_intrusion",
+      "type": "mc_intrusion",
+      "titre": "Main courante d'intrusion"
+    },
+    {
+      "id": "evaluation",
+      "type": "evaluation",
+      "titre": "Évaluation finale certificative"
+    },
+    {
+      "id": "fiche_e32",
+      "type": "fiche_activite_e32",
+      "titre": "Fiche d'activité (E32)"
+    }
+  ],
+  "ordre": 9,
+  "parcours": "premiere",
+  "parcoursLabel": "Palier 2 · Première — Consolidation & Situations complexes",
+  "objectifMetier": "APS · Intrusion & Vidéosurveillance"
+}

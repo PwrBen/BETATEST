@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Séquencier visuel — Malaise évolutif → PLS → RCP 30/2 &amp; DAE">
+  <rect width="900" height="540" fill="#f7f5f0"/>
+  <rect x="0" y="0" width="900" height="58" fill="#1a1a1a"/>
+  <rect x="0" y="55" width="900" height="3" fill="#2e6e3a"/>
+  <text x="24" y="29" font-family="Barlow Condensed,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#ffffff">Séquencier visuel — Malaise évolutif → PLS → RCP 30/2 &amp; DAE</text>
+  <text x="24" y="47" font-family="Barlow,Arial,sans-serif" font-size="12" fill="#cbd5e1">Victime assise consciente → Perte de connaissance (PLS) → Arrêt respiratoire (RCP/DAE) → SAMU</text>
+  <text x="876" y="34" text-anchor="end" font-family="Barlow Condensed,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#94a3b8">ARAGO SÉCURITÉ · SVG</text>
+  
+  <g>
+    <rect x="22" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="76" width="418" height="36" rx="4" fill="#2e6e3a"/>
+    <rect x="22" y="102" width="418" height="10" fill="#2e6e3a"/>
+    <text x="36" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">1. MALAISE CONSCIENT</text>
+    <text x="426" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">14h10</text>
+    
+    <rect x="36" y="130" width="88" height="102" rx="4" fill="#2e6e3a" opacity="0.08" stroke="#2e6e3a" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,181)">
+      <circle cx="0" cy="-12" r="9" fill="#2e6e3a"/>
+      <path d="M-16,18 Q0,2 16,18 Z" fill="#2e6e3a"/>
+      <circle cx="-22" cy="-6" r="6" fill="#2e6e3a" opacity="0.65"/>
+      <circle cx="22" cy="-6" r="6" fill="#2e6e3a" opacity="0.65"/>
+    </g>
+    <text x="140" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Bilan assis &amp; 1er appel 15 (Témoin)</text>
+    <text x="140" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">4 questions (âge, douleur/durée,</text><text x="140" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">antécédents, traitements), repos assis,</text><text x="140" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">0…</text>
+    <rect x="36" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2e6e3a">▶ Témoin appelle le 15, ne raccroche pas et revient confirmer</text>
+  </g>
+  <g>
+    <rect x="460" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="76" width="418" height="36" rx="4" fill="#2e6e3a"/>
+    <rect x="460" y="102" width="418" height="10" fill="#2e6e3a"/>
+    <text x="474" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">2. PERTE CONNAISSANCE</text>
+    <text x="864" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">14h13</text>
+    
+    <rect x="474" y="130" width="88" height="102" rx="4" fill="#2e6e3a" opacity="0.08" stroke="#2e6e3a" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,181)">
+          <path d="M0,-26 L24,-16 L20,8 Q0,26 0,26 Q0,26 -20,8 L-24,-16 Z" fill="#2e6e3a" opacity="0.16" stroke="#2e6e3a" stroke-width="3"/>
+          <path d="M-9,0 L-2,8 L11,-8" fill="none" stroke="#2e6e3a" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+    <text x="578" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">LVA (10 s) → Respire → PLS</text>
+    <text x="578" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Accompagner au sol, LVA, PLS en 6 temps</text><text x="578" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">(jambe 90°, bouche ouverte), couverture</text><text x="578" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">dorée…</text>
+    <rect x="474" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2e6e3a">▶ Surveiller en permanence la respiration (main sur ventre/thorax)</text>
+  </g>
+  <g>
+    <rect x="22" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="306" width="418" height="36" rx="4" fill="#2e6e3a"/>
+    <rect x="22" y="332" width="418" height="10" fill="#2e6e3a"/>
+    <text x="36" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">3. ARRÊT CARDIAQUE</text>
+    <text x="426" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">14h16</text>
+    
+    <rect x="36" y="360" width="88" height="102" rx="4" fill="#2e6e3a" opacity="0.08" stroke="#2e6e3a" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,411)">
+          <path d="M0,22 C-26,4 -28,-16 -12,-20 C-4,-22 0,-14 0,-14 C0,-14 4,-22 12,-20 C28,-16 26,4 0,22 Z" fill="#2e6e3a" opacity="0.2" stroke="#2e6e3a" stroke-width="3"/>
+          <polyline points="-14,0 -5,0 -1,-9 4,9 8,0 15,0" fill="none" stroke="#2e6e3a" stroke-width="2.8" stroke-linecap="round"/>
+        </g>
+    <text x="140" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Ne respire plus → RCP &amp; DAE</text>
+    <text x="140" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Plan dur, témoin → DAE + 2e appel 15</text><text x="140" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">(aggravation), RCP 30/2 (5–6 cm,</text><text x="140" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">100–120/min).</text>
+    <rect x="36" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2e6e3a">▶ DAE peau nue/sèche (8 cm pacemaker) · Reprendre RCP après choc</text>
+  </g>
+  <g>
+    <rect x="460" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="306" width="418" height="36" rx="4" fill="#2e6e3a"/>
+    <rect x="460" y="332" width="418" height="10" fill="#2e6e3a"/>
+    <text x="474" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">4. RELAIS SAMU</text>
+    <text x="864" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">14h24</text>
+    
+    <rect x="474" y="360" width="88" height="102" rx="4" fill="#2e6e3a" opacity="0.08" stroke="#2e6e3a" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,411)">
+          <rect x="-13" y="-12" width="26" height="36" rx="4" fill="#2e6e3a" opacity="0.16" stroke="#2e6e3a" stroke-width="2.5"/>
+          <line x1="7" y1="-12" x2="7" y2="-28" stroke="#2e6e3a" stroke-width="3"/>
+          <rect x="-8" y="-6" width="16" height="10" fill="#2e6e3a"/>
+          <path d="M16,-20 Q26,-12 16,-4" fill="none" stroke="#2e6e3a" stroke-width="2.5"/>
+          <path d="M22,-25 Q35,-12 22,1" fill="none" stroke="#2e6e3a" stroke-width="2"/>
+        </g>
+    <text x="578" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Guidage, Relais &amp; Reconditionnement</text>
+    <text x="578" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Poursuivre jusqu&#x27;à « On prend le relais</text><text x="578" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">! », bilan factuel horodaté, remplacer</text><text x="578" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">électrodes…</text>
+    <rect x="474" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2e6e3a">▶ Compte rendu QQOQCP (Fiche 13) sans diagnostic médical</text>
+  </g>
+</svg>

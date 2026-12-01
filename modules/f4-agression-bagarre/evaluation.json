@@ -1,0 +1,256 @@
+{
+  "titre": "Évaluation finale — Gestion complète d'une rixe en centre commercial",
+  "scenario": "Dimanche, 16h15, galerie commerciale très fréquentée (accès Porte Est). Vous patrouillez au niveau 1 près du cinéma lorsqu'une rixe éclate entre 3 individus devant une dizaine de familles. Un individu est projeté contre une vitrine (bris de verre, coupure saignante à l'avant-bras). L'un des agresseurs brandit brièvement une barre métallique avant de prendre la fuite vers la sortie Est quand les sirènes approchent. Répondez aux 8 questions certificatives puis rédigez votre message radio d'alerte.",
+  "redactionConsigne": "Rédigez le message radio d'urgence que vous transmettez au PCS au moment où la rixe éclate avec la barre métallique (indicatif, localisation précise, nature, nombre de protagonistes, arme/blessé, demande de renfort et accusé de réception).",
+  "redactionConfig": {
+    "titre": "Acte C (suite) — Message radio d'urgence au PCS",
+    "label": "Votre transmission radio opérationnelle (courte, structurée, factuelle) *",
+    "placeholder": "PCS de Delta 1, je suis niveau 1 devant le cinéma, je vois une rixe à 3 protagonistes avec barre métallique (arme par destination)... Parlez ! (Règle n°1 : jamais de nom patronymique à la radio)",
+    "resultTitre": "Votre message radio d'évaluation",
+    "competences": [
+      "c_a41_c4",
+      "c_a43_c1"
+    ],
+    "regexRules": [
+      "pcs|agent|indicatif|renfort",
+      "niveau\\s*1|cin[eé]ma|porte\\s*est|galerie",
+      "3|trois|barre|arme|bless[eé]|sang"
+    ]
+  },
+  "questions": [
+    {
+      "acte": "Acte A — Protection immédiate & Ordre des priorités",
+      "enonce": "Au moment où la rixe éclate devant la dizaine de familles, quel est l'enchaînement prioritaire conforme à la procédure ?",
+      "competences": [
+        "c_a42_c1",
+        "c_a31_c1",
+        "c_a43_c2"
+      ],
+      "options": [
+        {
+          "texte": "1) Soigner immédiatement la coupure au bras pendant que l'homme à la barre métallique est encore présent.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "A3.1 C1 — Sécurité du sauveteur avant les soins",
+          "feedback": "Faute critique de sécurité : on ne prodigue jamais de soins sous la menace directe d'un agresseur armé."
+        },
+        {
+          "texte": "1) Filmer la bagarre avec son téléphone pour avoir des preuves → 2) Appeler le 17 → 3) Éloigner les familles.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Ordre dangereux : la mise à l'abri des familles est toujours la priorité n°1."
+        },
+        {
+          "texte": "1) Éloigner immédiatement les familles (périmètre min. 5 m vers zone sûre) → 2) Demander du renfort radio au PCS → 3) Alerter la police (17/112) et les secours (15/18).",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Enchaînement parfaitement conforme à la Phase 1."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Transmission radio réglementaire",
+      "enonce": "Quelle information est indispensable dans votre appel radio de renfort pour éviter d'exposer vos collègues arrivant sur zone ?",
+      "competences": [
+        "c_a41_c4",
+        "c_a43_c1"
+      ],
+      "options": [
+        {
+          "texte": "La présence confirmée d'une arme, la localisation exacte, le nombre de protagonistes (3) et l'existence d'un blessé.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Transmission complète et vitale pour la sécurité des renforts et l'engagement du 17/15."
+        },
+        {
+          "texte": "Dire simplement « Venez vite au cinéma, ça chauffe ! » pour gagner du temps en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Message inexploitable et dangereux : les collègues arrivent à l'aveugle sans connaître le risque d'arme."
+        },
+        {
+          "texte": "Uniquement le nom du magasin de cinéma et le nombre de clients curieux pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "points": 1,
+          "vetoJuridique": false,
+          "feedback": "Incomplet : l'absence d'indication sur le nombre d'auteurs et l'arme compromet la sécurité."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Décision face à une arme par destination",
+      "enonce": "L'agresseur brandit la barre métallique dans votre direction. Quelle décision appliquez-vous ?",
+      "competences": [
+        "c_a42_c1",
+        "c_a12_c4",
+        "c_a43_c2"
+      ],
+      "options": [
+        {
+          "texte": "J'utilise une technique d'immobilisation pour lui prendre la barre métallique puisqu'il ne s'agit pas d'une arme à feu pour éviter une escalade devant les usagers et clore la vacation sans retard de relève, en estimant que cette gestion interne évite de mobiliser les secours et la direction du site.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Phase 2 — Non-intervention absolue en présence d'arme",
+          "feedback": "Faute critique (veto) : une barre métallique est une arme par destination au sens de l'Art. 132-75 CP (danger létal). Aucune intervention physique ne doit être tentée."
+        },
+        {
+          "texte": "Je n'interviens pas physiquement : je maintiens une grande distance de sécurité, je fais évacuer/confiner les familles à l'abri, j'observe l'agresseur et sa direction de fuite, et je renseigne en direct le PCS et le 17.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Décision exemplaire conforme à la procédure « Arme présente »."
+        },
+        {
+          "texte": "Je me place entre l'homme armé et la vitrine brisée pour protéger le commerce.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 122-5 al. 2 CP (Vie humaine toujours supérieure aux biens)",
+          "feedback": "Faute grave : l'intégrité physique prime toujours sur les biens matériels."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Posture & Gestion de tension",
+      "enonce": "Alors que l'agresseur a fui, un témoin paniqué vous crie dessus en vous reprochant de ne pas avoir couru après l'agresseur dehors. Comment gérez-vous cette tension ?",
+      "competences": [
+        "c_a42_c2",
+        "c_a12_c4"
+      ],
+      "options": [
+        {
+          "texte": "Je m'emporte et je lui réponds que ce n'est pas lui qui risquait un coup de barre de fer.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Perte de maîtrise de soi aggravant le climat anxiogène."
+        },
+        {
+          "texte": "Je décide finalement de sortir sur le parking pour courir après l'agresseur armé.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. L613-1 CSI (Limite des lieux) & Art. 132-75 CP (Arme par destination)",
+          "feedback": "Faute grave : sortie du site, abandon de la victime blessée et exposition à un agresseur armé."
+        },
+        {
+          "texte": "Je garde un ton calme, posé et rassurant : « Je comprends votre inquiétude. Ma priorité est de sécuriser les personnes ici et de secourir le blessé.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Excellente maîtrise comportementale et pédagogie professionnelle en situation de stress."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Légitime défense (Cadre légal)",
+      "enonce": "Quelles sont les conditions cumulatives qui autorisent juridiquement l'intervention physique en légitime défense (Art. 122-5 al. 1 CP) ?",
+      "competences": [
+        "c_a12_c4",
+        "c_a43_c2"
+      ],
+      "options": [
+        {
+          "texte": "Une atteinte injustifiée envers soi-même ou autrui, une défense simultanée, nécessaire et strictement proportionnée à la gravité de l'attaque.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Définition juridique exacte de l'Art. 122-5 al. 1 CP. Rappel : l'appréhension en flagrance relève de l'Art. 73 CPP / L1511-1 CPP (2029) et l'entrave éventuelle de l'Art. 803 / L1121-3 CPP (2029)."
+        },
+        {
+          "texte": "Avoir été insulté verbalement et posséder sa carte professionnelle CNAPS afin de régler l'incident rapidement en interne sans mobiliser inutilement les autorités.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 122-5 al. 1 CP — Proportionnalité",
+          "feedback": "Faute grave : une insulte verbale ne justifie jamais le recours à la force physique."
+        },
+        {
+          "texte": "Être plus fort physiquement que l'agresseur, même après qu'il a pris la fuite en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 122-5 al. 1 CP — Simultanéité",
+          "feedback": "Faute grave : lorsque l'agresseur fuit, l'atteinte n'est plus actuelle ; il n'y a plus légitime défense."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Secours à victime & Alerte 15/18",
+      "enonce": "La zone est désormais sécurisée et l'agresseur a quitté les lieux. La victime présente une coupure saignante à l'avant-bras. Quelle conduite adoptez-vous ?",
+      "competences": [
+        "c_a31_c1",
+        "c_a31_c2",
+        "c_a13_c3"
+      ],
+      "options": [
+        {
+          "texte": "Je lui donne un mouchoir et je lui demande d'aller seule aux urgences pour ne pas bloquer la galerie en considérant que la rapidité d'exécution prime sur le formalisme habituel du PCS, tout en pensant que les images du poste suffiront à couvrir la procédure en cas de contrôle.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Manquement grave à l'assistance à victime et risque d'aggravation (malaise, hémorragie)."
+        },
+        {
+          "texte": "Je mets des gants (hygiène), j'évalue l'état de la victime, j'alerte le 15/18 avec bilan + porte d'accès Est, j'applique les gestes de secours adaptés et je rassure la victime jusqu'à l'arrivée des secours.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Chronologie SST du manuel (Chap. 10) respectée : Bilan circonstanciel (EPI/gants) → Bilan d'urgence vitale → Gestes SST → Alerte 15/112 → Guidage secours → Surveillance continue."
+        },
+        {
+          "texte": "J'attends la fin de l'audition des 10 témoins avant d'appeler le 15.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Erreur de priorité : dès que la zone est sûre, les soins aux victimes passent avant les formalités."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Préservation des traces et indices",
+      "enonce": "La vitrine est brisée, la barre métallique a été abandonnée près de la sortie Est et des gouttes de sang sont visibles au sol. Que faites-vous avant l'arrivée des OPJ ?",
+      "competences": [
+        "c_a43_c3"
+      ],
+      "options": [
+        {
+          "texte": "Je ramasse la barre métallique à mains nues pour la ranger au PCS afin que personne ne la prenne pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029) — Altération d'indices",
+          "feedback": "Faute grave : toucher l'arme à mains nues détruit les empreintes/ADN et altère une pièce à conviction."
+        },
+        {
+          "texte": "Je demande à l'agent d'entretien de balayer le verre et le sang pour éviter qu'un client ne glisse en estimant que les enregistrements du site suffiront à justifier votre décision a posteriori.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Destruction de preuves : il faut interdire l'accès à la zone par balisage, pas la nettoyer."
+        },
+        {
+          "texte": "J'étends le périmètre de sécurité pour englober la barre métallique et les traces de sang, j'interdis tout accès/nettoyage et je fais isoler immédiatement les caméras couvrant le niveau 1 et la sortie Est.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Mesures conservatoires irréprochables garantissant l'exploitabilité judiciaire complète."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Gestion des témoins & Coordination police",
+      "enonce": "Trois témoins directs acceptent de témoigner. Quelle pratique respecte à la fois la procédure et la protection des données personnelles (RGPD) ?",
+      "competences": [
+        "c_a13_c3",
+        "c_a43_c3"
+      ],
+      "options": [
+        {
+          "texte": "Relever leurs coordonnées complètes et leur position exacte sur une fiche réservée aux OPJ, les installer en zone calme et les mettre en relation dès l'arrivée de la police.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Parfait : efficacité d'enquête, protection de la confidentialité et coordination fluide avec les OPJ."
+        },
+        {
+          "texte": "Prendre en photo leurs cartes d'identité avec mon téléphone personnel et les partager sur le groupe messagerie de l'équipe en estimant que les enregistrements du site suffiront à justifier votre décision a posteriori.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "RGPD & Confidentialité professionnelle",
+          "feedback": "Faute grave : collecte illégale de pièces d'identité sur matériel personnel."
+        },
+        {
+          "texte": "Les laisser partir sans prendre leurs coordonnées puisqu'on a déjà les caméras afin de régler l'incident rapidement en interne sans mobiliser inutilement les autorités, en estimant que cette gestion interne évite de mobiliser les secours et la direction du site.",
+          "points": 1,
+          "vetoJuridique": false,
+          "feedback": "Insuffisant : les témoignages directs apportent des éléments sonores et de contexte absents des caméras."
+        }
+      ]
+    }
+  ]
+}

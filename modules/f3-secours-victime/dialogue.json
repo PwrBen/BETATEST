@@ -1,0 +1,260 @@
+{
+  "titre": "Urgence à l'atelier technique — Protection, Dégagement d'urgence et Surveillance",
+  "intro": "10h12, lors de votre ronde sur le site (indicatif Echo 2), une alerte survient à l'atelier technique : un technicien gît inconscient près d'un départ de feu non contrôlable. Prenez les décisions les plus sûres paragraphe par paragraphe (§) pour mener le dégagement d'urgence, surveiller la victime jusqu'aux secours et générer votre Fiche de Procédure imprimable.",
+  "jauge1Label": "Sécurité & Protection (360°)",
+  "jauge2Label": "Gestes PSC / SST & Surveillance",
+  "startNode": "p1",
+  "criteresAutoEval": [
+    {
+      "code": "A3.1 C1 / A2.3 C3",
+      "label": "Protéger la zone, vérifier les 4 conditions du dégagement d'urgence et choisir la technique adaptée au sol"
+    },
+    {
+      "code": "A3.1 C2 / A3.1 C3 / A3.1 C4 / A3.1 C5",
+      "label": "Alerter sans raccrocher, surveiller (détecter les gasps), guider les secours et respecter l'asepsie/réapprovisionnement"
+    }
+  ],
+  "nodes": {
+    "p1": {
+      "num": 1,
+      "phase": "P — PROTÉGER · Bilan circonstanciel 360° (10h12)",
+      "titre": "Victime inconsciente dans un atelier en feu — Décision immédiate",
+      "texte": "En ouvrant la porte (non chaude) de l'atelier technique, vous réalisez un balayage à 360° : un fût de solvant percé s'enflamme à 4 mètres, les flammes grossissent vite (non contrôlables par un seul extincteur) et une fumée commence à envahir le plafond. À 2 mètres de l'entrée, sur un sol encombré de gravats et devant deux marches menant au couloir sain, un technicien (M. Martin, 42 ans) gît inconscient. Quelle est votre décision immédiate ?",
+      "choix": [
+        {
+          "texte": "Vous restez dans l'atelier enfumé pendant 3 minutes pour examiner tranquillement ses fractures et rédiger vos notes avant de le bouger.",
+          "next": "p_veto_rester",
+          "etapeProcedure": "Maintien du sauveteur et de la victime dans une zone en incendie.",
+          "statut": "veto",
+          "deltaJ1": -80,
+          "deltaJ2": -40,
+          "referenceLegale": "Chap. 03 — Règle d'or : Un sauveteur blessé ne sauve plus personne",
+          "feedback": "Veto sécurité absolu : ne jamais rester dans une zone où un péril vital imminent progresse !"
+        },
+        {
+          "texte": "Vous enfilez vos gants EPI, lancez l'alerte radio au PC et constatez que les 4 conditions du dégagement d'urgence sont réunies : vous décidez un dégagement d'urgence immédiat vers le couloir sain.",
+          "next": "p2",
+          "etapeProcedure": "PROTÉGER (Bilan 360°) : mettre ses gants EPI, alerter le PC (18/15), vérifier les 4 conditions cumulatives (danger réel, immédiat, non contrôlable, victime incapable) et engager un dégagement d'urgence.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 03 (Protection & Dégagement d'urgence) · Art. 223-6 & 122-7 CP",
+          "feedback": "Analyse lucide et rapide : la victime est soustraite au danger mortel en toute légalité (Art. 122-7 CP)."
+        }
+      ]
+    },
+    "p2": {
+      "num": 2,
+      "phase": "P — DÉGAGEMENT D'URGENCE · Choix de la technique",
+      "titre": "Franchir les gravats et les 2 marches en sécurité",
+      "texte": "Le sol entre la victime et la sortie du couloir est jonché de débris/gravats et comporte deux marches d'escalier. Quelle technique de dégagement d'urgence employez-vous pour sortir M. Martin sans lui cogner la tête ?",
+      "choix": [
+        {
+          "texte": "La TRACTION PAR LES POIGNETS : vous l'asseyez, passez vos bras sous ses aisselles, saisissez ses poignets croisés sur sa poitrine et reculez dans l'axe tête-cou-tronc en calant sa tête contre vous jusqu'au couloir sûr.",
+          "next": "p3",
+          "etapeProcedure": "Réaliser un dégagement d'urgence par traction aux poignets / sous les aisselles (adapté aux gravats et marches) dans l'axe tête-cou-tronc vers une zone sûre, puis fermer la porte.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 03 — Technique traction par les poignets / aisselles (A2.3 C3)",
+          "feedback": "Geste technique parfait ! La tête de M. Martin est protégée sur les marches et le feu est compartimenté derrière la porte fermée."
+        },
+        {
+          "texte": "La traction par les chevilles sur les gravats et les deux marches en laissant sa tête cogner les arêtes des marches en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site, tout en supposant que le premier appel suffit largement à déclencher les secours adaptés.",
+          "next": "p2_mauvaise_tech",
+          "etapeProcedure": "Traction par les chevilles inadaptée sur sol encombré avec marches.",
+          "statut": "warn",
+          "deltaJ1": -15,
+          "deltaJ2": -30,
+          "referenceLegale": "Chap. 03 — Choix technique (Chevilles = sol plat/lisse uniquement)",
+          "feedback": "Mauvais choix technique : la traction par les chevilles est réservée aux sols plats et lisses sans obstacle."
+        }
+      ]
+    },
+    "p2_mauvaise_tech": {
+      "num": 3,
+      "phase": "Conséquence · Technique inadaptée",
+      "titre": "Adaptation immédiate avant les marches",
+      "tone": "warn",
+      "texte": "Dès le premier mètre, vous voyez que les gravats et les marches risquent de blesser gravement l'arrière du crâne de la victime. Vous changez aussitôt de prise !",
+      "choix": [
+        {
+          "texte": "Passer en traction par les poignets / sous les aisselles en calant sa tête contre votre torse dans l'axe tête-cou-tronc jusqu'au couloir sûr.",
+          "next": "p3",
+          "etapeProcedure": "Adapter le dégagement par traction aux poignets / sous les aisselles dans l'axe pour franchir les obstacles.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 03 — Traction poignets/aisselles",
+          "feedback": "Bonne adaptation : la victime est maintenant en sécurité dans le couloir."
+        }
+      ]
+    },
+    "p3": {
+      "num": 4,
+      "phase": "E — EXAMINER · Protection des témoins & Bilan vital (10h13)",
+      "titre": "Zone sûre atteinte — Curieux qui filment & Bilan d'urgence vitale",
+      "texte": "Vous êtes dans le couloir sain (zone isolée). Cinq collègues curieux s'attroupent et deux sortent leur téléphone pour filmer. Vous n'observez aucun saignement abondant sur M. Martin. Comment gérez-vous à la fois les témoins et l'examen vital ?",
+      "choix": [
+        {
+          "texte": "Vous appuyez fortement avec vos doigts sur les parties molles de sa gorge sous le menton pour ouvrir sa bouche.",
+          "next": "p_veto_lva",
+          "etapeProcedure": "Pression sur les parties molles de la gorge lors de la LVA.",
+          "statut": "veto",
+          "deltaJ1": -10,
+          "deltaJ2": -60,
+          "referenceLegale": "Chap. 05 — LVA : doigts uniquement sur la pointe OSSEUSE du menton",
+          "feedback": "Veto technique : appuyer sur les parties molles du cou écrase la trachée et bouche la respiration !"
+        },
+        {
+          "texte": "Vous gardez votre sang-froid, faites reculer les curieux à 5 m en interdisant de filmer (dignité), désignez un témoin calme pour aller ouvrir et guider les secours au portail Nord.",
+          "next": "p4",
+          "etapeProcedure": "Éloigner les curieux (5 m, interdire de filmer), envoyer un guide au portail, puis réaliser le bilan vital : conscience → LVA (pointe osseuse du menton) → appréciation de la respiration sur 10 s max.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 01 & 05 — Maîtrise de soi, Dignité & Examen vital (A3.1 C3/C4)",
+          "feedback": "Maîtrise remarquable ! M. Martin est inconscient, mais sa poitrine se soulève régulièrement sur 10 secondes : il respire."
+        }
+      ]
+    },
+    "p4": {
+      "num": 5,
+      "phase": "A & S — ALERTER & SURVEILLER (10h14)",
+      "titre": "Victime inconsciente qui respire — Alerte 15/18 & Surveillance",
+      "texte": "M. Martin est inconscient mais respire normalement (événement potentiellement traumatique suite à chute/dégagement). Il fait frais dans le couloir. Comment organisez-vous l'alerte et la surveillance en attendant les secours ?",
+      "choix": [
+        {
+          "texte": "Vous appelez le 15 / 112 en haut-parleur SANS JAMAIS raccrocher le premier ; vous laissez la victime sur le dos en maintenant la surveillance continue de la respiration et vous la couvrez avec une couverture de survie tout en lui parlant.",
+          "next": "p5",
+          "etapeProcedure": "Alerter le 15/112 (bilan précis, sans jamais raccrocher le premier), maintenir la surveillance respiratoire continue (dos + LVA si origine traumatique/inconnue, ou PLS si non traumatique/vomissement) et couvrir face dorée dehors.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 04, 05 & 10 — Alerte, Surveillance & Couverture de survie (Fiche 12)",
+          "feedback": "Prise en charge et surveillance irréprochables !"
+        },
+        {
+          "texte": "Vous raccrochez vite dès que vous avez donné le nom de la rue, laissez la victime découverte et lui donnez un verre d'eau sucrée dans la bouche pour la réveiller pour rassurer les témoins présents autour de la scène avant de poursuivre le bilan.",
+          "next": "p_veto_boire",
+          "etapeProcedure": "Alerte raccrochée prématurément et liquide versé dans la bouche d'une victime inconsciente.",
+          "statut": "veto",
+          "deltaJ1": -20,
+          "deltaJ2": -75,
+          "referenceLegale": "Chap. 04 & 10 — Ne jamais raccrocher le premier ; jamais rien par la bouche sur un inconscient",
+          "feedback": "Veto vital : verser un liquide dans la bouche d'une victime inconsciente provoque une noyade pulmonaire !"
+        }
+      ]
+    },
+    "p5": {
+      "num": 6,
+      "phase": "S — SURVEILLANCE · Aggravation en attendant les secours (10h18)",
+      "titre": "Soudain, la respiration change : apparition de « gasps » !",
+      "texte": "Quatre minutes plus tard, pendant votre surveillance permanente, la respiration régulière de M. Martin s'arrête : il ouvre lentement la bouche de façon saccadée et bruyante comme un poisson hors de l'eau (« gasps »), puis sa poitrine reste immobile. Quelle est votre réaction immédiate ?",
+      "choix": [
+        {
+          "texte": "Vous pensez que ces bruits saccadés prouvent qu'il respire encore et vous attendez simplement l'arrivée des pompiers sans masser en estimant que le premier appel déjà passé rend inutile toute autre démarche immédiate.",
+          "next": "p_veto_gasps",
+          "etapeProcedure": "Confusion entre gasps agoniques et respiration normale.",
+          "statut": "veto",
+          "deltaJ1": -10,
+          "deltaJ2": -85,
+          "referenceLegale": "Chap. 11 — Un gasp n'est PAS une respiration normale",
+          "feedback": "Veto vital : chaque minute sans massage cardiaque fait chuter les chances de survie de 10 %."
+        },
+        {
+          "texte": "Vous identifiez immédiatement le piège des GASPS = ARRÊT CARDIAQUE ! Vous faites rappeler le 15 pour signaler l'aggravation, réclamez le DAE du site et débutez sans délai la RCP sur plan dur jusqu'à la pose du DAE ou la relève des secours.",
+          "next": "p6",
+          "etapeProcedure": "Pendant la surveillance : détecter l'aggravation (gasps = arrêt cardiaque), rappeler le 15, réclamer le DAE et débuter immédiatement la RCP (30/2, 5–6 cm, 100–120/min).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 05 & 11 — Surveillance continue, Piège des gasps & RCP / DAE",
+          "feedback": "Réactivité vitale exemplaire ! Grâce à votre surveillance continue, l'arrêt cardiaque est traité dès la première seconde."
+        }
+      ]
+    },
+    "p6": {
+      "num": 7,
+      "phase": "Relais Secours, Hygiène & Remise en conformité (10h24)",
+      "titre": "Arrivée du SAMU / Pompiers — Passage de relais & Protocole d'asepsie",
+      "texte": "Guidée par votre collègue depuis le portail Nord, l'équipe des Sapeurs-Pompiers / SAMU arrive à 10h24 et prend le relais de la RCP/DAE. Comment assurez-vous le passage de relais, la remise en conformité du matériel et l'hygiène (A3.1 C5, A3.2 C1 & C2) ?",
+      "choix": [
+        {
+          "texte": "Vous transmettez un bilan oral factuel et horodaté, vous retirez vos gants sans toucher la face externe, lavez vos mains/GHA, désinfectez/réapprovisionnez la trousse de secours et rédigez le compte rendu QQOQCP (Fiche 13).",
+          "next": "p_fin_ok",
+          "etapeProcedure": "Renseigner factuellement les secours organisés (sans diagnostic médical), assurer l'asepsie (retrait gants, sac déchets, lavage mains/GHA), réapprovisionner le matériel (A3.2) et rédiger le compte rendu QQOQCP.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 03, Fiches 12 & 13 — Relais secours (A3.1 C5) & Asepsie/Matériel (A3.2)",
+          "feedback": "Intervention secouriste maîtrisée du premier au dernier maillon !"
+        },
+        {
+          "texte": "Vous jetez vos gants souillés dans une corbeille de bureau ouverte, ne vous lavez pas les mains et annoncez aux pompiers : « Il a fait un infarctus grave, je lui ai donné de l'aspirine ».",
+          "next": "p_veto_hygiene",
+          "etapeProcedure": "Non-respect de l'asepsie, diagnostic médical abusif et administration illégale de médicament.",
+          "statut": "veto",
+          "deltaJ1": -45,
+          "deltaJ2": -60,
+          "referenceLegale": "Fiches 12 & 13 — Asepsie, Tri déchets & Interdiction médicaments / diagnostic",
+          "feedback": "Veto professionnel : manquement grave aux règles d'hygiène et dépassement de compétence médicale."
+        }
+      ]
+    },
+    "p_veto_rester": {
+      "num": 8,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité absolu",
+      "titre": "Sur-accident — Intoxication dans la zone en feu",
+      "texte": "En restant dans l'atelier enfumé sans évacuer immédiatement la victime, vous êtes intoxiqué par les fumées et devenez une seconde victime.",
+      "bilan": "Face à un danger réel, immédiat et non contrôlable menaçant une victime incapable de bouger : dégagement d'urgence immédiat vers un lieu sûr."
+    },
+    "p_veto_lva": {
+      "num": 9,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto technique LVA",
+      "titre": "Compression de la trachée lors de la LVA",
+      "texte": "Appuyer sous les parties molles du cou comprime les voies aériennes au lieu de les ouvrir.",
+      "bilan": "Pour la LVA, placez toujours 2 à 3 doigts exclusivement sous la pointe OSSEUSE du menton et l'autre main sur le front."
+    },
+    "p_veto_boire": {
+      "num": 10,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto vital",
+      "titre": "Fausse route sur victime inconsciente & Alerte rompue",
+      "texte": "On ne donne jamais rien à boire ni à manger à une victime inconsciente (risque de noyade pulmonaire) et on ne raccroche jamais avant l'autorisation de l'opérateur du 15/112.",
+      "bilan": "Maintenez la ligne jusqu'à l'accord du régulateur et protégez la victime du froid sans jamais rien administrer par la bouche."
+    },
+    "p_veto_gasps": {
+      "num": 11,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto vital (Arrêt cardiaque)",
+      "titre": "Arrêt cardiaque non traité (Piège des gasps)",
+      "texte": "Les gasps sont des mouvements réflexes agoniques d'un arrêt cardiaque. Ne pas débuter la RCP fait perdre des minutes irréversibles au cerveau.",
+      "bilan": "Surveillance active = détecter immédiatement toute aggravation (gasps / arrêt respiratoire) → rappeler le 15, demander le DAE et débuter la RCP 30/2."
+    },
+    "p_veto_hygiene": {
+      "num": 12,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto hygiène & cadre légal",
+      "titre": "Faute d'asepsie et exercice illégal de la médecine",
+      "texte": "Un secouriste n'administre jamais de médicament de sa propre initiative, ne pose aucun diagnostic médical et respecte rigoureusement le retrait des gants, le tri des déchets et le lavage des mains.",
+      "bilan": "Fiche 12 & 13 : transmettez uniquement des faits horodatés, respectez l'asepsie et réapprovisionnez immédiatement la trousse."
+    },
+    "p_fin_ok": {
+      "num": 13,
+      "isEnd": true,
+      "endType": "success",
+      "phase": "Mission Secours à Personne accomplie",
+      "titre": "Victime dégagée, surveillée et prise en charge par les secours organisés",
+      "texte": "Le médecin du SAMU salue votre dégagement d'urgence propre dans l'axe, votre surveillance continue qui a permis de réagir dès les premiers gasps, la clarté de votre bilan factuel et votre remise en conformité du matériel.",
+      "bilan": "Votre Fiche de Procédure « Prévention, Protection, Dégagement d'urgence & Surveillance » est prête ci-dessous."
+    }
+  }
+}

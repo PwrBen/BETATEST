@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Séquencier visuel — Protection, Dégagement d&#x27;urgence &amp; Surveillance">
+  <rect width="900" height="540" fill="#f7f5f0"/>
+  <rect x="0" y="0" width="900" height="58" fill="#1a1a1a"/>
+  <rect x="0" y="55" width="900" height="3" fill="#2e6e3a"/>
+  <text x="24" y="29" font-family="Barlow Condensed,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#ffffff">Séquencier visuel — Protection, Dégagement d&#x27;urgence &amp; Surveillance</text>
+  <text x="24" y="47" font-family="Barlow,Arial,sans-serif" font-size="12" fill="#cbd5e1">Bilan 360° (Supprimer/Isoler/Soustraire) → Chevilles / Poignets → P-E-A-S → Asepsie</text>
+  <text x="876" y="34" text-anchor="end" font-family="Barlow Condensed,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#94a3b8">ARAGO SÉCURITÉ · SVG</text>
+  
+  <g>
+    <rect x="22" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="76" width="418" height="36" rx="4" fill="#2e6e3a"/>
+    <rect x="22" y="102" width="418" height="10" fill="#2e6e3a"/>
+    <text x="36" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">1. PROTÉGER (360°)</text>
+    <text x="426" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">10h12</text>
+    
+    <rect x="36" y="130" width="88" height="102" rx="4" fill="#2e6e3a" opacity="0.08" stroke="#2e6e3a" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,181)">
+          <path d="M0,-26 L24,-16 L20,8 Q0,26 0,26 Q0,26 -20,8 L-24,-16 Z" fill="#2e6e3a" opacity="0.16" stroke="#2e6e3a" stroke-width="3"/>
+          <path d="M-9,0 L-2,8 L11,-8" fill="none" stroke="#2e6e3a" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+    <text x="140" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Supprimer → Isoler → Soustraire</text>
+    <text x="140" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Se protéger d&#x27;abord (gants EPI, coupure</text><text x="140" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">courant, balisage). Art. 223-6 &amp; 122-7</text><text x="140" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">CP.</text>
+    <rect x="36" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2e6e3a">▶ Un sauveteur blessé ne sauve plus personne</text>
+  </g>
+  <g>
+    <rect x="460" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="76" width="418" height="36" rx="4" fill="#2e6e3a"/>
+    <rect x="460" y="102" width="418" height="10" fill="#2e6e3a"/>
+    <text x="474" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">2. DÉGAGEMENT</text>
+    <text x="864" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">10h12</text>
+    
+    <rect x="474" y="130" width="88" height="102" rx="4" fill="#2e6e3a" opacity="0.08" stroke="#2e6e3a" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,181)">
+          <polygon points="0,-25 28,22 -28,22" fill="#2e6e3a" opacity="0.18" stroke="#2e6e3a" stroke-width="3"/>
+          <line x1="0" y1="-10" x2="0" y2="7" stroke="#2e6e3a" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="0" cy="15" r="2.8" fill="#2e6e3a"/>
+        </g>
+    <text x="578" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">4 conditions &amp; Axe tête-cou-tronc</text>
+    <text x="578" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Danger réel, immédiat, non contrôlable,</text><text x="578" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">victime incapable : Chevilles (plat) /</text><text x="578" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Poignets…</text>
+    <rect x="474" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2e6e3a">▶ Exception ultime : jamais de déplacement sans danger vital</text>
+  </g>
+  <g>
+    <rect x="22" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="306" width="418" height="36" rx="4" fill="#2e6e3a"/>
+    <rect x="22" y="332" width="418" height="10" fill="#2e6e3a"/>
+    <text x="36" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">3. EXAMEN &amp; ALERTE</text>
+    <text x="426" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">10h13</text>
+    
+    <rect x="36" y="360" width="88" height="102" rx="4" fill="#2e6e3a" opacity="0.08" stroke="#2e6e3a" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,411)">
+          <path d="M0,22 C-26,4 -28,-16 -12,-20 C-4,-22 0,-14 0,-14 C0,-14 4,-22 12,-20 C28,-16 26,4 0,22 Z" fill="#2e6e3a" opacity="0.2" stroke="#2e6e3a" stroke-width="3"/>
+          <polyline points="-14,0 -5,0 -1,-9 4,9 8,0 15,0" fill="none" stroke="#2e6e3a" stroke-width="2.8" stroke-linecap="round"/>
+        </g>
+    <text x="140" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">LVA (10 s) · Alerte 15/18/112</text>
+    <text x="140" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Conscience → LVA (pointe osseuse du</text><text x="140" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">menton) → Respiration 10 s → Couverture</text><text x="140" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">face…</text>
+    <rect x="36" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2e6e3a">▶ Ne jamais raccrocher le premier · Envoyer un guide à l&#x27;entrée</text>
+  </g>
+  <g>
+    <rect x="460" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="306" width="418" height="36" rx="4" fill="#2e6e3a"/>
+    <rect x="460" y="332" width="418" height="10" fill="#2e6e3a"/>
+    <text x="474" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">4. SURVEILLER &amp; A3.2</text>
+    <text x="864" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">10h18</text>
+    
+    <rect x="474" y="360" width="88" height="102" rx="4" fill="#2e6e3a" opacity="0.08" stroke="#2e6e3a" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,411)">
+          <rect x="-18" y="-23" width="36" height="46" rx="2" fill="#2e6e3a" opacity="0.14" stroke="#2e6e3a" stroke-width="2.5"/>
+          <line x1="-11" y1="-12" x2="11" y2="-12" stroke="#2e6e3a" stroke-width="2.5"/>
+          <line x1="-11" y1="-2" x2="11" y2="-2" stroke="#2e6e3a" stroke-width="2.5"/>
+          <line x1="-11" y1="8" x2="5" y2="8" stroke="#2e6e3a" stroke-width="2.5"/>
+        </g>
+    <text x="578" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Détecter gasps · Relais &amp; Asepsie</text>
+    <text x="578" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Surveillance continue (gasps = RCP +</text><text x="578" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">rappel 15), bilan sans diagnostic, tri</text><text x="578" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">déchets…</text>
+    <rect x="474" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2e6e3a">▶ Trousse : 0 médicament, 0 coton, 0 alcool 90° (Fiche 12)</text>
+  </g>
+</svg>

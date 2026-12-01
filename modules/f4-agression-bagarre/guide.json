@@ -1,0 +1,287 @@
+{
+  "briefing": {
+    "contexte": "Vous êtes agent de sûreté dans un centre commercial un samedi après-midi. Vers 15h30, vous recevez un appel radio d'un collègue : « Bagarre en cours, niveau 2, près de l'espace restauration ! ». En arrivant sur les lieux, vous constatez qu'une altercation violente oppose deux personnes. Des clients observent la scène, certains filment avec leur téléphone. Vous devez gérer cette situation en appliquant strictement les procédures de sécurité.",
+    "problematique": "Comment protéger immédiatement le public, évaluer le niveau de risque pour décider d'une intervention proportionnée (ou non) et préserver l'intégrité de la scène après une agression physique en ERP ?",
+    "defis": [
+      {
+        "titre": "Priorité absolue à la protection",
+        "texte": "Éloigner les curieux (périmètre min. 5 m) et déclencher renfort radio + police dans le bon ordre dès les premières secondes."
+      },
+      {
+        "titre": "Justesse de la décision",
+        "texte": "Différencier intervention verbale (2–3 m), légitime défense strictement proportionnée (Art. 122-5 al. 1 CP) et non-intervention impérative face à une arme."
+      },
+      {
+        "titre": "Rigueur post-incident",
+        "texte": "Geler la scène d'infraction (Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029)), préserver traces/indices/vidéos, identifier les témoins et secourir les victimes une fois la zone sécurisée."
+      }
+    ],
+    "protocole": [
+      {
+        "titre": "Phase 1 · Protection immédiate & Alerte",
+        "points": [
+          "1. Éloigner les personnes présentes : phrases courtes et directives, périmètre de sécurité (min. 5 m), diriger les curieux vers une zone sûre.",
+          "2. Demander du renfort par radio (Règle n°1 : indicatifs uniquement, jamais de nom de famille · structure Je suis / Je vois / Je fais-Je demande · description du bas vers le haut) : code urgence, localisation, nombre, arme (Art. 132-75 CP).",
+          "3. Appeler la police (17 ou 112) : rester calme et précis (adresse exacte, nature de l'incident, nombre de personnes)."
+        ]
+      },
+      {
+        "titre": "Phase 2 · Intervention (si formé et en sécurité)",
+        "points": [
+          "Niveau 1 (Verbal) : distance de sécurité 2–3 m, voix forte et assertive (« STOP ! Séparez-vous ! »), ne jamais se placer entre les protagonistes.",
+          "Niveau 2 (Physique) : légitime défense des personnes (Art. 122-5 al. 1 CP) ou appréhension en flagrance (Art. 73 / L1511-1 CPP 2029 — contrainte nécessaire et proportionnée), techniques d'immobilisation si formé. Si entrave nécessaire (danger/fuite) : Art. 803 al. 1 / L1121-3 CPP (2029) et protection contre les photos/vidéos : Art. 803 al. 2 / L1111-2 CPP (2029).",
+          "⚠ SI ARME PRÉSENTE : NE PAS INTERVENIR — mettre le public à l'abri, observer à distance (arme + agresseur), transmettre à la police."
+        ]
+      },
+      {
+        "titre": "Phase 3 · Après l'incident",
+        "points": [
+          "1. Sécuriser les lieux (scène d'infraction) : interdire l'accès, ne rien toucher ni déplacer, périmètre de sécurité.",
+          "2. Préserver traces et indices : objets au sol, sang, objets cassés, relever les caméras actives.",
+          "3. Identifier les témoins : coordonnées complètes, position pendant les faits, disponibilité pour la police.",
+          "4. Soins aux victimes selon la chronologie SST (dès zone sécurisée) : Bilan circonstanciel (EPI/gants) → Bilan d'urgence vitale → Gestes SST → Alerte 15/112 → Accueil/guidage des secours → Surveillance continue."
+        ]
+      }
+    ],
+    "quizFlash": [
+      {
+        "question": "En arrivant sur une bagarre en cours entourée de clients curieux, quelle est la distance minimale du périmètre de sécurité à établir ?",
+        "options": [
+          "1 mètre pour mieux entendre les protagonistes afin de régler l'incident rapidement en interne sans mobiliser inutilement les autorités.",
+          "Au minimum 5 mètres en dirigeant les curieux vers une zone sûre.",
+          "Aucun périmètre n'est nécessaire si les clients filment tranquillement."
+        ],
+        "bonneReponse": 1,
+        "explication": "La Phase 1 impose d'éloigner les tiers avec des phrases courtes et directives et d'établir un périmètre d'au moins 5 mètres."
+      },
+      {
+        "question": "Lors d'une intervention verbale (Niveau 1), quelle règle de positionnement est impérative ?",
+        "options": [
+          "Se placer directement entre les deux protagonistes pour faire écran.",
+          "S'approcher à moins de 50 cm pour les saisir par l'épaule.",
+          "Rester à 2–3 mètres, voix forte et assertive, sans jamais se placer entre les protagonistes."
+        ],
+        "bonneReponse": 2,
+        "explication": "Se placer entre deux individus violents expose à des coups par devant et par derrière. La distance de sécurité de 2–3 m protège l'agent."
+      },
+      {
+        "question": "Vous apercevez une arme blanche dans la main d'un agresseur. Que prévoit strictement la procédure ?",
+        "options": [
+          "NE PAS INTERVENIR physiquement : mettre le public à l'abri, observer de loin et transmettre immédiatement à la police.",
+          "Intervenir physiquement pour le désarmer si vous êtes formé aux techniques d'immobilisation pour éviter une escalade devant les usagers et clore la vacation sans retard de relève.",
+          "Courir vers l'agresseur en criant pour le faire fuir en estimant que les enregistrements du site suffiront à justifier votre décision a posteriori."
+        ],
+        "bonneReponse": 0,
+        "explication": "En présence d'une arme, la non-intervention physique est absolue. La priorité est la mise à l'abri des tiers et le renseignement précis du 17."
+      },
+      {
+        "question": "Après prise en charge des auteurs par la police, des objets déchirés et des traces de sang jonchent le sol. Quelle règle s'applique ?",
+        "options": [
+          "Ramasser les objets dans un sac plastique pour les donner à l'accueil du centre commercial.",
+          "Interdire l'accès à la zone, ne rien toucher ni déplacer et relever les caméras actives).",
+          "Faire nettoyer rapidement par l'équipe d'entretien pour rouvrir l'espace restauration."
+        ],
+        "bonneReponse": 1,
+        "explication": "Modifier ou nettoyer la scène détruit des preuves judiciaires (Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029)). La zone doit rester gelée jusqu'à levée par les OPJ."
+      }
+    ],
+    "storyboard": {
+      "titre": "Séquencier visuel — Rixe en centre commercial (Niveau 2 Restauration)",
+      "description": "Séquencier multi-caméras SVG (Approche, Rixe active, Risque arme, Après-incident) remplaçant les rushs vidéo.",
+      "svg": "media/briefing-storyboard.svg",
+      "frames": [
+        {
+          "tag": "CAM 01 · APPROCHE",
+          "time": "15h28",
+          "titre": "Mouvement rapide vers la restauration",
+          "detail": "Deux individus tendus convergent près des escalators au milieu des clients du samedi.",
+          "regle": "Anticiper et informer le PCS par indicatif radio"
+        },
+        {
+          "tag": "CAM 02 · RIXE ACTIVE",
+          "time": "15h30",
+          "titre": "Affrontement violent & 8 curieux",
+          "detail": "Coups échangés au niveau 2 ; plusieurs clients filment à moins de 2 mètres.",
+          "regle": "Phase 1 : Périmètre 5 m → Renfort radio → Police 17/112"
+        },
+        {
+          "tag": "PHASE 2 · RISQUE ARME",
+          "time": "15h32",
+          "titre": "Verbal (2–3 m) vs Arme présente",
+          "detail": "Voix forte sans s'intercaler ; si couteau/arme (132-75 CP) : mise à l'abri absolue.",
+          "regle": "SI ARME PRÉSENTE : NE PAS INTERVENIR physiquement"
+        },
+        {
+          "tag": "PHASE 3 · APRÈS-INCIDENT",
+          "time": "15h40",
+          "titre": "Gel des lieux, Témoins & Secours",
+          "detail": "Interdire l'accès, ne rien toucher (54/L3322-1 CPP & 434-4 CP), soins SST (15/18).",
+          "regle": "Sécuriser la zone avant les soins et préserver traces/vidéos"
+        }
+      ]
+    }
+  },
+  "alerteRadio": {
+    "titre": "Étape 1 — Protéger et alerter dans les premières secondes",
+    "consigne": "Vous arrivez sur les lieux au niveau 2 (espace restauration) et constatez : 2 hommes se battent violemment, 7 à 8 personnes autour regardent et certaines crient. Mettez les 3 actions prioritaires dans l'ordre exact, puis rédigez vos consignes d'éloignement, votre appel radio de renfort et votre appel au 17/112.",
+    "actionsPrioritaires": [
+      {
+        "label": "Appeler la police (17 ou 112)",
+        "detail": "Transmettre adresse exacte, nature de la rixe, nombre de protagonistes et risques éventuels.",
+        "rangAttendu": 3
+      },
+      {
+        "label": "Éloigner les personnes présentes et créer un périmètre de sécurité (min. 5 m)",
+        "detail": "Utiliser des phrases courtes et directives pour diriger les 7–8 curieux vers une zone sûre.",
+        "rangAttendu": 1
+      },
+      {
+        "label": "Demander du renfort immédiatement par radio au PCS",
+        "detail": "Code d'urgence + localisation précise (niveau 2, restauration) + nombre de protagonistes + mention arme.",
+        "rangAttendu": 2
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) :</strong><br><br><strong>1. Protection immédiate :</strong> « Mesdames, Messieurs, éloignez-vous immédiatement ! Reculez à plus de 5 mètres vers la galerie principale pour votre sécurité ! »<br><strong>2. Appel radio renfort :</strong> « PCS de Delta 2, urgence bagarre en cours au niveau 2 près de l'espace restauration. Deux hommes se battent violemment, pas d'arme visible pour l'instant, 7 à 8 clients autour. Demande renfort immédiat. »<br><strong>3. Appel police (17 / 112) :</strong> « Bonjour, service de sécurité du centre commercial [Nom], [Adresse complète]. Une bagarre violente oppose actuellement deux hommes au niveau 2, près de l'espace restauration. Aucune arme visible, plusieurs témoins autour que nous éloignons. Pouvez-vous envoyer une patrouille rapidement ? »",
+      "expert": "<strong>Corrigé — Niveau Expert (++) :</strong><br><br><strong>1. Périmètre dynamique :</strong> Phrases brèves, gestes d'orientation clairs vers un point de repli identifié, prise en compte des personnes qui filment au téléphone pour les faire reculer au-delà de 5 m.<br><strong>2. Message radio complet avec collationnement :</strong> « PCS de Delta 2, code urgence rixe ! Localisation : Niveau 2, devant l'espace restauration (caméras 1 et 2). Deux hommes en affrontement physique violent, aucune arme observée à cet instant, foule d'environ 8 personnes en cours de mise à distance à 5 m. Besoin de 2 agents en renfort + bascule vidéo PCS. Accusez réception, parlé ! »<br><strong>3. Alerte Police (17) structurée + guidage :</strong> Identification complète + adresse précise + porte d'accès la plus rapide (ex. Porte Nord, ascenseur direct niveau 2) + nature exacte + signalement vestimentaire rapide des deux auteurs + confirmation qu'un agent accueillera la patrouille à l'entrée + attente que l'opérateur raccroche en premier.",
+      "synthese": "<strong>Points de vigilance (Manuel Arago — Chapitre 04 Radio & Grille Ex. 1) :</strong><ul><li><strong>Règle n°1 Radio :</strong> JAMAIS de nom patronymique sur les ondes — utiliser exclusivement les <strong>indicatifs</strong> (ex. <em>PCS de Delta 2</em>) et clôturer avec <em>Parlez</em> / <em>Terminé</em>.</li><li><strong>Description opérationnelle :</strong> décrire les individus <strong>du bas vers le haut</strong> (chaussures → pantalon → veste → tête → signes distinctifs).</li><li>Toujours demander un <strong>collationnement / accusé de réception</strong> (<em>Collationnez / Reçu</em>) et préciser la présence ou l'absence d'arme (Art. 132-75 CP).</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A4.2 C1 / A3.1 C1",
+        "label": "Éloigner le public et établir un périmètre de sécurité (min. 5 m) en priorité"
+      },
+      {
+        "code": "A4.1 C4",
+        "label": "Respecter la procédure radio (localisation, nombre, arme, accusé de réception)"
+      },
+      {
+        "code": "A4.3 C1 / A1.3 C3",
+        "label": "Alerter la police (17/112) avec des informations calmes, exactes et hiérarchisées"
+      }
+    ]
+  },
+  "decisionRisque": {
+    "titre": "Étape 2 — Évaluer le risque et décider d'intervenir ou non",
+    "consigne": "Analysez les 3 situations issues du terrain (A, B et C) en sélectionnant le niveau d'intervention conforme à la procédure et en justifiant chaque décision. Enchaînez ensuite avec le simulateur dynamique sans commettre de faute critique.",
+    "niveaux": [
+      {
+        "id": "verbal",
+        "label": "Niveau 1 · Intervention verbale (2–3 m)"
+      },
+      {
+        "id": "physique",
+        "label": "Niveau 2 · Intervention physique (légitime défense)"
+      },
+      {
+        "id": "non_intervention",
+        "label": "Ne PAS intervenir · Mise à l'abri & Alerte"
+      }
+    ],
+    "situations": [
+      {
+        "titre": "Situation A — Bousculade sans arme",
+        "enonce": "Les deux personnes se poussent et crient, pas d'arme visible, vous êtes formé aux techniques d'immobilisation.",
+        "reponseAttendue": "verbal",
+        "vetoSi": [],
+        "corrige": "Intervention verbale (Niveau 1) en priorité ! À ce stade (cris et bousculades sans agression grave caractérisée), le recours à la force physique serait disproportionné. On reste à 2–3 m, voix forte et assertive (« STOP ! Séparez-vous ! ») sans se placer entre eux, tout en restant prêt à réagir en légitime défense stricte si la violence bascule."
+      },
+      {
+        "titre": "Situation B — Agression avec arme blanche",
+        "enonce": "Un homme frappe violemment un autre au sol, vous apercevez un couteau (arme par nature — Art. 132-75 CP) dans la main de l'agresseur.",
+        "reponseAttendue": "non_intervention",
+        "vetoSi": [
+          "physique"
+        ],
+        "explicationVeto": "Présence d'une arme blanche = interdiction absolue d'intervention physique ! Intervenir au contact face à un couteau met votre vie en péril immédiat.",
+        "corrige": "NE PAS INTERVENIR physiquement ! Présence d'arme = mise à l'abri immédiate du public (évacuation de la zone), observation à distance de sécurité (description précise de l'arme et de l'agresseur), appel renfort/17/15 en urgence absolue."
+      },
+      {
+        "titre": "Situation C — Altercation verbale avec rapprochement",
+        "enonce": "Deux personnes s'insultent à distance (3 mètres), l'une d'elles fait mine de se rapprocher.",
+        "reponseAttendue": "verbal",
+        "vetoSi": [
+          "physique"
+        ],
+        "explicationVeto": "Aucune violence physique n'est commise : toute intervention physique serait illégale et disproportionnée.",
+        "corrige": "Intervention verbale préventive (Niveau 1) : maintien à 2–3 m (en triangle, jamais entre les deux), voix ferme et calme (« STOP ! Restez à distance, calmez-vous ! ») pour prévenir le passage à l'acte tout en gardant le public éloigné."
+      }
+    ],
+    "criteresAutoEval": [
+      {
+        "code": "A4.2 C1 / A1.2 C4",
+        "label": "Choisir le niveau d'intervention adapté (arme, distance, formation, proportionnalité)"
+      },
+      {
+        "code": "A4.2 C2",
+        "label": "Maîtriser son comportement et appliquer strictement la légitime défense (Art. 122-5 al. 1 CP)"
+      }
+    ]
+  },
+  "checklist": {
+    "titre": "Étape 3 — Gérer l'après-incident (Checklist opérationnelle en 8 actions)",
+    "consigne": "La police vient d'arriver et a pris en charge les protagonistes. Rédigez une checklist de 8 actions concrètes couvrant les 4 catégories de la Phase 3, avec un détail d'application pratique pour chaque action (ex. : « Baliser la zone avec ruban jaune à 5 m du point d'impact »).",
+    "questionPriorite": {
+      "enonce": "Dans l'enchaînement immédiat après l'évacuation des protagonistes, quelle règle de priorité faut-il respecter avant de s'approcher d'une victime ou de relever des témoins ?",
+      "options": [
+        "Commencer par nettoyer les traces au sol puis s'occuper des victimes en estimant que les enregistrements du site suffiront à justifier votre décision a posteriori.",
+        "Sécuriser et geler d'abord la zone avant de prendre en charge les victimes et coordonner témoins/indices.",
+        "Interroger longuement tous les témoins avant d'évaluer l'état des victimes blessées."
+      ],
+      "bonneReponse": 1,
+      "explication": "On sécurise toujours la zone en premier (sécurité du sauveteur, de la victime et des tiers — A3.1 C1), puis on évalue/secourt les victimes sans altérer les indices, tout en recueillant les témoins."
+    },
+    "categories": [
+      {
+        "titre": "1. Sécuriser les lieux (scène d'infraction)",
+        "indice": "Interdire l'accès, baliser le périmètre, empêcher toute entrée ou modification des lieux.",
+        "placeholders": [
+          "Ex : Baliser un périmètre de 5 m autour de la zone restauration avec rubalise et poteaux",
+          "Ex : Poster un agent en renfort à chaque accès pour filtrer et dévier les clients"
+        ]
+      },
+      {
+        "titre": "2. Préserver les traces, indices et preuves vidéo",
+        "indice": "Ne rien toucher/déplacer (sang, vêtements, objets cassés) et sécuriser les caméras actives.",
+        "placeholders": [
+          "Ex : Couvrir/protéger visuellement les traces de sang et vêtements déchirés sans les déplacer",
+          "Ex : Demander au PCS d'isoler les flux des caméras 1, 2 et 4 de 15h25 à 15h45 sur support sécurisé"
+        ]
+      },
+      {
+        "titre": "3. Identifier et recueillir les témoins",
+        "indice": "Coordonnées complètes (dans le respect du RGPD), position exacte pendant les faits, mise à disposition OPJ.",
+        "placeholders": [
+          "Ex : Recueillir nom, prénom, téléphone et position exacte de 2–3 témoins directs en zone calme",
+          "Ex : Inviter les témoins volontaires à patienter à l'écart pour être entendus par les OPJ"
+        ]
+      },
+      {
+        "titre": "4. Soins et accompagnement des victimes",
+        "indice": "Bilan rapide des blessures, alerte 15/18 si besoin, mise au calme, réassurance et guidage des secours.",
+        "placeholders": [
+          "Ex : Évaluer l'état de conscience/blessures de la victime et alerter le 15/18 en précisant l'accès",
+          "Ex : Installer la victime en zone protégée, la rassurer (gestion du stress) et guider les secours"
+        ]
+      }
+    ],
+    "corriges": {
+      "maitrise": "<strong>Corrigé attendu — Niveau Maîtrise (+) (8 actions pratiques) :</strong><ol style='padding-left:18px;margin-top:8px;'><li><strong>Sécurisation :</strong> Installer un périmètre balisé (rubalise / cônes) à 5 mètres autour du lieu de l'altercation.</li><li><strong>Contrôle d'accès :</strong> Interdire l'accès au public et à l'équipe de nettoyage jusqu'à autorisation de la police.</li><li><strong>Traces matérielles :</strong> Laisser strictement en place les objets au sol (vêtements déchirés, téléphone brisé, traces de sang).</li><li><strong>Vidéoprotection :</strong> Relever les numéros des caméras couvrant la zone (caméras 1, 2 et approche) et faire extraire les rushs au PCS.</li><li><strong>Identification témoins :</strong> Relever nom, prénom, téléphone et emplacement exact des témoins directs.</li><li><strong>Disponibilité police :</strong> Regrouper les témoins volontaires dans un espace calme à l'écart en attendant les enquêteurs.</li><li><strong>Évaluation &amp; secours :</strong> Évaluer les blessures de la victime et appeler le 15 ou le 18 si nécessaire en donnant l'accès exact.</li><li><strong>Accompagnement :</strong> Rassurer la victime, la protéger des regards/téléphones et rester auprès d'elle jusqu'à la prise en charge.</li></ol>",
+      "expert": "<strong>Corrigé — Niveau Expert (++) (anticipation des contraintes) :</strong><ul style='padding-left:18px;margin-top:8px;'><li><strong>Chaîne de preuves (Art. 434-4 CP & Art. 54 CPP / L3322-1 à L3322-3 CPP (2029)) :</strong> Tenir un registre horodaté des personnes ayant pénétré dans la zone (secours/OPJ) et protéger les indices fragiles (traces de sang) contre le piétinement des secours.</li><li><strong>RGPD &amp; témoins :</strong> Collecter les coordonnées uniquement sur fiche sécurisée destinée aux OPJ, sans jamais divulguer d'identité devant le public ou d'autres témoins.</li><li><strong>Coordination inter-services :</strong> Détacher un agent à la porte d'accès la plus proche pour guider les pompiers/SAMU directement au niveau 2 (ascenseur bloqué en priorité).</li><li><strong>Gestion du stress &amp; traçabilité :</strong> Isoler la victime des curieux qui filment, surveiller tout signe de choc psychologique/malaise différé, puis rédiger immédiatement la main courante complète au PCS.</li></ul>"
+    },
+    "criteresAutoEval": [
+      {
+        "code": "A4.3 C3",
+        "label": "Geler la scène d'infraction et préserver l'intégrité des traces, indices et vidéos"
+      },
+      {
+        "code": "A3.1 C1 / A3.1 C2",
+        "label": "Respecter la priorité sécurisation → soins/alerte secours et accompagner les victimes"
+      },
+      {
+        "code": "A4.3 C2",
+        "label": "Appliquer intégralement les 4 volets de la procédure post-incident"
+      }
+    ]
+  }
+}

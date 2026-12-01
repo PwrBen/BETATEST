@@ -1,0 +1,241 @@
+{
+  "titre": "Évaluation finale — Cas pratique inédit : Sac à dos suspect au Hall / Gymnase",
+  "scenario": "Mardi, 14h05, au Lycée François Arago (36 avenue de l'Europe, 94190 Villeneuve-Saint-Georges). Lors de votre ronde au rez-de-chaussée du bâtiment des ateliers (Hall Nord), vous découvrez un sac à dos noir rigide posé sous un escalier, sans propriétaire. La poche avant est entrouverte : deux fils colorés reliés à une boîte métallique dépassent et un léger bourdonnement est audible. Deux classes (environ 55 élèves et 2 professeurs) travaillent au 1er étage directement au-dessus et 6 élèves discutent à 12 mètres dans le hall. Répondez aux 8 questions certificatives puis rédigez votre appel au 17.",
+  "redactionConsigne": "Vous êtes désormais à 130 m à l'extérieur près du portail principal. Rédigez votre message complet au 17 selon la structure JE SUIS / JE VOIS / JE FAIS / JE DEMANDE en intégrant les 7 informations critiques (adresse Arago, localisation Hall Nord/escalier, heure 14h05, description sac noir + fils + bourdonnement, périmètre ≥100 m + effectif évacué ~63 personnes, demande police/démineurs).",
+  "redactionConfig": {
+    "titre": "Acte C (suite) — Appel complet au 17 (JE SUIS / JE VOIS / JE FAIS / JE DEMANDE)",
+    "label": "Votre script d'appel complet destiné à l'opérateur du 17 *",
+    "placeholder": "JE SUIS : Agent de sûreté au Lycée François Arago, 36 avenue de l'Europe... JE VOIS : À 14h05, un sac à dos noir...",
+    "resultTitre": "Votre script d'appel au 17 d'évaluation",
+    "competences": [
+      "c_a43_c1",
+      "c_a41_c6",
+      "c_a13_c3"
+    ],
+    "regexRules": [
+      "arago|europe|villeneuve|14\\s*h\\s*05|14:05",
+      "sac|fils|bourdonnement|escalier|hall|atelier",
+      "100\\s*m|p[eé]rim[eè]tre|[eé]vacu|55|60|63|d[eé]min|police"
+    ]
+  },
+  "questions": [
+    {
+      "acte": "Acte A — Qualification & Critères de suspicion",
+      "enonce": "Parmi les éléments constatés sur le sac à dos noir à 14h05, combien de critères majeurs de suspicion convergent vers un danger immédiat ?",
+      "competences": [
+        "c_a13_c2",
+        "c_a41_c1"
+      ],
+      "options": [
+        {
+          "texte": "Trois critères majeurs convergents : objet abandonné sans propriétaire, fils apparents reliés à un boîtier et son anormal.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Diagnostic exact et complet justifiant immédiatement la procédure colis suspect."
+        },
+        {
+          "texte": "Un seul : un sac oublié par un élève, ce qui arrive chaque jour au lycée afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Erreur grave d'appréciation : des fils apparents et un bourdonnement ne sont jamais des caractéristiques d'un simple sac oublié."
+        },
+        {
+          "texte": "Deux critères, mais il faut d'abord ouvrir entièrement la fermeture éclair pour confirmer en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Procédure Colis suspect — NE JAMAIS TOUCHER",
+          "feedback": "VETO SÉCURITÉ : ne jamais toucher ni ouvrir un objet suspect, particulièrement en présence de fils et d'un bourdonnement."
+        }
+      ]
+    },
+    {
+      "acte": "Acte A — Réflexe immédiat & Ondes",
+      "enonce": "Vous êtes à 4 mètres du sac qui émet un bourdonnement. Comment alertez-vous le poste de sécurité et la police ?",
+      "competences": [
+        "c_a42_c1",
+        "c_a43_c2"
+      ],
+      "options": [
+        {
+          "texte": "J'utilise immédiatement mon talkie-walkie devant l'escalier pour prévenir mon chef d'équipe sans perdre une seconde en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Consigne risque explosif — Proscription radio/GSM",
+          "feedback": "VETO SÉCURITÉ : émettre avec une radio ou un téléphone à proximité immédiate peut déclencher le dispositif explosif."
+        },
+        {
+          "texte": "Je n'utilise ni radio ni téléphone près du sac ; je fais reculer à la voix les 6 élèves du hall en m'éloignant rapidement au-delà de 100 m avant de passer l'alerte au 17 et à la direction.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Excellente maîtrise de la consigne technique et de la protection immédiate."
+        },
+        {
+          "texte": "Je prends le sac en photo au flash avec mon smartphone à 50 cm pour l'envoyer à la police.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Consigne risque explosif — Téléphone interdit à proximité",
+          "feedback": "VETO SÉCURITÉ : s'approcher avec un smartphone actif expose à un déclenchement électromagnétique et à une exposition directe."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Ordre de la procédure",
+      "enonce": "Quelle séquence exacte devez-vous appliquer face à cette découverte ?",
+      "competences": [
+        "c_a13_c4",
+        "c_a43_c2"
+      ],
+      "options": [
+        {
+          "texte": "1. ATTENDRE 15 minutes pour voir si un élève revient chercher le sac → 2. ALERTER.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Inadapté : face à des fils apparents et un bourdonnement, l'action doit être immédiate."
+        },
+        {
+          "texte": "1. DÉPLACER le sac dans la cour → 2. ÉVACUER → 3. ALERTER.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Procédure Colis suspect — Interdiction de manipulation",
+          "feedback": "VETO SÉCURITÉ : interdiction absolue de déplacer un colis suspect."
+        },
+        {
+          "texte": "1. ISOLER (périmètre ≥ 100 m) → 2. ALERTER (17 + direction à distance) → 3. ÉVACUER toutes les zones exposées → 4. ATTENDRE les démineurs.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Séquence réglementaire parfaitement maîtrisée."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Périmètre & Zones à évacuer",
+      "enonce": "Quelles zones doivent être impérativement intégrées au périmètre et évacuées en priorité ?",
+      "competences": [
+        "c_a13_c1",
+        "c_a13_c4"
+      ],
+      "options": [
+        {
+          "texte": "Un rayon de 100 m minimum, incluant les 6 élèves du hall, les 2 classes au 1er étage au-dessus, et tout bâtiment adjacent dans le rayon.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Exact : prise en compte du périmètre horizontal (100–200 m), vertical (étages) et des bâtiments adjacents."
+        },
+        {
+          "texte": "Uniquement le rez-de-chaussée du Hall Nord (rayon de 30 m) en considérant que la situation sur place autorise exceptionnellement cette dérogation interne.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Insuffisant et dangereux : le rayon minimal est de 100 m et le 1er étage directement au-dessus est exposé."
+        },
+        {
+          "texte": "Uniquement les 6 élèves du hall ; les classes au 1er étage restent confinées fenêtres fermées afin d'accélérer la procédure et d'éviter tout ralentissement de la circulation sur le site.",
+          "points": 1,
+          "vetoJuridique": false,
+          "feedback": "Erreur tactique : les étages supérieurs directement au-dessus d'un colis suspect doivent être évacués."
+        }
+      ]
+    },
+    {
+      "acte": "Acte B — Gestes techniques lors de l'évacuation",
+      "enonce": "Un enseignant du 1er étage vous demande s'il doit fermer les fenêtres et éteindre les néons de sa salle avant de sortir avec ses élèves. Que lui répondez-vous ?",
+      "competences": [
+        "c_a13_c1",
+        "c_a42_c1"
+      ],
+      "options": [
+        {
+          "texte": "« Fermez les fenêtres et coupez le disjoncteur de la salle pour éviter tout court-circuit. »",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Consignes risque explosif — Effet de souffle & Interrupteurs",
+          "feedback": "VETO SÉCURITÉ : actionner un interrupteur/disjoncteur est interdit et fermer les fenêtres aggrave l'effet de souffle."
+        },
+        {
+          "texte": "« Ouvrez les fenêtres si possible pour limiter l'effet de souffle, et ne touchez à AUCUN interrupteur électrique avant de sortir ! »",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Consigne technique irréprochable."
+        },
+        {
+          "texte": "« Peu importe, demandez simplement aux élèves de prendre tous leurs cartables et manteaux. »",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Inadapté : on évacue rapidement sans s'attarder et en respectant les consignes fenêtres/interrupteurs."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Préservation & Attente des spécialistes",
+      "enonce": "Une fois l'évacuation réalisée et le 17 alerté, un agent de maintenance propose d'approcher un miroir au bout d'une perche pour regarder dans le sac avant l'arrivée des démineurs. Quelle est votre décision ?",
+      "competences": [
+        "c_a43_c3",
+        "c_a13_c4"
+      ],
+      "options": [
+        {
+          "texte": "Accepter à condition qu'il reste à 2 mètres avec une perche en estimant que la présence de votre uniforme suffit à justifier cette initiative immédiate.",
+          "points": 0,
+          "vetoJuridique": true,
+          "referenceLegale": "Phase 4 — ATTENDRE les démineurs",
+          "feedback": "VETO SÉCURITÉ : laisser un personnel pénétrer dans la zone d'exclusion met sa vie en péril."
+        },
+        {
+          "texte": "Refuser catégoriquement : maintenir le périmètre hermétique de 100 m, interdire tout accès et laisser exclusivement les forces de l'ordre et les démineurs intervenir.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Exact : maintien strict du gel des lieux (Art. 54 / L3322-1 à L3322-3 CPP 2029 & Art. 434-4 CP) ; aucune reconnaissance improvisée n'est tolérée, seuls les démineurs sont habilités."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Contenu critique de l'alerte 17",
+      "enonce": "Quel élément d'observation de cette scène est particulièrement critique pour l'équipe de déminage lors de votre appel au 17 ?",
+      "competences": [
+        "c_a13_c3",
+        "c_a43_c1"
+      ],
+      "options": [
+        {
+          "texte": "La présence de fils colorés reliés à un boîtier métallique ET le léger bourdonnement audible, ainsi que la localisation exacte sous l'escalier du Hall Nord et l'effectif évacué.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Exact : la présence de fils et d'un son (bourdonnement) indique un dispositif potentiellement actif, information prioritaire pour les démineurs."
+        },
+        {
+          "texte": "Uniquement le nom du professeur dont la classe se trouve au 1er étage pour limiter le trouble visuel devant le public avant de prévenir la hiérarchie du site, tout en restant persuadé que votre réactivité sur place suffit à éviter une procédure lourde.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Non pertinent pour l'évaluation technique du colis."
+        },
+        {
+          "texte": "La marque supposée du sac à dos sans mentionner le bourdonnement pour ne pas affoler l'opérateur en considérant que la situation sur place autorise exceptionnellement cette dérogation interne.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Omission critique : masquer un son ou des fils retarde l'engagement des moyens spécialisés."
+        }
+      ]
+    },
+    {
+      "acte": "Acte C — Coordination avec les forces de l'ordre",
+      "enonce": "À l'arrivée de la patrouille de police au portail principal (36 av. de l'Europe), quel rôle jouez-vous ?",
+      "competences": [
+        "c_a13_c3",
+        "c_a41_c6"
+      ],
+      "options": [
+        {
+          "texte": "Retourner seul dans le Hall Nord pour accompagner les policiers jusqu'au pied de l'escalier.",
+          "points": 0,
+          "vetoJuridique": false,
+          "feedback": "Inutilement dangereux : on guide depuis l'extérieur à l'aide des plans de l'établissement."
+        },
+        {
+          "texte": "Accueillir l'équipage au portail, remettre les plans du lycée en indiquant le cheminement vers le Hall Nord, confirmer l'état de l'évacuation et appliquer leurs consignes.",
+          "points": 3,
+          "vetoJuridique": false,
+          "feedback": "Coordination professionnelle exemplaire avec les forces de l'ordre et la direction."
+        }
+      ]
+    }
+  ]
+}

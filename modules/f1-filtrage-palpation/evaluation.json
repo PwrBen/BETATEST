@@ -5,7 +5,7 @@
   "redactionConfig": {
     "titre": "Acte C (suite) — Compte rendu factuel (Méthode QQOQCP) pour remise à l'OPJ",
     "label": "Votre compte rendu factuel (temps du passé, aucune supposition, mention de la flagrance / remise OPJ) *",
-    "placeholder": "Rédigez votre compte rendu factuel et chronologique destiné à l'OPJ (méthode QQOQCP, sans jugement)...",
+    "placeholder": "Dimanche à 15h05, Porte Sud (Poste 3 Palpation), lors du contrôle consenti...",
     "resultTitre": "Votre compte rendu QQOQCP d'évaluation (Remise OPJ)",
     "competences": [
       "c_a11_c1",

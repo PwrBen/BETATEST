@@ -1,0 +1,61 @@
+{
+  "id": "f1-colis-suspect",
+  "fonction": "f1",
+  "fonctionLabel": "Fonction 1 · Espaces publics ou privés (A1.3)",
+  "titre": "Colis / Objet suspect en établissement",
+  "duree": "4 heures",
+  "niveau": "Terminale BPMS · Concours Police/Pompier",
+  "competencesCibles": [
+    "c_a13_c1",
+    "c_a13_c2",
+    "c_a13_c3",
+    "c_a13_c4",
+    "c_a41_c1",
+    "c_a41_c6",
+    "c_a42_c1",
+    "c_a43_c1",
+    "c_a43_c2",
+    "c_a43_c3"
+  ],
+  "etapes": [
+    {
+      "id": "briefing",
+      "type": "briefing",
+      "titre": "Contexte, Accroche & Procédure"
+    },
+    {
+      "id": "diagnostic_colis",
+      "type": "diagnostic_colis",
+      "titre": "Découverte & Évaluation"
+    },
+    {
+      "id": "perimetre_evacuation",
+      "type": "perimetre_evacuation",
+      "titre": "Mise en sécurité & Périmètre"
+    },
+    {
+      "id": "ldvelh",
+      "type": "ldvelh",
+      "titre": "Aventure (LDVELH) : Alerte CDI"
+    },
+    {
+      "id": "alerte_17",
+      "type": "alerte_17",
+      "titre": "Alerte 17 (JE SUIS / JE VOIS…)"
+    },
+    {
+      "id": "evaluation",
+      "type": "evaluation",
+      "titre": "Évaluation finale certificative"
+    },
+    {
+      "id": "fiche_e32",
+      "type": "fiche_activite_e32",
+      "titre": "Fiche d'activité (E32)"
+    }
+  ],
+  "ordre": 10,
+  "parcours": "terminale",
+  "parcoursLabel": "Palier 3 · Terminale — Maîtrise & Prépa Concours",
+  "objectifMetier": "Prépa Police / Pompier · Vigipirate"
+}

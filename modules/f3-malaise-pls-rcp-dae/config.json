@@ -1,0 +1,53 @@
+{
+  "id": "f3-malaise-pls-rcp-dae",
+  "fonction": "f3",
+  "fonctionLabel": "Fonction 3 · Secours à Personne (Malaise → PLS → RCP & DAE)",
+  "titre": "Malaise évolutif : Bilan, PLS, RCP & DAE",
+  "duree": "4 heures",
+  "niveau": "Première BPMS · SST / PSE1",
+  "competencesCibles": [
+    "c_a31_c1",
+    "c_a31_c2",
+    "c_a31_c3",
+    "c_a31_c4",
+    "c_a31_c5",
+    "c_a32_c1",
+    "c_a32_c2"
+  ],
+  "etapes": [
+    {
+      "id": "briefing",
+      "type": "briefing",
+      "titre": "Briefing Malaise → PLS → RCP"
+    },
+    {
+      "id": "secours_malaise_pls",
+      "type": "secours_malaise_pls",
+      "titre": "Malaise conscient & PLS"
+    },
+    {
+      "id": "secours_rcp_dae",
+      "type": "secours_rcp_dae",
+      "titre": "Arrêt cardiaque : RCP & DAE"
+    },
+    {
+      "id": "ldvelh",
+      "type": "ldvelh",
+      "titre": "Aventure (LDVELH) : Scénario évolutif"
+    },
+    {
+      "id": "evaluation",
+      "type": "evaluation",
+      "titre": "Évaluation finale certificative"
+    },
+    {
+      "id": "fiche_e32",
+      "type": "fiche_activite_e32",
+      "titre": "Fiche d'activité (E32)"
+    }
+  ],
+  "ordre": 7,
+  "parcours": "premiere",
+  "parcoursLabel": "Palier 2 · Première — Consolidation & Situations complexes",
+  "objectifMetier": "SST / PSE1 · Malaise → PLS → RCP/DAE"
+}

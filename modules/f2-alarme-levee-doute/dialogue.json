@@ -1,0 +1,242 @@
+{
+  "titre": "Quart au PCS — Alarme sur Déclencheur Manuel & Remise en sécurité du bâtiment",
+  "intro": "Vous tenez le Poste Central de Sécurité (PCS) d'un ERP de 1ère catégorie (SSI catégorie A). Le tableau ECS bascule en alarme feu sur le DM n° 12 (Zone 04, Niveau 1 Couloir Est). Prenez les bonnes décisions paragraphe par paragraphe (§) pour piloter votre agent de ronde, réarmer le DM/SSI et remettre tous les DAS en position d'attente — ou engager les secours si un doute persiste.",
+  "jauge1Label": "Maîtrise SSI & Réglementation",
+  "jauge2Label": "Sécurité du bâtiment & du public",
+  "startNode": "p1",
+  "criteresAutoEval": [
+    {
+      "code": "A2.2 C1 / A2.2 C2",
+      "label": "Acquitter, analyser le DM n° 12 et diriger la levée de doute par radio sans jamais réarmer prématurément"
+    },
+    {
+      "code": "A2.2 C4 / A4.1 C1",
+      "label": "Réarmer dans l'ordre exact (DM → ECS → CMSI → Portes CF & tous les DAS) et traiter un défaut sans neutralisation sauvage"
+    }
+  ],
+  "nodes": {
+    "p1": {
+      "num": 1,
+      "phase": "1. ANALYSER · Alarme ECS au PCS (14h05)",
+      "titre": "Buzzer au PCS — Alarme feu Zone 04 (DM n° 12)",
+      "texte": "Il est 14h05. Le buzzer de l'ECS hurle : « ALARME FEU — ZONE 04 — DM N° 12 — NIVEAU 1 COULOIR EST ». La temporisation d'alarme restreinte (5 min) démarre et le CMSI passe les DAS de la zone en position de sécurité (portes coupe-feu fermées, désenfumage ouvert, ventilation coupée, issues déverrouillées, ascenseurs au RDC). Quelle est votre toute première réaction ?",
+      "choix": [
+        {
+          "texte": "Vous passez la Zone 04 en « Hors service » pour couper le bruit pendant que vous finissez votre café en considérant que votre première évaluation visuelle suffit à écarter tout danger résiduel, en supposant que les équipements automatiques du bâtiment prendront le relais sans autre action.",
+          "next": "p_veto_hs",
+          "etapeProcedure": "Mise hors service sauvage d'une zone de détection.",
+          "statut": "veto",
+          "deltaJ1": -70,
+          "deltaJ2": -80,
+          "referenceLegale": "Chap. 06 & Art. 223-1 CP (Mise en danger délibérée)",
+          "feedback": "Veto pénal et professionnel : neutraliser une zone sans accord hiérarchique écrit est strictement interdit."
+        },
+        {
+          "texte": "Vous appuyez tout de suite sur « Réarmement SSI » au PCS en vous disant que c'est sûrement un client qui a heurté le boîtier pour éviter d'inquiéter inutilement les occupants et reprendre le service le plus vite possible, tout en privilégiant la rapidité de remise en service avant le passage de l'équipe suivante.",
+          "next": "p_veto_rearm_aveugle",
+          "etapeProcedure": "Tentative de réarmement SSI sans levée de doute.",
+          "statut": "veto",
+          "deltaJ1": -65,
+          "deltaJ2": -75,
+          "referenceLegale": "Règle d'or Chap. 08 : Toute alarme est vraie jusqu'à preuve du contraire",
+          "feedback": "Veto sécurité absolu : jamais de réarmement sans levée de doute physique sur place !"
+        },
+        {
+          "texte": "Vous lisez précisément la zone sur l'ECS et le plan, vous ACQUITTEZ le buzzer, vous vérifiez les caméras du Couloir Est et vous appelez immédiatement votre agent de ronde par radio pour une levée de doute avec clé DM et extincteur.",
+          "next": "p2",
+          "etapeProcedure": "ANALYSER : lire l'ECS/plan (Zone 04, DM n° 12), acquitter le buzzer sans réarmer, consulter les caméras et envoyer l'agent en levée de doute par radio (indicatifs, clé DM + extincteur).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 06 & 08 — Interprétation ECS & Levée de doute (A2.2 C1/C2)",
+          "feedback": "Réaction parfaite : prise en compte immédiate, aucun temps perdu et procédure radio respectée."
+        }
+      ]
+    },
+    "p2": {
+      "num": 2,
+      "phase": "1. ANALYSER · Retour radio de levée de doute (14h08)",
+      "titre": "Alpha 2 arrive devant le DM n° 12 (Niveau 1 Couloir Est)",
+      "texte": "Deux minutes plus tard, Alpha 2 vous appelle par radio : « PCS de Alpha 2, je suis niveau 1 couloir Est devant le DM 12. Aucune fumée, aucune odeur de brûlé, porte du local voisin froide au dos de la main. Un livreur m'indique que son chariot a heurté et enfoncé la membrane du DM 12. Que dois-je faire maintenant ? Parlez ! » (Note : si un doute avait persisté, il aurait fallu déclencher l'alarme générale et appeler le 18/112 sans attendre). Quelle instruction donnez-vous à Alpha 2 ?",
+      "choix": [
+        {
+          "texte": "« Alpha 2 de PCS, ne touchez pas au DM 12, revenez au PCS, je vais réarmer l'ECS à distance ! »",
+          "next": "p2_echec_ecs",
+          "etapeProcedure": "Tentative de réarmement ECS alors que le DM est toujours enfoncé.",
+          "statut": "warn",
+          "deltaJ1": -25,
+          "deltaJ2": -10,
+          "referenceLegale": "Architecture SDI — Boucle DM toujours en alarme",
+          "feedback": "Au PCS, l'ECS refuse le réarmement et repasse aussitôt en alarme feu car le contact du DM n° 12 est toujours enfoncé !"
+        },
+        {
+          "texte": "« Alpha 2 de PCS, reçu ! Après vérification complète de la zone, réarmez physiquement le DM n° 12 avec votre clé de réarmement DM, vérifiez que le boîtier n'est pas cassé et confirmez-moi dès que c'est fait, parlez ! »",
+          "next": "p3",
+          "etapeProcedure": "Après confirmation radio de levée de doute négative (aucun feu/fumée), faire réarmer physiquement le DM n° 12 sur place avec la clé dédiée.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Procédure de réarmement SSI — Préalable physique DM",
+          "feedback": "Ordre clair et chronologie exacte : le DM doit être réarmé sur place avant toute action de réarmement au tableau."
+        }
+      ]
+    },
+    "p2_echec_ecs": {
+      "num": 3,
+      "phase": "Conséquence · Échec de réarmement ECS",
+      "titre": "L'ECS reste bloqué en alarme feu Zone 04",
+      "tone": "warn",
+      "texte": "Impossible de réarmer l'ECS : tant que la membrane du DM n° 12 n'est pas remise en position normale, le signal d'alarme reste présent sur la boucle 2.",
+      "choix": [
+        {
+          "texte": "Demander par radio à Alpha 2 de réarmer physiquement le DM n° 12 avec la clé dédiée avant de réarmer l'ECS.",
+          "next": "p3",
+          "etapeProcedure": "Faire réarmer physiquement le DM n° 12 à la clé avant de réarmer l'ECS.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chronologie SDI / ECS",
+          "feedback": "Alpha 2 réarme le DM n° 12 avec sa clé et vous confirme « DM 12 réarmé, parlez ! »."
+        }
+      ]
+    },
+    "p3": {
+      "num": 4,
+      "phase": "Réarmement du SSI au PCS (14h10)",
+      "titre": "DM n° 12 réarmé — Ordre de réarmement ECS / CMSI",
+      "texte": "Alpha 2 confirme que le DM n° 12 est réarmé et intact. Vous êtes devant votre tableau SSI au PCS. Dans quel ordre exact réarmez-vous le système avant de remettre le bâtiment en position d'attente ?",
+      "choix": [
+        {
+          "texte": "1) Réarmer d'abord l'ECS (SDI) au PCS → 2) Réarmer ensuite l'UGA et le CMSI pour réalimenter les commandes de veille des DAS.",
+          "next": "p4",
+          "etapeProcedure": "Réarmer l'ECS (SDI) au PCS puis réarmer l'UGA et le CMSI afin de réalimenter les dispositifs en veille.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 06 — Exploitation ECS & CMSI (A4.1 C1)",
+          "feedback": "Séquence technique parfaitement maîtrisée ! Les ventouses électromagnétiques des portes coupe-feu sont de nouveau alimentées."
+        },
+        {
+          "texte": "Demander à Alpha 2 de rouvrir les portes coupe-feu et de les bloquer avec des extincteurs sans toucher au CMSI afin de limiter les dégâts matériels sans attendre la confirmation de l'équipe ou du PC.",
+          "next": "p_veto_cale",
+          "etapeProcedure": "Calage illégal des portes coupe-feu sans réarmement du CMSI.",
+          "statut": "veto",
+          "deltaJ1": -60,
+          "deltaJ2": -65,
+          "referenceLegale": "Chap. 05 & Art. 223-1 CP — Interdiction absolue de caler une porte coupe-feu",
+          "feedback": "Veto sécurité : une porte coupe-feu calée empêche tout compartimentage en cas de vrai feu !"
+        }
+      ]
+    },
+    "p4": {
+      "num": 5,
+      "phase": "Remise en position d'attente des DAS (14h12)",
+      "titre": "Vérification de tous les DAS & Défaut sur un volet de désenfumage",
+      "texte": "Alpha 2 remet en position d'attente les portes coupe-feu (tenue sur ventouses vérifiée), les clapets coupe-feu sont réarmés, la CTA est relancée, les ascenseurs sont contrôlés et remis en service, et le contrôle d'accès des issues est revenu à la normale. Mais sur le CMSI, un voyant JAUNE de défaut de position reste allumé sur le volet de désenfumage V-04 (volet bloqué entrouvert). Que faites-vous ?",
+      "choix": [
+        {
+          "texte": "Vous laissez le volet de désenfumage en défaut jaune sans prévenir le mainteneur ni le noter en main courante en estimant que les automatismes du bâtiment suffisent à sécuriser le reste de l'étage.",
+          "next": "p_veto_defaut",
+          "etapeProcedure": "Défaut DAS ignoré sans signalement ni mesure compensatoire.",
+          "statut": "veto",
+          "deltaJ1": -55,
+          "deltaJ2": -55,
+          "referenceLegale": "Chap. 06 & Art. 223-1 CP — Obligation de suivi des défauts SSI",
+          "feedback": "Veto professionnel : laisser un DAS de désenfumage en défaut compromet l'évacuation lors d'un futur incendie."
+        },
+        {
+          "texte": "Vous faites contrôler visuellement le volet V-04 par Alpha 2 ; s'il reste bloqué mécaniquement, vous ne masquez jamais le défaut : vous appelez le mainteneur SSI, informez votre chef d'équipe/exploitant, mettez en place une mesure compensatoire et consignez l'heure et l'anomalie sur la main courante.",
+          "next": "p5",
+          "etapeProcedure": "Remettre en position d'attente les portes coupe-feu et tous les DAS (désenfumage, clapets, CTA, ascenseurs, contrôle d'accès) ; en cas de défaut de position persistant sur un DAS, alerter mainteneur + hiérarchie et appliquer des mesures compensatoires tracées.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 06 — Conduite quand un équipement SSI est en défaut (A2.2 C4)",
+          "feedback": "Professionnalisme exemplaire ! Alpha 2 débloque un petit joint coincé et le volet V-04 se referme : le CMSI passe enfin 100 % en veille verte !"
+        }
+      ]
+    },
+    "p5": {
+      "num": 6,
+      "phase": "Clôture & Réflexe en cas de feu réel (14h15)",
+      "titre": "Retour en veille totale & Bilan hiérarchique",
+      "texte": "Le tableau SSI affiche désormais un état VEILLE normal (tout vert, 0 alarme, 0 dérangement, 0 hors service) et tous les DAS (6/6) sont en position d'attente. Avant de reprendre le quart, comment clôturez-vous l'incident ?",
+      "choix": [
+        {
+          "texte": "Vous consignez l'événement complet sur la main courante du PCS et rendez compte oralement à votre chef d'équipe en proposant une protection mécanique du DM n° 12.",
+          "next": "p_fin_ok",
+          "etapeProcedure": "Vérifier l'état VEILLE complet (0 dérangement, 0 HS), consigner l'intégralité de l'événement (QQOQCP) sur la main courante PCS et rendre compte oralement à la hiérarchie (A2.4 C3).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 12 & Fiche 14 — Main courante PCS & Compte rendu QQOQCP",
+          "feedback": "Clôture exemplaire d'une gestion d'alarme SSI de bout en bout !"
+        },
+        {
+          "texte": "Puisqu'il n'y avait finalement pas de feu, vous n'écrivez rien sur la main courante et ne prévenez pas le chef d'équipe pour éviter d'inquiéter inutilement les occupants et reprendre le service le plus vite possible.",
+          "next": "p_veto_trace",
+          "etapeProcedure": "Absence de traçabilité après un déclenchement d'alarme SSI.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -30,
+          "referenceLegale": "Chap. 12 — Traçabilité obligatoire de toute alarme SSI",
+          "feedback": "Faute professionnelle : toute alarme, même intempestive, doit être horodatée et tracée en main courante."
+        }
+      ]
+    },
+    "p_veto_rearm_aveugle": {
+      "num": 7,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité absolu",
+      "titre": "Réarmement aveugle sans levée de doute",
+      "texte": "Réarmer un SSI sans vérifier la zone revient à masquer un départ de feu réel et fait perdre des minutes vitales pour l'évacuation et les pompiers.",
+      "bilan": "Toute alarme est vraie jusqu'à preuve du contraire : on acquitte le buzzer et on envoie immédiatement en levée de doute."
+    },
+    "p_veto_hs": {
+      "num": 8,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto pénal & SSIAP",
+      "titre": "Mise hors service non autorisée d'une zone SSI",
+      "texte": "Neutraliser une zone de détection sans consigne écrite de la hiérarchie ni mesure compensatoire expose directement le public (Art. 223-1 CP).",
+      "bilan": "Ne jamais neutraliser une zone ou un détecteur sans accord écrit, durée limitée et ronde renforcée."
+    },
+    "p_veto_cale": {
+      "num": 9,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto sécurité incendie",
+      "titre": "Calage illégal de portes coupe-feu",
+      "texte": "Bloquer une porte coupe-feu avec un objet détruit le compartimentage du bâtiment et permet aux fumées toxiques d'envahir les dégagements.",
+      "bilan": "On réarme le CMSI pour réalimenter les ventouses électromagnétiques et remettre les portes CF en position d'attente sans aucun calage."
+    },
+    "p_veto_defaut": {
+      "num": 10,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto professionnel",
+      "titre": "Défaut DAS non traité",
+      "texte": "Un volet de désenfumage resté en défaut empêche l'évacuation correcte des fumées lors d'un sinistre ultérieur.",
+      "bilan": "Tout défaut de position DAS impose un signalement immédiat au mainteneur et à l'exploitant + mesure compensatoire + inscription main courante."
+    },
+    "p_veto_trace": {
+      "num": 11,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto traçabilité",
+      "titre": "Défaut de main courante au PCS",
+      "texte": "Sans trace écrite, la relève et la commission de sécurité ignorent le choc sur le DM n° 12 et aucune action préventive n'est engagée.",
+      "bilan": "Toute alarme, anomalie ou remise en sécurité de DAS est consignée de façon factuelle et horodatée (QQOQCP)."
+    },
+    "p_fin_ok": {
+      "num": 12,
+      "isEnd": true,
+      "endType": "success",
+      "phase": "Mission PCS accomplie",
+      "titre": "Alarme DM maîtrisée — Bâtiment remis en sécurité et SSI en veille",
+      "texte": "Le DM n° 12, l'ECS, le CMSI et les 6 DAS sont parfaitement revenus en position d'attente (veille 100 % verte) et votre main courante QQOQCP est prête pour la relève et le registre de sécurité.",
+      "bilan": "Votre Fiche de Procédure « Gestion des alarmes & Mise en sécurité SSI » est générée ci-dessous et prête à imprimer."
+    }
+  }
+}

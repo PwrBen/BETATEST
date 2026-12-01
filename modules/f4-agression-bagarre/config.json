@@ -1,0 +1,61 @@
+{
+  "id": "f4-agression-bagarre",
+  "fonction": "f4",
+  "fonctionLabel": "Fonction 4 · Prévention & protection des personnes",
+  "titre": "Agression physique / Bagarre (Rixe)",
+  "duree": "4 heures",
+  "niveau": "Terminale BPMS · Police / Gendarmerie / PSE2",
+  "competencesCibles": [
+    "c_a42_c1",
+    "c_a42_c2",
+    "c_a43_c1",
+    "c_a43_c2",
+    "c_a43_c3",
+    "c_a41_c4",
+    "c_a12_c4",
+    "c_a13_c3",
+    "c_a31_c1",
+    "c_a31_c2"
+  ],
+  "etapes": [
+    {
+      "id": "briefing",
+      "type": "briefing",
+      "titre": "Contexte, Vidéos & Procédure"
+    },
+    {
+      "id": "alerte_radio",
+      "type": "alerte_radio",
+      "titre": "Protéger & Alerter"
+    },
+    {
+      "id": "decision_risque",
+      "type": "decision_risque",
+      "titre": "Analyser les cas A, B, C"
+    },
+    {
+      "id": "ldvelh",
+      "type": "ldvelh",
+      "titre": "Aventure (LDVELH) : Rixe Niveau 2"
+    },
+    {
+      "id": "checklist",
+      "type": "checklist",
+      "titre": "Gérer l'après-incident"
+    },
+    {
+      "id": "evaluation",
+      "type": "evaluation",
+      "titre": "Évaluation finale certificative"
+    },
+    {
+      "id": "fiche_e32",
+      "type": "fiche_activite_e32",
+      "titre": "Fiche d'activité (E32)"
+    }
+  ],
+  "ordre": 11,
+  "parcours": "terminale",
+  "parcoursLabel": "Palier 3 · Terminale — Maîtrise & Prépa Concours",
+  "objectifMetier": "Prépa Police / Gendarmerie / PSE2"
+}

@@ -1,0 +1,260 @@
+{
+  "titre": "Malaise dans le hall : Bilan, PLS, Arrêt cardiaque (RCP & DAE) et Relais SAMU",
+  "intro": "14h10, hall d'accueil d'un ERP. Un visiteur (M. Bernard, 58 ans) pris d'un malaise s'assoit devant vous ; un témoin (Mme Leroy) est présent pour vous aider. Suivez l'évolution complète de la victime paragraphe par paragraphe (§) : bilan conscient → PLS → arrêt respiratoire (RCP + DAE + 2e appel 15) → accueil des secours. Vos décisions génèrent votre Fiche de Procédure imprimable.",
+  "jauge1Label": "Maîtrise & Coordination témoin",
+  "jauge2Label": "Gestes vitaux PSC / SST",
+  "startNode": "p1",
+  "criteresAutoEval": [
+    {
+      "code": "A3.1 C1 / A3.1 C2 / A3.1 C4",
+      "label": "Protéger, garder la maîtrise de soi et coordonner le témoin (1er appel 15, DAE, 2e appel 15, accueil secours)"
+    },
+    {
+      "code": "A3.1 C3 / A3.1 C5 / A3.2 C1",
+      "label": "Enchaîner bilan malaise → PLS → RCP 30/2 + DAE → relais factuel au SAMU et remise en conformité"
+    }
+  ],
+  "nodes": {
+    "p1": {
+      "num": 1,
+      "phase": "Phase 1 · Bilan circonstanciel & Malaise conscient (14h10)",
+      "titre": "Un visiteur pris d'un malaise s'assoit sur un banc du hall",
+      "texte": "Il est 14h10. M. Bernard (58 ans) entre dans le hall d'accueil, s'arrête net et s'assoit sur un banc en posant la main sur sa poitrine. Une visiteuse (Mme Leroy, témoin calme) s'approche pour aider. Après votre balayage de protection à 360° (aucun danger environnemental) et le port de vos gants EPI, comment abordez-vous la victime ?",
+      "choix": [
+        {
+          "texte": "Vous le faites lever pour marcher un peu dehors au frais et vous lui proposez un comprimé d'aspirine de votre sac.",
+          "next": "p_veto_medoc",
+          "etapeProcedure": "Mise en effort d'une victime en douleur thoracique et administration de médicament sans avis médical.",
+          "statut": "veto",
+          "deltaJ1": -40,
+          "deltaJ2": -70,
+          "referenceLegale": "Chap. 09 & Fiche 12 — Repos strict & Interdiction absolue de médicaments",
+          "feedback": "Veto vital : ne jamais faire marcher une victime en malaise cardiaque ni donner un médicament de son chef !"
+        },
+        {
+          "texte": "Vous vous présentez calmement en vouvoyant, le maintenez au repos en position assise/demi-assise, desserrez son col et posez les 4 questions clés en notant l'heure.",
+          "next": "p2",
+          "etapeProcedure": "Protéger la zone (360° + gants EPI), maintenir la victime au repos (assise/demi-assise), la rassurer et conduire l'interrogatoire du malaise (âge, signes/durée, antécédents, traitements).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 01, 05 & 09 — Bilan circonstanciel & Gestion du malaise",
+          "feedback": "Approche rassurante et rigoureuse ! M. Bernard répond : 58 ans, douleur qui serre la poitrine depuis 8 min irradiant dans le bras gauche, antécédent d'infarctus il y a 3 ans, traitement cardiaque le matin."
+        }
+      ]
+    },
+    "p2": {
+      "num": 2,
+      "phase": "Phase 1 · 1er appel au 15 via le témoin (14h11)",
+      "titre": "Douleur thoracique avec signes de gravité — Missionner le témoin",
+      "texte": "Les réponses de M. Bernard révèlent des drapeaux rouges majeurs (douleur thoracique constrictive, pâleur, sueurs, antécédent cardiaque). Mme Leroy est prête à vous aider. Quelles consignes précises lui donnez-vous ?",
+      "choix": [
+        {
+          "texte": "« Madame, appelez immédiatement le 15 (SAMU) : donnez notre adresse exacte, signalez un homme de 58 ans conscient avec forte douleur thoracique depuis 8 min et antécédent d'infarctus, installé demi-assis. NE RACCROCHEZ PAS la première et revenez me confirmer les consignes du médecin ! »",
+          "next": "p3",
+          "etapeProcedure": "Missionner le témoin pour passer le 1er appel au 15 (bilan complet, adresse exacte, ne jamais raccrocher le premier et revenir confirmer — collationnement).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 04 — Alerte aux secours & Témoin relais",
+          "feedback": "Excellente coordination ! Mme Leroy appelle le 15, reste en ligne jusqu'à l'accord du médecin et revient vous confirmer : « Une ambulance est en route ! »"
+        },
+        {
+          "texte": "« Madame, appelez les secours et dites juste qu'un monsieur ne se sent pas bien, puis rentrez chez vous. »",
+          "next": "p2_alerte_floue",
+          "etapeProcedure": "Consignes d'alerte trop vagues sans retour de confirmation.",
+          "statut": "warn",
+          "deltaJ1": -25,
+          "deltaJ2": -15,
+          "referenceLegale": "Chap. 04 — Précision de l'alerte & Collationnement",
+          "feedback": "Sans bilan précis ni retour de confirmation, vous ne savez pas si l'appel a abouti ni quels moyens sont envoyés."
+        }
+      ]
+    },
+    "p2_alerte_floue": {
+      "num": 3,
+      "phase": "Conséquence · Alerte imprécise",
+      "titre": "Vous rappelez aussitôt le témoin pour préciser le message",
+      "tone": "warn",
+      "texte": "Vous réalisez que le SAMU a absolument besoin de l'âge, de la douleur thoracique, de l'antécédent cardiaque et de l'adresse exacte pour engager les bons secours.",
+      "choix": [
+        {
+          "texte": "Transmettre au témoin le bilan complet (58 ans, douleur poitrine irradiant bras gauche, antécédent infarctus, adresse exacte), lui demander de ne pas raccrocher la première et de revenir confirmer.",
+          "next": "p3",
+          "etapeProcedure": "Fournir un bilan structuré complet au témoin pour l'appel au 15 avec retour de confirmation.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 04 — Contenu du message d'alerte",
+          "feedback": "L'alerte est maintenant complète et confirmée par le témoin."
+        }
+      ]
+    },
+    "p3": {
+      "num": 4,
+      "phase": "Phase 2 · Perte de connaissance → PLS (14h13)",
+      "titre": "M. Bernard s'affaisse sur le banc et ne répond plus !",
+      "texte": "À 14h13, les yeux de M. Bernard se ferment et il glisse doucement sur le côté. Vous l'accompagnez au sol sur le dos en protégeant sa tête. Il ne répond plus à vos questions et ne vous serre plus la main. Vous réalisez la LVA (main sur front, 2–3 doigts sous la pointe OSSEUSE du menton) et appréciez sa respiration sur 10 secondes : sa poitrine se soulève régulièrement, il RESPIRE ! Que faites-vous ?",
+      "choix": [
+        {
+          "texte": "Vous le laissez allongé à plat dos en attendant les pompiers puisqu'il respire bien en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site.",
+          "next": "p_veto_dos",
+          "etapeProcedure": "Maintien sur le dos d'une victime inconsciente non traumatisée.",
+          "statut": "veto",
+          "deltaJ1": -20,
+          "deltaJ2": -70,
+          "referenceLegale": "Chap. 10 — Risque d'obstruction par la langue et d'étouffement par vomissements",
+          "feedback": "Veto vital : laissé sur le dos, une victime inconsciente risque l'obstruction par la langue ou la noyade en cas de vomissement !"
+        },
+        {
+          "texte": "Événement non traumatique + inconscient qui respire : vous le placez immédiatement en Position Latérale de Sécurité, vous le couvrez et vous surveillez sa respiration en continu.",
+          "next": "p4",
+          "etapeProcedure": "Face à la perte de connaissance avec respiration normale (LVA + examen 10 s) : placer en PLS (bouche ouverte, jambe à 90°), couvrir (face dorée dehors) et surveiller la respiration en continu.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 10 — Perte de connaissance & Position Latérale de Sécurité",
+          "feedback": "PLS exécutée avec fluidité ! Ses voies aériennes sont dégagées et vous gardez une main attentive sur son ventre pour surveiller chaque cycle respiratoire."
+        }
+      ]
+    },
+    "p4": {
+      "num": 5,
+      "phase": "Phase 3 · Surveillance → Arrêt respiratoire (14h16)",
+      "titre": "Aggravation brutale en PLS : M. Bernard ne respire plus !",
+      "texte": "À 14h16, sous votre main et votre regard vigilants, les mouvements respiratoires de M. Bernard s'interrompent brusquement (poitrine totalement immobile après deux gasps bruyants). Mme Leroy est toujours près de vous. Quelle est votre séquence immédiate ?",
+      "choix": [
+        {
+          "texte": "1) Vous remettez immédiatement M. Bernard à plat dos sur le sol (plan dur) ; 2) Vous missionnez Mme Leroy pour aller chercher immédiatement le DAE du hall ET passer un NOUVEL appel au 15 afin de prévenir de l'évolution.",
+          "next": "p5",
+          "etapeProcedure": "Dès l'arrêt respiratoire en PLS : remettre sur le dos sur plan dur, envoyer le témoin chercher le DAE + passer un 2ème appel au 15 (aggravation en arrêt cardiaque) et débuter immédiatement la RCP Adulte (30/2).",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 05 & 11 — Réalerte 15 sur aggravation, DAE & RCP 30/2",
+          "feedback": "Enchaînement vital parfait ! Chaque seconde est optimisée : le cœur est massé, le 15 engage un SMUR en renfort et le DAE arrive."
+        },
+        {
+          "texte": "Vous le laissez en PLS et attendez sans masser ni rappeler le 15 puisque l'ambulance a déjà été appelée à 14h11 pour rassurer les témoins présents autour de la scène avant de poursuivre le bilan, tout en supposant que le premier appel suffit largement à déclencher les secours adaptés.",
+          "next": "p_veto_no_rcp",
+          "etapeProcedure": "Absence de RCP et absence de rappel au 15 face à un arrêt cardiaque.",
+          "statut": "veto",
+          "deltaJ1": -50,
+          "deltaJ2": -85,
+          "referenceLegale": "Chap. 11 — Arrêt cardiaque : -10 % de survie par minute sans RCP",
+          "feedback": "Veto vital : sans RCP immédiate ni rappel du 15, les lésions cérébrales deviennent irréversibles en 3 à 5 minutes."
+        }
+      ]
+    },
+    "p5": {
+      "num": 6,
+      "phase": "Phase 3 · Pose du DAE & Choc électrique (14h18)",
+      "titre": "Le témoin revient avec le DAE — Mise en œuvre sécurisée",
+      "texte": "Mme Leroy revient en courant avec le DAE du hall (elle vient de confirmer le 2e appel au 15). Le torse de M. Bernard est couvert de sueurs abondantes ; aucun pacemaker n'est visible. Comment mettez-vous en œuvre le DAE ?",
+      "choix": [
+        {
+          "texte": "Vous collez les électrodes par-dessus sa chemise mouillée et, après le choc, vous attendez 2 minutes sans le masser pour voir s'il se réveille en estimant que le premier appel déjà passé rend inutile toute autre démarche immédiate.",
+          "next": "p_veto_dae",
+          "etapeProcedure": "Pose d'électrodes sur vêtement humide et interruption de la RCP après choc.",
+          "statut": "veto",
+          "deltaJ1": -30,
+          "deltaJ2": -75,
+          "referenceLegale": "Chap. 11 — Peau nue et sèche + Reprise immédiate des compressions après choc",
+          "feedback": "Veto technique : les électrodes se collent sur peau nue et sèche, et la RCP reprend immédiatement après le choc."
+        },
+        {
+          "texte": "Vous allumez le DAE, dénudez et ESSUYEZ soigneusement son thorax (sueurs), collez les 2 électrodes sur la peau nue, criez « Écartez-vous, ne touchez plus la victime ! » pendant l'analyse puis le choc recommandé, et REPRENEZ IMMÉDIATEMENT la RCP (30/2) dès que le choc est délivré tout en envoyant Mme Leroy accueillir les secours à l'entrée principale.",
+          "next": "p6",
+          "etapeProcedure": "Mettre en marche le DAE, dénuder et essuyer le thorax, coller les électrodes (clavicule D / aisselle G), faire écarter pendant l'analyse et le choc, reprendre immédiatement la RCP 30/2 et envoyer le témoin accueillir les secours à l'entrée.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 11 — Protocole DAE, Sécurité thorax mouillé & Reprise immédiate RCP",
+          "feedback": "Mise en œuvre du DAE et coordination d'accueil des secours 100 % conformes !"
+        }
+      ]
+    },
+    "p6": {
+      "num": 7,
+      "phase": "Phase 4 · Accueil des secours, Relais & Remise en conformité (14h24)",
+      "titre": "Arrivée de l'équipe SAMU / Pompiers guidée par le témoin",
+      "texte": "À 14h24, Mme Leroy guide l'équipe du SAMU et des Sapeurs-Pompiers directement jusqu'à vous dans le hall. Vous poursuivez la RCP jusqu'à ce que le médecin vous dise : « On prend le relais ! ». Comment finalisez-vous votre intervention ?",
+      "choix": [
+        {
+          "texte": "Vous laissez le DAE allumé/branché jusqu'à relève, transmettez un bilan oral chronologique et factuel, assurez l'asepsie, signalez le DAE pour remplacement des électrodes et rédigez le compte rendu QQOQCP (Fiche 13).",
+          "next": "p_fin_ok",
+          "etapeProcedure": "Poursuivre la RCP/DAE jusqu'à la relève effective, transmettre un bilan oral factuel et horodaté aux secours (sans diagnostic), assurer l'asepsie (gants/déchets/mains), faire reconditionner le DAE (électrodes) et rédiger le compte rendu QQOQCP.",
+          "statut": "ok",
+          "deltaJ1": 0,
+          "deltaJ2": 0,
+          "referenceLegale": "Chap. 11 & Fiches 12–13 — Relais SAMU (A3.1 C5) & Remise en conformité (A3.2 C1/C2)",
+          "feedback": "Prise en charge irréprochable du premier au dernier maillon de la chaîne des secours !"
+        },
+        {
+          "texte": "Dès que vous entendez la sirène dehors, vous arrêtez le massage cardiaque, débranchez le DAE pour le ranger dans sa boîte avec les électrodes usagées et partez sans rien dire au médecin en pensant que la victime sera plus à l'aise le temps que l'ambulance rejoigne le site.",
+          "next": "p_veto_arret",
+          "etapeProcedure": "Arrêt prématuré de la RCP et remise en place d'un DAE non opérationnel.",
+          "statut": "veto",
+          "deltaJ1": -55,
+          "deltaJ2": -70,
+          "referenceLegale": "Chap. 11 (Ne jamais arrêter avant la relève) & A3.2 C1 (Remise en conformité)",
+          "feedback": "Veto vital et matériel : on ne stoppe jamais la RCP avant que les secours prennent physiquement le relais, et des électrodes usagées doivent être remplacées."
+        }
+      ]
+    },
+    "p_veto_medoc": {
+      "num": 8,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto secourisme",
+      "titre": "Effort dangereux & Administration illégale de médicament",
+      "texte": "Faire marcher une victime en douleur thoracique précipite l'arrêt cardiaque, et donner un médicament de son chef est strictement interdit (seul un médecin prescrit).",
+      "bilan": "Malaise = repos immédiat, 4 questions clés, zéro médicament sans avis du 15 et appel au SAMU."
+    },
+    "p_veto_dos": {
+      "num": 9,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto vital (PLS)",
+      "titre": "Obstruction des voies aériennes sur le dos",
+      "texte": "Laissée sur le dos alors qu'elle est inconsciente, la victime risque l'obstruction par chute de la langue et la fausse route en cas de vomissement.",
+      "bilan": "Inconscient qui respire (événement non traumatique) = PLS immédiate, bouche ouverte vers le sol et surveillance continue."
+    },
+    "p_veto_no_rcp": {
+      "num": 10,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto vital (Arrêt cardiaque)",
+      "titre": "Arrêt cardiaque non réanimé",
+      "texte": "Ne pas débuter la RCP ni rappeler le 15 lorsque la victime cesse de respirer fait chuter ses chances de survie de 10 % chaque minute.",
+      "bilan": "Arrêt respiratoire en surveillance = retour immédiat sur le dos (plan dur), 2e appel 15 + DAE via le témoin et RCP 30/2 sans délai."
+    },
+    "p_veto_dae": {
+      "num": 11,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto technique DAE",
+      "titre": "Défibrillation inefficace et arrêt de la RCP",
+      "texte": "Des électrodes posées sur un vêtement humide empêchent le passage du courant vers le cœur, et ne pas reprendre la RCP après le choc prive le cerveau d'oxygène.",
+      "bilan": "Dénuder et essuyer le thorax, coller sur peau nue, faire écarter pendant analyse/choc et reprendre immédiatement la RCP."
+    },
+    "p_veto_arret": {
+      "num": 12,
+      "isEnd": true,
+      "endType": "veto",
+      "phase": "Veto vital & A3.2",
+      "titre": "Rupture de la chaîne des secours & DAE non reconditionné",
+      "texte": "Interrompre la RCP avant la prise en charge physique par l'équipe médicale compromet la survie, et ranger un DAE sans remplacer les électrodes le rend inutilisable pour la victime suivante.",
+      "bilan": "Masser jusqu'à la relève effective (« On prend le relais ! »), transmettre un bilan factuel horodaté, respecter l'asepsie et faire reconditionner le DAE."
+    },
+    "p_fin_ok": {
+      "num": 13,
+      "isEnd": true,
+      "endType": "success",
+      "phase": "Chaîne des secours réussie",
+      "titre": "Malaise → PLS → RCP & DAE : Victime prise en charge par le SAMU",
+      "texte": "Grâce à votre bilan initial précis, votre mise en PLS propre, votre vigilance continue qui a détecté l'arrêt respiratoire à la seconde près, la coordination exemplaire du témoin (1er appel 15, DAE, 2e appel 15, guidage à l'entrée) et votre RCP/DAE ininterrompue, l'équipe du SAMU prend le relais dans les meilleures conditions de survie.",
+      "bilan": "Votre Fiche de Procédure complète est générée ci-dessous et prête à imprimer pour votre enseignant."
+    }
+  }
+}

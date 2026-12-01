@@ -1,0 +1,54 @@
+{
+  "id": "f3-secours-victime",
+  "fonction": "f3",
+  "fonctionLabel": "Fonction 3 · Secours à Personne (PSC / SST — A3.1 & A3.2)",
+  "titre": "Prévention des risques, protection de zone, dégagement d'urgence & surveillance",
+  "duree": "4 heures",
+  "niveau": "Seconde BPMS · PSC / SST",
+  "competencesCibles": [
+    "c_a31_c1",
+    "c_a31_c2",
+    "c_a31_c3",
+    "c_a31_c4",
+    "c_a31_c5",
+    "c_a32_c1",
+    "c_a32_c2",
+    "c_a23_c3"
+  ],
+  "etapes": [
+    {
+      "id": "briefing",
+      "type": "briefing",
+      "titre": "Cadre Sauveteur & P-E-A-S"
+    },
+    {
+      "id": "secours_protection",
+      "type": "secours_protection",
+      "titre": "Protection & Dégagement d'urgence"
+    },
+    {
+      "id": "secours_surveillance",
+      "type": "secours_surveillance",
+      "titre": "Surveillance, Hygiène & Alerte"
+    },
+    {
+      "id": "ldvelh",
+      "type": "ldvelh",
+      "titre": "Aventure (LDVELH) : Sauvetage atelier"
+    },
+    {
+      "id": "evaluation",
+      "type": "evaluation",
+      "titre": "Évaluation finale certificative"
+    },
+    {
+      "id": "fiche_e32",
+      "type": "fiche_activite_e32",
+      "titre": "Fiche d'activité (E32)"
+    }
+  ],
+  "ordre": 4,
+  "parcours": "seconde",
+  "parcoursLabel": "Palier 1 · Seconde — Fondamentaux APS / SSIAP 1 / PSC-SST",
+  "objectifMetier": "PSC / SST · Protection & Dégagement"
+}

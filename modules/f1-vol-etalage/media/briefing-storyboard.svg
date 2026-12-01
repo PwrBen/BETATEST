@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Séquencier visuel — Protocole Vol à l&#x27;étalage (Magasin d&#x27;habillement)">
+  <rect width="900" height="540" fill="#f7f5f0"/>
+  <rect x="0" y="0" width="900" height="58" fill="#1a1a1a"/>
+  <rect x="0" y="55" width="900" height="3" fill="#1e5bdc"/>
+  <text x="24" y="29" font-family="Barlow Condensed,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#ffffff">Séquencier visuel — Protocole Vol à l&#x27;étalage (Magasin d&#x27;habillement)</text>
+  <text x="24" y="47" font-family="Barlow,Arial,sans-serif" font-size="12" fill="#cbd5e1">Détection continue → Franchissement caisse → Interpellation courtoise → Traçabilité</text>
+  <text x="876" y="34" text-anchor="end" font-family="Barlow Condensed,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#94a3b8">ARAGO SÉCURITÉ · SVG</text>
+  
+  <g>
+    <rect x="22" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="76" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="22" y="102" width="418" height="10" fill="#1e5bdc"/>
+    <text x="36" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">PHASE 1 · DÉTECTION</text>
+    <text x="426" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">15h55–15h59</text>
+    
+    <rect x="36" y="130" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,181)">
+          <path d="M-34,0 Q0,-24 34,0 Q0,24 -34,0 Z" fill="none" stroke="#1e5bdc" stroke-width="3"/>
+          <circle cx="0" cy="0" r="11" fill="#1e5bdc"/>
+          <circle cx="-3" cy="-3" r="3" fill="#fff"/>
+        </g>
+    <text x="140" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Observation DESAC sans profilage</text>
+    <text x="140" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Allers-retours sans panier, balayage</text><text x="140" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">visuel, dissimulation de vêtements sous</text><text x="140" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">la…</text>
+    <rect x="36" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Ne jamais intervenir avant la ligne de caisse (Art. 311-1 CP)</text>
+  </g>
+  <g>
+    <rect x="460" y="76" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="76" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="460" y="102" width="418" height="10" fill="#1e5bdc"/>
+    <text x="474" y="99" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">PHASE 2 · INTERPELLATION</text>
+    <text x="864" y="99" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">16h00</text>
+    
+    <rect x="474" y="130" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,181)">
+          <path d="M0,-26 L24,-16 L20,8 Q0,26 0,26 Q0,26 -20,8 L-24,-16 Z" fill="#1e5bdc" opacity="0.16" stroke="#1e5bdc" stroke-width="3"/>
+          <path d="M-9,0 L-2,8 L11,-8" fill="none" stroke="#1e5bdc" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+    <text x="578" y="147" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Contact courtois après caisse</text>
+    <text x="578" y="170" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Franchissement sans règlement : approche</text><text x="578" y="189" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">à 1,5 m, carte pro CNAPS, demande</text><text x="578" y="208" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">volontaire.</text>
+    <rect x="474" y="244" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="262" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Vérification volontaire avec témoin en local discret (Art. L613-2 CSI)</text>
+  </g>
+  <g>
+    <rect x="22" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="22" y="306" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="22" y="332" width="418" height="10" fill="#1e5bdc"/>
+    <text x="36" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">PHASE 3 · REFUS</text>
+    <text x="426" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">16h02</text>
+    
+    <rect x="36" y="360" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(80,411)">
+          <polygon points="0,-25 28,22 -28,22" fill="#1e5bdc" opacity="0.18" stroke="#1e5bdc" stroke-width="3"/>
+          <line x1="0" y1="-10" x2="0" y2="7" stroke="#1e5bdc" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="0" cy="15" r="2.8" fill="#1e5bdc"/>
+        </g>
+    <text x="140" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Gestion du refus sans contrainte</text>
+    <text x="140" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Aucune fouille corporelle (OPJ) ni</text><text x="140" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">rétention contraire à la consigne</text><text x="140" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">interne…</text>
+    <rect x="36" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="46" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Noter direction de fuite, alerter le 17 et isoler les vidéos (Art. L613-1 CSI)</text>
+  </g>
+  <g>
+    <rect x="460" y="306" width="418" height="210" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="460" y="306" width="418" height="36" rx="4" fill="#1e5bdc"/>
+    <rect x="460" y="332" width="418" height="10" fill="#1e5bdc"/>
+    <text x="474" y="329" font-family="Barlow Condensed,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">PHASE 4 · TRAÇABILITÉ</text>
+    <text x="864" y="329" text-anchor="end" font-family="Barlow Condensed,monospace" font-size="13" font-weight="700" fill="#f8fafc">16h15</text>
+    
+    <rect x="474" y="360" width="88" height="102" rx="4" fill="#1e5bdc" opacity="0.08" stroke="#1e5bdc" stroke-width="1" stroke-dasharray="3,2"/>
+    <g transform="translate(518,411)">
+          <rect x="-18" y="-23" width="36" height="46" rx="2" fill="#1e5bdc" opacity="0.14" stroke="#1e5bdc" stroke-width="2.5"/>
+          <line x1="-11" y1="-12" x2="11" y2="-12" stroke="#1e5bdc" stroke-width="2.5"/>
+          <line x1="-11" y1="-2" x2="11" y2="-2" stroke="#1e5bdc" stroke-width="2.5"/>
+          <line x1="-11" y1="8" x2="5" y2="8" stroke="#1e5bdc" stroke-width="2.5"/>
+        </g>
+    <text x="578" y="377" font-family="Barlow Condensed,Arial,sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">Main courante QQOQCP &amp; Preuves</text>
+    <text x="578" y="400" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">Rédaction factuelle immédiate,</text><text x="578" y="419" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">sauvegarde vidéoprotection (L251-2 CSI),</text><text x="578" y="438" font-family="Barlow,Arial,sans-serif" font-size="13" fill="#475569">remise…</text>
+    <rect x="474" y="474" width="390" height="28" rx="2" fill="#f3f1ec" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="484" y="492" font-family="Barlow Condensed,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1e5bdc">▶ Ce qui n&#x27;est pas écrit n&#x27;existe pas juridiquement</text>
+  </g>
+</svg>
